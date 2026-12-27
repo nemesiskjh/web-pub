@@ -1,0 +1,2408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>2027 발리 가족여행 준비 &amp; 공유 가이드 (1/24~1/28)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-soft: #f2f7f5;
+      --surface-warm: #fdf7ef;
+      --ink: #172320;
+      --ink-sub: #42544f;
+      --ink-muted: #6c7d78;
+      --border: #dfe5e1;
+      --border-strong: #c9d4ce;
+      --primary: #0d6960;
+      --primary-dark: #084a44;
+      --primary-soft: #e3f4f1;
+      --accent: #d96b27;
+      --accent-soft: #fff0e4;
+      --ocean: #1b6ea8;
+      --ocean-soft: #e8f4fd;
+      --purple: #6b46c1;
+      --purple-soft: #f2ecfe;
+      --success: #16794c;
+      --success-soft: #e4f6ec;
+      --warning: #b5650d;
+      --warning-soft: #fff5e1;
+      --danger: #c0392b;
+      --danger-soft: #fdecea;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --shadow-sm: 0 2px 10px rgba(15, 35, 30, 0.05);
+      --shadow-md: 0 10px 28px rgba(15, 35, 30, 0.09);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #073f3a 0%, #0f665d 48%, #1c7c8c 100%);
+      color: #ffffff;
+      padding: 32px 18px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 88% 16%, rgba(255, 224, 178, 0.22), transparent 40%),
+        radial-gradient(circle at 10% 90%, rgba(217, 107, 39, 0.24), transparent 42%);
+      pointer-events: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .badge-glass {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #fff;
+      backdrop-filter: blur(6px);
+    }
+
+    .badge-dday {
+      background: #ffcf70;
+      color: #2b1d00;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 {
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 780px;
+      margin-bottom: 22px;
+    }
+
+    .hero-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .hero-kpi {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+      padding: 14px 16px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-kpi-label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 4px;
+    }
+
+    .hero-kpi-value {
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .hero-kpi-note {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.84);
+      margin-top: 4px;
+    }
+
+    .progress-mini {
+      height: 7px;
+      background: rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+
+    .progress-mini-fill {
+      height: 100%;
+      background: #7ef0c7;
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    /* Sticky Nav */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 10px 0;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .nav-links::-webkit-scrollbar { display: none; }
+
+    .nav-link {
+      white-space: nowrap;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-sub);
+      transition: all 0.15s ease;
+    }
+
+    .nav-link:hover {
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    .nav-link.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .nav-share-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .nav-share-btn:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Main layout */
+    main {
+      padding: 26px 0 64px;
+    }
+
+    section {
+      margin-bottom: 34px;
+      scroll-margin-top: 72px;
+    }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .sec-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 2px;
+    }
+
+    .sec-title {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .sec-desc {
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .card-title {
+      font-size: 17px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Pills & Tags */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .pill-done { background: var(--success-soft); color: var(--success); }
+    .pill-joint { background: var(--ocean-soft); color: var(--ocean); }
+    .pill-bro { background: var(--accent-soft); color: var(--accent); }
+    .pill-me { background: var(--primary-soft); color: var(--primary-dark); }
+    .pill-each { background: var(--purple-soft); color: var(--purple); }
+    .pill-warn { background: var(--warning-soft); color: var(--warning); }
+    .pill-danger { background: var(--danger-soft); color: var(--danger); }
+
+    /* Flight visual */
+    .flight-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+
+    .flight-box:last-of-type { margin-bottom: 0; }
+
+    .flight-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+
+    .flight-route {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .flight-port {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .flight-port.right { text-align: right; }
+
+    .flight-time {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .flight-code {
+      font-size: 12.5px;
+      color: var(--ink-sub);
+      font-weight: 600;
+    }
+
+    .flight-mid {
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .flight-line {
+      height: 2px;
+      width: 72px;
+      background: linear-gradient(90deg, var(--primary), var(--ocean));
+      margin: 4px auto;
+      position: relative;
+      border-radius: 2px;
+    }
+
+    .info-list {
+      list-style: none;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 13.5px;
+      color: var(--ink-sub);
+    }
+
+    .info-list li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .info-list strong { color: var(--ink); }
+
+    /* Copy box */
+    .copy-box {
+      background: var(--surface-warm);
+      border: 1px dashed #dfae7d;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 14px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .copy-box-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--warning);
+      margin-bottom: 3px;
+    }
+
+    .copy-box-text {
+      font-size: 13px;
+      color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+      line-height: 1.45;
+    }
+
+    .btn-copy {
+      flex-shrink: 0;
+      background: #fff;
+      border: 1px solid #dfb487;
+      color: var(--warning);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-copy:hover { background: var(--warning); color: #fff; }
+
+    /* Transport split banner */
+    .split-banner {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .split-card {
+      border-radius: 14px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+    }
+
+    .split-card.kr { background: #fbfaf7; }
+    .split-card.id { background: var(--primary-soft); border-color: #bee3dc; }
+
+    .split-card h4 {
+      font-size: 14.5px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .split-card p {
+      font-size: 13.5px;
+      color: var(--ink-sub);
+    }
+
+    /* Timeline */
+    .timeline-row {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .day-card.highlight {
+      border-color: #9dd4ca;
+      background: linear-gradient(180deg, #f3fbf9 0%, #ffffff 100%);
+    }
+
+    .day-tag {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .day-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .day-body {
+      font-size: 12.5px;
+      color: var(--ink-sub);
+      line-height: 1.5;
+    }
+
+    /* Filter tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--ink-sub);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary-dark);
+    }
+
+    .filter-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    /* Status cards */
+    .prep-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .prep-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+      border-top: 4px solid var(--border);
+    }
+
+    .prep-card[data-status="done"] { border-top-color: var(--success); }
+    .prep-card[data-status="joint"] { border-top-color: var(--ocean); }
+    .prep-card[data-status="bro"] { border-top-color: var(--accent); }
+    .prep-card[data-status="each"] { border-top-color: var(--purple); }
+
+    .prep-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .prep-card h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .prep-card p {
+      font-size: 13.5px;
+      color: var(--ink-sub);
+      flex: 1;
+    }
+
+    .prep-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 8px;
+      border-top: 1px solid #eef1ef;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      gap: 8px;
+    }
+
+    .prep-cost {
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    /* Entry 3-step cards */
+    .entry-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .entry-step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .entry-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .entry-title {
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .entry-sub {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .entry-kv {
+      display: grid;
+      grid-template-columns: 74px 1fr;
+      gap: 6px 10px;
+      font-size: 13px;
+      background: var(--surface-soft);
+      padding: 11px 12px;
+      border-radius: 10px;
+    }
+
+    .entry-kv dt { color: var(--ink-muted); font-weight: 600; }
+    .entry-kv dd { color: var(--ink); font-weight: 600; }
+
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff !important;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none !important;
+      margin-top: auto;
+      transition: background 0.15s ease;
+    }
+
+    .btn-link:hover { background: var(--primary-dark); }
+
+    .alert-box {
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-size: 13.5px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-top: 14px;
+    }
+
+    .alert-warn {
+      background: var(--warning-soft);
+      border: 1px solid #f0cf99;
+      color: #6b3b06;
+    }
+
+    .alert-info {
+      background: var(--ocean-soft);
+      border: 1px solid #bedaf2;
+      color: #12446b;
+    }
+
+    /* Budget & Interactive Calculator */
+    .fx-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+    }
+
+    .fx-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+    }
+
+    .fx-input {
+      width: 92px;
+      padding: 6px 9px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-align: right;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .fx-input-wide { width: 120px; }
+
+    .budget-summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .sum-box {
+      border-radius: 14px;
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .sum-box.primary {
+      background: linear-gradient(135deg, #0d6960 0%, #157d72 100%);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .sum-box.warm {
+      background: var(--surface-warm);
+      border-color: #ecd1b3;
+    }
+
+    .sum-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      opacity: 0.85;
+      margin-bottom: 4px;
+    }
+
+    .sum-amount {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sum-sub {
+      font-size: 12px;
+      opacity: 0.85;
+      margin-top: 5px;
+      line-height: 1.45;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #fff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 680px;
+    }
+
+    th {
+      background: #f3f6f5;
+      color: var(--ink-sub);
+      font-weight: 700;
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 11px 12px;
+      border-bottom: 1px solid #edf1ef;
+      vertical-align: middle;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+    .inline-num {
+      width: 112px;
+      padding: 5px 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+      color: var(--ink);
+      background: #fbfdfb;
+    }
+
+    .inline-num:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(13, 105, 96, 0.14);
+    }
+
+    .sim-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+    }
+
+    .sim-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--ink-sub);
+    }
+
+    .sim-toggle input { accent-color: var(--primary); width: 16px; height: 16px; }
+
+    /* Stacked bar chart */
+    .bar-chart {
+      margin-top: 16px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .bar-track {
+      display: flex;
+      height: 16px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: #ecefed;
+      margin: 10px 0 12px;
+    }
+
+    .bar-seg {
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .bar-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 12.5px;
+      color: var(--ink-sub);
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    /* Checklist */
+    .checklist-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .add-form {
+      display: grid;
+      grid-template-columns: 150px 110px 1fr 140px auto;
+      gap: 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 12px;
+      margin-bottom: 16px;
+    }
+
+    .form-input, .form-select {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border-strong);
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 13.5px;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .form-input:focus, .form-select:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 9px;
+      padding: 9px 16px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary:hover { background: var(--primary-dark); }
+
+    .btn-ghost {
+      background: #fff;
+      color: var(--ink-sub);
+      border: 1px solid var(--border-strong);
+      border-radius: 9px;
+      padding: 7px 12px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover { border-color: var(--primary); color: var(--primary-dark); }
+
+    .cat-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-bottom: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cat-head {
+      padding: 13px 16px;
+      background: #f7faf9;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cat-title {
+      font-size: 15px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cat-count {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    .check-list {
+      list-style: none;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 16px;
+      border-bottom: 1px solid #f0f3f1;
+      transition: background 0.12s ease;
+    }
+
+    .check-item:last-child { border-bottom: none; }
+    .check-item:hover { background: #fafcfb; }
+    .check-item.checked { background: #f8fbf9; }
+
+    .check-item input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .check-content { flex: 1; min-width: 0; }
+
+    .check-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .check-text {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .check-item.checked .check-text {
+      text-decoration: line-through;
+      color: var(--ink-muted);
+    }
+
+    .check-note {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    .btn-del {
+      background: transparent;
+      border: none;
+      color: #a5b0ac;
+      font-size: 16px;
+      cursor: pointer;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .btn-del:hover { background: var(--danger-soft); color: var(--danger); }
+
+    /* Tips grid */
+    .tip-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tip-card h4 {
+      font-size: 15.5px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .tip-card ul {
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: var(--ink-sub);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #172320;
+      color: #fff;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 999;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 18px 40px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3, .prep-grid, .budget-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .timeline-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .add-form { grid-template-columns: 1fr 1fr; }
+      .add-form .span-2 { grid-column: span 2; }
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 24px 14px 30px; }
+      .container { padding: 0 14px; }
+      .hero-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+      .hero-kpi { padding: 12px; }
+      .hero-kpi-value { font-size: 16px; }
+      .grid-2, .grid-3, .prep-grid, .split-banner, .budget-summary-grid, .timeline-row {
+        grid-template-columns: 1fr;
+      }
+      .add-form { grid-template-columns: 1fr; }
+      .add-form .span-2 { grid-column: auto; }
+      .flight-time { font-size: 18px; }
+      .nav-share-btn { display: none; }
+      .card { padding: 16px; }
+    }
+
+    @media print {
+      .sticky-nav, .add-form, .filter-bar, .btn-copy, .btn-del, .toast { display: none !important; }
+      body { background: #fff; }
+      .card, .prep-card, .entry-card, .cat-block { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div class="hero-badges">
+          <span class="badge badge-dday" id="ddayBadge">D-Day 계산중</span>
+          <span class="badge badge-glass">🌴 사누르 하얏트 리젠시 발리</span>
+          <span class="badge badge-glass">👨‍👩‍👧‍👦 두 가족 총 9명</span>
+        </div>
+        <span class="badge badge-glass">2027.01.24(일) ~ 01.28(목) · 4박 5일</span>
+      </div>
+
+      <h1>2027 발리 가족여행 준비 &amp; 공유 가이드</h1>
+      <p class="hero-sub">
+        우리 가족(성인 4명)과 재현이네 가족(성인 2명 · 12세 남 1 · 7세 여 2)이 함께 떠나는 발리 여행!
+        이미 예약 완료한 항목, 앞으로 준비해야 할 입국 서류·장비, 예상 비용과 체크리스트를 한눈에 정리했습니다.
+      </p>
+
+      <div class="hero-kpi-grid">
+        <div class="hero-kpi">
+          <div class="hero-kpi-label">여행 인원 구성</div>
+          <div class="hero-kpi-value">총 9명 (성인 6 · 아동 3)</div>
+          <div class="hero-kpi-note">우리 가족 4 + 재현이네 5</div>
+        </div>
+        <div class="hero-kpi">
+          <div class="hero-kpi-label">사전 예약 완료 (공동)</div>
+          <div class="hero-kpi-value">숙소 3실 · 도착 11인승 밴</div>
+          <div class="hero-kpi-note">형네 항공·인천콜밴·비자/관광세 완료</div>
+        </div>
+        <div class="hero-kpi">
+          <div class="hero-kpi-label">재현이네 필수 사전신청</div>
+          <div class="hero-kpi-value">e-VOA · 관광세 · 입국카드</div>
+          <div class="hero-kpi-note">5인 비자+관광세 약 ₩24만원</div>
+        </div>
+        <div class="hero-kpi">
+          <div class="hero-kpi-label">체크리스트 진행률</div>
+          <div class="hero-kpi-value"><span id="heroProgressPct">0%</span> <span style="font-size:13px;font-weight:600;opacity:.85" id="heroProgressCnt">(0/0)</span></div>
+          <div class="progress-mini"><div class="progress-mini-fill" id="heroProgressBar" style="width:0%"></div></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY NAV -->
+  <nav class="sticky-nav" aria-label="섹션 이동">
+    <div class="nav-inner">
+      <div class="nav-links">
+        <a class="nav-link active" href="#overview">✈️ 일정·숙소</a>
+        <a class="nav-link" href="#status">📋 준비 현황</a>
+        <a class="nav-link" href="#entry">🛂 입국 3종 서류</a>
+        <a class="nav-link" href="#budget">💰 예상 비용</a>
+        <a class="nav-link" href="#checklist">✅ 체크리스트</a>
+        <a class="nav-link" href="#tips">🤿 장비·발리 꿀팁</a>
+      </div>
+      <button class="nav-share-btn" type="button" onclick="copyShareSummary()">💬 카톡 공유용 요약 복사</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- SECTION 1: OVERVIEW -->
+    <section id="overview">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Trip Overview</div>
+          <h2 class="sec-title">✈️ 항공 · 숙소 · 이동 계획 한눈에</h2>
+          <p class="sec-desc">인천공항 이동은 두 가족이 각자 따로, 발리 도착 후부터는 9명 전원 함께 이동합니다.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <!-- Flights -->
+        <div class="card">
+          <div class="card-title-row">
+            <div class="card-title">🛫 항공편 (제주항공 직항)</div>
+            <span class="pill pill-done">일정 확정</span>
+          </div>
+
+          <div class="flight-box">
+            <div class="flight-header">
+              <span>가는 편 · 2027.01.24 (일)</span>
+              <span>제주항공 7C5303 · B737 MAX 8</span>
+            </div>
+            <div class="flight-route">
+              <div class="flight-port">
+                <span class="flight-time">15:10</span>
+                <span class="flight-code">인천 ICN (제1터미널)</span>
+              </div>
+              <div class="flight-mid">
+                <span>7시간 40분</span>
+                <div class="flight-line"></div>
+                <span>직항 (시차 -1h)</span>
+              </div>
+              <div class="flight-port right">
+                <span class="flight-time">21:50</span>
+                <span class="flight-code">발리 DPS (국제선 T-I)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flight-box">
+            <div class="flight-header">
+              <span>오는 편 · 2027.01.28 (목) → 01.29 (금) 도착</span>
+              <span>제주항공 7C5304 · B737 MAX 8</span>
+            </div>
+            <div class="flight-route">
+              <div class="flight-port">
+                <span class="flight-time">23:05</span>
+                <span class="flight-code">발리 DPS (국제선 T-I)</span>
+              </div>
+              <div class="flight-mid">
+                <span>7시간 05분</span>
+                <div class="flight-line"></div>
+                <span>야간 비행 (+1일)</span>
+              </div>
+              <div class="flight-port right">
+                <span class="flight-time">07:10<sup style="font-size:12px;color:var(--accent)">+1</sup></span>
+                <span class="flight-code">인천 ICN (제1터미널)</span>
+              </div>
+            </div>
+          </div>
+
+          <ul class="info-list">
+            <li>🧳 <span><strong>무료 수하물:</strong> 1인당 위탁수하물 <strong>15kg</strong> (세 변 합 203cm 이하) + 기내 10kg</span></li>
+            <li>⏰ <span><strong>공항 도착 권장:</strong> 1/24(일) <strong>12:30~13:00까지 인천공항 T1</strong> 집결 (수속·점심·면세 여유)</span></li>
+            <li>📌 <span><strong>수수료 참고:</strong> 변경 구간당 4만원 · 환불 시점별 2~12만원 · No-Show 20만원</span></li>
+          </ul>
+        </div>
+
+        <!-- Hotel -->
+        <div class="card">
+          <div class="card-title-row">
+            <div class="card-title">🏨 숙소 · 하얏트 리젠시 발리</div>
+            <span class="pill pill-done">3객실 예약 완료</span>
+          </div>
+
+          <ul class="info-list" style="margin-top:0">
+            <li>📅 <span><strong>투숙 기간:</strong> 2027.01.24(일) ~ 01.28(목) · <strong>4박 5일</strong> (1/21까지 무료취소)</span></li>
+            <li>🛏️ <span><strong>객실 구성:</strong> 총 3객실 — <strong>패밀리 스위트 1실 + 스탠다드 2실</strong></span></li>
+            <li>✨ <span><strong>숙박비 안내:</strong> 하얏트 포인트로 3객실 모두 예약 완료 (<strong>별도 숙박비 부담 없음</strong>)</span></li>
+            <li>📧 <span><strong>추가 요청 예정 (1/10경):</strong> 호텔 측에 엑스트라 베드, 인접 객실 배정, 얼리 체크인 및 <strong>레이트 체크아웃(28일 밤 23:05 비행기 대비)</strong> 요청 메일 발송 예정</span></li>
+            <li>🏖️ <span><strong>위치 장점:</strong> 사누르 해변 바로 앞 리조트! 공항에서 약 25~30분 거리이며, 바로 옆 도보권에 <strong>아이콘 발리(Icon Bali) 몰</strong>과 잔잔한 사누르 비치가 있어 아이들과 지내기 최적입니다.</span></li>
+          </ul>
+
+          <div class="copy-box">
+            <div>
+              <div class="copy-box-label">📋 입국카드(All Indonesia) / e-VOA 입력용 호텔 영문 주소</div>
+              <div class="copy-box-text" id="hotelAddress">Hyatt Regency Bali — Jl. Danau Tamblingan No.89, Sanur, Denpasar Selatan, Kota Denpasar, Bali 80228, Indonesia (Postal Code: 80228)</div>
+            </div>
+            <button class="btn-copy" type="button" onclick="copyText('Jl. Danau Tamblingan No.89, Sanur, Denpasar Selatan, Kota Denpasar, Bali 80228, Indonesia', '호텔 영문 주소를 복사했습니다!')">주소 복사</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Transport split -->
+      <div class="split-banner">
+        <div class="split-card kr">
+          <h4>🇰🇷 한국 내 이동 (인천공항 왕복) — 두 가족 별도 이동</h4>
+          <p>
+            • <strong>우리 가족(4인):</strong> 인천공항 왕복 콜밴 예약 완료 (1/24 낮 12:00 출발 / 1/29 07:10 귀국)<br />
+            • <strong>재현이네(5인):</strong> 자차 장기주차, 공항리무진, 또는 5인 콜밴 등 편한 방식으로 별도 준비 → 인천 1터미널에서 만나요!
+          </p>
+        </div>
+        <div class="split-card id">
+          <h4>🇮🇩 인도네시아 현지 이동 — 9명 전원 함께 이동</h4>
+          <p>
+            • <strong>1/24 밤 공항 → 호텔:</strong> <strong>11인승 대형 밴 예약 완료!</strong> (트립닷컴, 성인6+아동3, ₩55,792)<br />
+            • <strong>1/28 밤 호텔 → 공항:</strong> 9~11인승 프라이빗 밴 추가 예약 예정 (19:30~20:00 호텔 출발 권장)<br />
+            • <strong>현지 투어/외출:</strong> 일정 조율 후 9~12인승 밴(하이에이스 등) 일일 대절 여부 결정
+          </p>
+        </div>
+      </div>
+
+      <!-- Day-by-day skeleton -->
+      <div class="timeline-row">
+        <div class="day-card highlight">
+          <div class="day-tag">DAY 1 · 01.24 (일)</div>
+          <div class="day-title">인천 출발 → 발리 도착</div>
+          <div class="day-body">12:30~13:00 인천 T1 집결 → 15:10 출발 → 21:50 발리 도착 → 자동입국심사 → 11인승 밴으로 리조트 체크인</div>
+        </div>
+        <div class="day-card">
+          <div class="day-tag">DAY 2 · 01.25 (월)</div>
+          <div class="day-title">사누르 리조트 휴양</div>
+          <div class="day-body">늦은 아침 조식 후 리조트 수영장·사누르 비치 물놀이, 아이콘 발리 몰·마사지·해변 저녁식사 (여유로운 적응일)</div>
+        </div>
+        <div class="day-card">
+          <div class="day-tag">DAY 3 · 01.26 (화)</div>
+          <div class="day-title">스노클링 / 해양 액티비티</div>
+          <div class="day-body">사누르 항구 출발 스노클링(누사렘봉안/파당바이 등) 또는 아이 맞춤 체험(발리 사파리/워터봄) 가족 협의</div>
+        </div>
+        <div class="day-card">
+          <div class="day-tag">DAY 4 · 01.27 (수)</div>
+          <div class="day-title">발리 데이투어 or 자유일정</div>
+          <div class="day-body">우붓/울루와뚜 일일 차량 투어 또는 리조트 힐링 + 기념품 쇼핑 &amp; 스파 (아이들 체력 고려해 조율)</div>
+        </div>
+        <div class="day-card highlight">
+          <div class="day-tag">DAY 5~6 · 01.28(목)~29(금)</div>
+          <div class="day-title">체크아웃 → 인천 귀국</div>
+          <div class="day-body">낮 리조트 휴식·레이트 체크아웃 → 19:30~20:00 프라이빗 밴 공항 이동 → 23:05 출발 → 1/29 07:10 인천 도착</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PREPARATION STATUS -->
+    <section id="status">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Who Prepares What</div>
+          <h2 class="sec-title">📋 준비 완료 vs 앞으로 준비할 것</h2>
+          <p class="sec-desc">형네가 이미 준비한 항목과 재현이네·함께 준비해야 할 항목을 역할별로 구분했습니다.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="statusFilters">
+        <button class="filter-btn active" type="button" data-filter="all">전체 보기 (16)</button>
+        <button class="filter-btn" type="button" data-filter="done">✅ 형네 준비 완료 (5)</button>
+        <button class="filter-btn" type="button" data-filter="joint">🤝 함께 준비·협의 (4)</button>
+        <button class="filter-btn" type="button" data-filter="bro">👨‍👩‍👧‍👦 재현이네 준비 (3)</button>
+        <button class="filter-btn" type="button" data-filter="each">📌 두 가족 각자 준비 (4)</button>
+      </div>
+
+      <div class="prep-grid" id="prepGrid">
+        <!-- Done by 형네 -->
+        <article class="prep-card" data-status="done">
+          <div class="prep-card-top">
+            <h4>🏨 하얏트 리젠시 발리 4박 (3객실)</h4>
+            <span class="pill pill-done">형네 완료</span>
+          </div>
+          <p>패밀리 스위트 1실 + 스탠다드 2실(1/24~1/28) 포인트 예약 완료. 1/10경 엑스트라 베드·레이트 체크아웃 요청 메일 발송 예정.</p>
+          <div class="prep-meta"><span>공동 숙소</span><span class="prep-cost">포인트 완료 (₩0)</span></div>
+        </article>
+
+        <article class="prep-card" data-status="done">
+          <div class="prep-card-top">
+            <h4>🚐 1/24 밤 발리공항 → 호텔 픽업 (11인승)</h4>
+            <span class="pill pill-done">형네 완료</span>
+          </div>
+          <p>트립닷컴 11인승 대형 밴 예약 완료 (성인 6 + 아동 3 + 캐리어 수용). 21:50 도착 후 두 가족 함께 호텔로 이동합니다. (1/24 16:31 전 무료취소)</p>
+          <div class="prep-meta"><span>공동 9인 차량</span><span class="prep-cost">₩55,792 결제완료</span></div>
+        </article>
+
+        <article class="prep-card" data-status="done">
+          <div class="prep-card-top">
+            <h4>✈️ 형네 4인 왕복 항공권</h4>
+            <span class="pill pill-done">형네 완료</span>
+          </div>
+          <p>제주항공 7C5303(1/24 15:10) / 7C5304(1/28 23:05) 성인 4인 발권 완료. 무료 위탁수하물 1인 15kg 포함.</p>
+          <div class="prep-meta"><span>우리 가족 4인</span><span class="prep-cost">₩3,036,000 완료</span></div>
+        </article>
+
+        <article class="prep-card" data-status="done">
+          <div class="prep-card-top">
+            <h4>🛂 형네 4인 도착비자(e-VOA) + 관광세</h4>
+            <span class="pill pill-done">형네 완료</span>
+          </div>
+          <p>2026.12.24 기준 성인 4인분 인도네시아 e-VOA(Rp 50만/인) + 발리 관광세(Rp 15만/인) 신청 및 결제 완료.</p>
+          <div class="prep-meta"><span>우리 가족 4인</span><span class="prep-cost">₩188,284 완료</span></div>
+        </article>
+
+        <article class="prep-card" data-status="done">
+          <div class="prep-card-top">
+            <h4>🚕 형네 인천공항 왕복 콜밴</h4>
+            <span class="pill pill-done">형네 완료</span>
+          </div>
+          <p>1/24 낮 12:00 출발 / 1/29 오전 07:10 귀국 왕복 콜밴 예약 완료. 인천 1터미널에서 재현이네와 합류합니다.</p>
+          <div class="prep-meta"><span>우리 가족 개별</span><span class="prep-cost">₩170,000 확정</span></div>
+        </article>
+
+        <!-- Joint -->
+        <article class="prep-card" data-status="joint">
+          <div class="prep-card-top">
+            <h4>🚐 1/28 밤 호텔 → 발리공항 샌딩 (9~11인승)</h4>
+            <span class="pill pill-joint">함께 준비</span>
+          </div>
+          <p>귀국편(23:05 출발) 대비 19:30~20:00경 호텔 출발 프라이빗 밴 예약 필요. 도착 픽업과 동일하게 11인승 예약 권장.</p>
+          <div class="prep-meta"><span>공동 9인 차량</span><span class="prep-cost">예상 ₩56,000~70,000</span></div>
+        </article>
+
+        <article class="prep-card" data-status="joint">
+          <div class="prep-card-top">
+            <h4>📧 호텔 업그레이드·엑스트라 베드 메일</h4>
+            <span class="pill pill-joint">1/10 진행</span>
+          </div>
+          <p>1월 10일경 하얏트 리젠시 발리에 3객실 인접 배정, 아이들용 엑스트라 베드, 1/28 야간 비행용 레이트 체크아웃 요청 예정.</p>
+          <div class="prep-meta"><span>형네 발송 예정</span><span class="prep-cost">추가비용 현장확인</span></div>
+        </article>
+
+        <article class="prep-card" data-status="joint">
+          <div class="prep-card-top">
+            <h4>🏝️ 현지 투어·스노클링 &amp; 일일 차량 협의</h4>
+            <span class="pill pill-joint">일정 협의</span>
+          </div>
+          <p>스노클링 투어(사누르 항구→누사렘봉안/파당바이 등) 및 우붓·사파리 이동 시 9~12인승 밴(기사 포함) 일일 대절 여부 결정.</p>
+          <div class="prep-meta"><span>공동 선택</span><span class="prep-cost">밴 1일 약 ₩8~13만</span></div>
+        </article>
+
+        <article class="prep-card" data-status="joint">
+          <div class="prep-card-top">
+            <h4>💳 현지 공동 경비·환전 방식 정하기</h4>
+            <span class="pill pill-joint">사전 협의</span>
+          </div>
+          <p>트래블월렛/트래블로그 카드 결제 위주 + 팁·마사지·야시장용 소액 루피아 현금 준비. 공동 식대/차량비 정산 방식(균등 vs 인원비례) 합의.</p>
+          <div class="prep-meta"><span>두 가족 협의</span><span class="prep-cost">예산 탭에서 계산</span></div>
+        </article>
+
+        <!-- Brother's family specific -->
+        <article class="prep-card" data-status="bro">
+          <div class="prep-card-top">
+            <h4>🛂 재현이네 5인 도착비자(e-VOA) 사전 신청</h4>
+            <span class="pill pill-bro">재현이네 필수</span>
+          </div>
+          <p>성인 2 + 아동 3(12세·7세×2) <strong>전원 개별 신청</strong> 필수! 공식 사이트(evisa.imigrasi.go.id)에서 미리 발급하면 만 6세 이상 자동입국심사대 이용 가능.</p>
+          <div class="prep-meta"><span>5인 × Rp 500,000</span><span class="prep-cost">약 ₩181,000~190,000</span></div>
+        </article>
+
+        <article class="prep-card" data-status="bro">
+          <div class="prep-card-top">
+            <h4>🌺 재현이네 5인 발리 관광세 (Love Bali)</h4>
+            <span class="pill pill-bro">재현이네 필수</span>
+          </div>
+          <p>아동 포함 외국인 방문객 전원 1회 납부 필수! 공식 사이트(lovebali.baliprov.go.id) 결제 후 QR 바우처 이메일 저장.</p>
+          <div class="prep-meta"><span>5인 × Rp 150,000</span><span class="prep-cost">약 ₩54,300~58,000</span></div>
+        </article>
+
+        <article class="prep-card" data-status="bro">
+          <div class="prep-card-top">
+            <h4>🚗 재현이네 인천공항 왕복 이동편</h4>
+            <span class="pill pill-bro">재현이네 개별</span>
+          </div>
+          <p>1/24 낮 12:30~13:00 인천공항 1터미널 도착 목표. 자차 장기주차(약 5.5만원), 공항리무진, 5인 가족 콜밴 중 편한 방법 선택.</p>
+          <div class="prep-meta"><span>재현이네 5인</span><span class="prep-cost">약 ₩55,000~180,000</span></div>
+        </article>
+
+        <!-- Both families separately -->
+        <article class="prep-card" data-status="each">
+          <div class="prep-card-top">
+            <h4>📱 디지털 입국카드 (All Indonesia)</h4>
+            <span class="pill pill-each">전원 필수 · D-3</span>
+          </div>
+          <p><strong>2027.01.21(목)~01.24(일)</strong> 사이에 두 가족 모두 작성! 입국·세관·건강검역 통합 양식이며 가족 단위 일괄 제출 후 QR 캡처.</p>
+          <div class="prep-meta"><span>두 가족 9인 전원</span><span class="prep-cost">무료 (₩0)</span></div>
+        </article>
+
+        <article class="prep-card" data-status="each">
+          <div class="prep-card-top">
+            <h4>🛡️ 해외 여행자 보험 가입 (1/24~1/29)</h4>
+            <span class="pill pill-each">각 가족 가입</span>
+          </div>
+          <p>보장기간 1/24 12:00 ~ 1/29 10:00 (6일). 발리 밸리(장염)·물놀이 상해 의료비 3천~5천만 원 및 항공기 지연 보장 추천.</p>
+          <div class="prep-meta"><span>1인 약 ₩1~1.3만</span><span class="prep-cost">가족당 ₩4~6.5만</span></div>
+        </article>
+
+        <article class="prep-card" data-status="each">
+          <div class="prep-card-top">
+            <h4>📶 인도네시아 eSIM / 로밍 준비</h4>
+            <span class="pill pill-each">각 가족 준비</span>
+          </div>
+          <p>발리 현지 수신율이 좋은 <strong>Telkomsel 망</strong> 기반 5일 eSIM 추천 (성인 스마트폰 기준). 출국 전 한국에서 미리 QR 등록!</p>
+          <div class="prep-meta"><span>1회선 약 ₩7~10,000</span><span class="prep-cost">가족당 ₩1.8~4만</span></div>
+        </article>
+
+        <article class="prep-card" data-status="each">
+          <div class="prep-card-top">
+            <h4>🤿 스노클링 &amp; 물놀이 장비 챙기기</h4>
+            <span class="pill pill-each">각 가족 준비</span>
+          </div>
+          <p><strong>키즈용 스노클링 마스크(7세·12세)</strong>, 가족 전원 <strong>아쿠아슈즈</strong>, 7세 구명조끼/암튜브, 래쉬가드, 방수팩, 리프세이프 선크림 등.</p>
+          <div class="prep-meta"><span>보유 장비 확인 후 구매</span><span class="prep-cost">가족당 ₩0~12만</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: BALI ENTRY 3 STEPS -->
+    <section id="entry">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Mandatory Entry Guide</div>
+          <h2 class="sec-title">🛂 발리 입국 필수 3종 서류 (공식 링크)</h2>
+          <p class="sec-desc">출발 전 온라인으로 3가지만 끝내두면 밤 9시 50분 발리 도착 후 대기 없이 빠르게 리조트로 갈 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <!-- Step 1: e-VOA -->
+        <div class="entry-card">
+          <div class="entry-head">
+            <span class="entry-step-num">1</span>
+            <div>
+              <div class="entry-title">전자 도착비자 (e-VOA)</div>
+              <div class="entry-sub">형네 4인 완료 · <strong>재현이네 5인 신청 필요</strong></div>
+            </div>
+          </div>
+          <dl class="entry-kv">
+            <dt>비용</dt><dd>Rp 500,000 / 1인 (약 ₩38,000, 카드수수료 포함)</dd>
+            <dt>대상</dt><dd>성인·아동 구분 없이 <strong>전원 필수</strong> (30일 체류)</dd>
+            <dt>신청 시기</dt><dd>지금 바로 가능 (발급 후 90일 내 입국)</dd>
+            <dt>준비물</dt><dd>여권 사본(만료일 2027.07.24 이후), 증명사진 파일, 숙소 주소, 해외결제 카드</dd>
+          </dl>
+          <p style="font-size:13px;color:var(--ink-sub)">
+            ✅ <strong>가족 꿀팁:</strong> 한국 전자여권 + e-VOA 사전 발급 시 <strong>만 6세 이상 전원 자동입국심사대(Autogate)</strong> 통과 가능! (7세·12세 아이들도 이용 가능, 혹시 키가 안 닿으면 옆 가족 전용 창구로 바로 안내해 줍니다.)
+          </p>
+          <a class="btn-link" href="https://evisa.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">공식 e-VOA 신청 사이트 열기 ↗</a>
+        </div>
+
+        <!-- Step 2: Love Bali -->
+        <div class="entry-card">
+          <div class="entry-head">
+            <span class="entry-step-num">2</span>
+            <div>
+              <div class="entry-title">발리 관광세 (Love Bali)</div>
+              <div class="entry-sub">형네 4인 완료 · <strong>재현이네 5인 결제 필요</strong></div>
+            </div>
+          </div>
+          <dl class="entry-kv">
+            <dt>비용</dt><dd>Rp 150,000 / 1인 (약 ₩11,000, 1회 납부)</dd>
+            <dt>대상</dt><dd><strong>유아·아동 포함 외국인 전원</strong> 필수</dd>
+            <dt>신청 시기</dt><dd>출발 전 언제든 가능 (e-VOA와 함께 처리 추천)</dd>
+            <dt>보관 방법</dt><dd>결제 후 이메일로 오는 <strong>QR 바우처 캡처/PDF 저장</strong></dd>
+          </dl>
+          <p style="font-size:13px;color:var(--ink-sub)">
+            ⚠️ <strong>주의:</strong> 검색 상단에 뜨는 사설 대행 사이트는 수수료를 5~10배 받습니다. 반드시 발리 주정부 공식 도메인(<code>lovebali.baliprov.go.id</code>)만 이용하세요!
+          </p>
+          <a class="btn-link" href="https://lovebali.baliprov.go.id/" target="_blank" rel="noopener noreferrer">공식 Love Bali 관광세 납부 ↗</a>
+        </div>
+
+        <!-- Step 3: All Indonesia -->
+        <div class="entry-card">
+          <div class="entry-head">
+            <span class="entry-step-num">3</span>
+            <div>
+              <div class="entry-title">디지털 입국카드 (All Indonesia)</div>
+              <div class="entry-sub"><strong>두 가족 9인 전원 필수 (D-3 오픈)</strong></div>
+            </div>
+          </div>
+          <dl class="entry-kv">
+            <dt>비용</dt><dd><strong>무료 (₩0)</strong></dd>
+            <dt>통합 내용</dt><dd>입국신고서 + 세관신고(e-CD) + 건강검역 <strong>1회 통합</strong></dd>
+            <dt>작성 시기</dt><dd><strong>2027.01.21(목) ~ 01.24(일)</strong> (도착 72시간 이내)</dd>
+            <dt>입력 정보</dt><dd>여권 정보, 편명 <code>7C5303</code>, e-VOA 번호, 호텔 주소</dd>
+          </dl>
+          <p style="font-size:13px;color:var(--ink-sub)">
+            ✅ <strong>가족 꿀팁:</strong> 별도 앱 설치 없이 모바일 웹에서 바로 작성 가능하며, <strong>한 가족 인원을 한 번에 묶어 등록</strong>한 뒤 발급된 QR코드를 캡처해 두면 세관 통과가 10초 만에 끝납니다!
+          </p>
+          <a class="btn-link" href="https://allindonesia.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">공식 All Indonesia 입국카드 ↗</a>
+        </div>
+      </div>
+
+      <div class="alert-box alert-warn">
+        <span style="font-size:18px;line-height:1">⚠️</span>
+        <div>
+          <strong>최우선 확인 — 여권 유효기간 (6개월 규정):</strong>
+          인도네시아 입국일(2027.01.24) 기준 여권 잔여 유효기간이 <strong>6개월 이상 (2027년 7월 24일 이후 만료)</strong>이어야 합니다.
+          아이들 여권은 유효기간이 5년으로 짧으니 지금 바로 두 가족 전원 여권 만료일과 훼손 여부를 꼭 확인해 주세요!
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INTERACTIVE BUDGET -->
+    <section id="budget">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Interactive Budget Estimator</div>
+          <h2 class="sec-title">💰 가족별 비용 정리 &amp; 예상 경비 시뮬레이터</h2>
+          <p class="sec-desc">확정된 비용과 앞으로 들 예상 비용을 정리했습니다. 숫자를 직접 수정하면 가족별 총액과 공동 경비 정산이 즉시 계산됩니다.</p>
+        </div>
+      </div>
+
+      <!-- FX Converter Bar -->
+      <div class="fx-bar">
+        <div class="fx-group">
+          <strong>💱 기준 환율:</strong>
+          <span>Rp 1,000 =</span>
+          <input class="fx-input" id="fxRate" type="number" step="0.1" value="72.42" aria-label="1000루피아당 원화" />
+          <span>원</span>
+          <span style="color:var(--ink-muted);font-size:12.5px">(스프레드시트 기준 ₩72.42)</span>
+        </div>
+        <div class="fx-group">
+          <strong>빠른 환산:</strong>
+          <input class="fx-input fx-input-wide" id="quickIdr" type="number" step="10000" value="650000" aria-label="루피아 입력" />
+          <span>IDR ≈</span>
+          <strong style="color:var(--primary-dark)" id="quickKrw">₩47,073</strong>
+        </div>
+      </div>
+
+      <!-- View Controls -->
+      <div class="sim-controls">
+        <label class="sim-toggle">
+          <input type="checkbox" id="toggleIncludeFlight" checked />
+          항공권 포함해서 총액 보기
+        </label>
+        <label class="sim-toggle">
+          <input type="checkbox" id="toggleIncludeLocal" checked />
+          현지 식비·투어 예상치 포함
+        </label>
+        <div style="display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:wrap">
+          <span style="font-weight:700;color:var(--ink-sub)">공동 경비 분담 방식:</span>
+          <select class="form-select" id="splitMode" style="width:auto;padding:6px 10px;font-size:13px">
+            <option value="headcount">인원 비례 (형네 4/9 · 재현이네 5/9)</option>
+            <option value="half">가족 균등 (50% : 50%)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Summary KPI boxes -->
+      <div class="budget-summary-grid">
+        <div class="sum-box warm">
+          <div class="sum-label">👨‍👩‍👧‍👦 재현이네 (5인) 예상 총비용</div>
+          <div class="sum-amount" id="sumBroTotal">₩0</div>
+          <div class="sum-sub" id="sumBroSub">사전필수 + 공동분담 + 현지예상</div>
+        </div>
+        <div class="sum-box">
+          <div class="sum-label">👨‍👩‍👧‍👦 우리 가족 (4인) 예상 총비용</div>
+          <div class="sum-amount" id="sumMeTotal">₩0</div>
+          <div class="sum-sub" id="sumMeSub">기결제 완료 + 추가예상</div>
+        </div>
+        <div class="sum-box primary">
+          <div class="sum-label">🌴 두 가족 전체 합계 (9인 · 숙박 ₩0)</div>
+          <div class="sum-amount" id="sumGrandTotal">₩0</div>
+          <div class="sum-sub" id="sumJointNote">공동 차량·투어 정산 기준</div>
+        </div>
+      </div>
+
+      <!-- Interactive Cost Table -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>항목</th>
+              <th>구분</th>
+              <th>상태</th>
+              <th class="num">우리 가족 (4인)</th>
+              <th class="num">재현이네 (5인)</th>
+              <th>산출 근거 / 메모 (직접 수정 가능)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>🏨 하얏트 리젠시 발리 (4박·3실)</strong></td>
+              <td><span class="pill pill-joint">공동</span></td>
+              <td><span class="pill pill-done">예약완료</span></td>
+              <td class="num"><strong>₩0</strong></td>
+              <td class="num"><strong>₩0</strong></td>
+              <td style="color:var(--ink-sub);font-size:12.5px">하얏트 포인트 예약 완료 (유료 기준 약 ₩400~500만 상당 절약!)</td>
+            </tr>
+            <tr class="flight-row">
+              <td><strong>✈️ 왕복 항공권 (제주항공)</strong></td>
+              <td><span class="pill pill-each">개별</span></td>
+              <td><span class="pill pill-me">형네완료</span></td>
+              <td class="num">
+                <input class="inline-num" type="number" step="10000" id="costMeFlight" value="3036000" />
+              </td>
+              <td class="num">
+                <input class="inline-num" type="number" step="10000" id="costBroFlight" value="3795000" />
+              </td>
+              <td style="color:var(--ink-sub);font-size:12.5px">형네 4인 ₩3,036,000(1인 ₩75.9만). 재현이네는 실제 발권가로 수정하세요!</td>
+            </tr>
+            <tr>
+              <td><strong>🛂 도착비자 (e-VOA) + 관광세</strong></td>
+              <td><span class="pill pill-each">개별</span></td>
+              <td><span class="pill pill-bro">재현이네 필요</span></td>
+              <td class="num"><strong id="costMeVisaDisp">₩188,284</strong></td>
+              <td class="num"><strong id="costBroVisaDisp" style="color:var(--accent)">₩242,000</strong></td>
+              <td style="color:var(--ink-sub);font-size:12.5px">1인 Rp 650,000 + 카드수수료(약 3%). 형네 12/24 완료 / 재현이네 5인 사전결제 필요</td>
+            </tr>
+            <tr>
+              <td><strong>🚕 인천공항 왕복 이동</strong></td>
+              <td><span class="pill pill-each">개별</span></td>
+              <td><span class="pill pill-bro">재현이네 선택</span></td>
+              <td class="num">
+                <input class="inline-num" type="number" step="5000" id="costMeIcn" value="170000" />
+              </td>
+              <td class="num">
+                <input class="inline-num" type="number" step="5000" id="costBroIcn" value="60000" />
+              </td>
+              <td style="color:var(--ink-sub);font-size:12.5px">형네 콜밴 ₩17만 완료 / 재현이네 기본값 자차주차(₩6만) — 콜밴이면 ₩17만으로 수정</td>
+            </tr>
+            <tr>
+              <td><strong>🚐 발리 공항 픽업 (1/24·11인승)</strong></td>
+              <td><span class="pill pill-joint">공동</span></td>
+              <td><span class="pill pill-done">형네선결제</span></td>
+              <td class="num" id="costMePickupDisp">₩24,796</td>
+              <td class="num" id="costBroPickupDisp">₩30,996</td>
+              <td style="color:var(--ink-sub);font-size:12.5px">총 <strong>₩55,792</strong> (트립닷컴 완료) — 상단 분담 방식에 따라 자동 계산</td>
+            </tr>
+            <tr>
+              <td><strong>🚐 발리 공항 샌딩 (1/28·11인승)</strong></td>
+              <td><span class="pill pill-joint">공동</span></td>
+              <td><span class="pill pill-joint">예약예정</span></td>
+              <td class="num" id="costMeSendDisp">₩26,667</td>
+              <td class="num" id="costBroSendDisp">₩33,333</td>
+              <td style="color:var(--ink-sub);font-size:12.5px">
+                총 예상 <input class="inline-num" style="width:90px;padding:3px 6px" type="number" step="5000" id="costJointSend" value="60000" /> 원 (공동 분담)
+              </td>
+            </tr>
+            <tr>
+              <td><strong>🛡️ 여행자 보험 (6일 기준)</strong></td>
+              <td><span class="pill pill-each">개별</span></td>
+              <td><span class="pill pill-each">가입필요</span></td>
+              <td class="num">
+                <input class="inline-num" type="number" step="5000" id="costMeIns" value="48000" />
+              </td>
+              <td class="num">
+                <input class="inline-num" type="number" step="5000" id="costBroIns" value="58000" />
+              </td>
+              <td style="color:var(--ink-sub);font-size:12.5px">1인 약 ₩10,000~₩13,000 기준 (삼성화재·KB 등 비교 가입)</td>
+            </tr>
+            <tr>
+              <td><strong>📶 통신 (eSIM / 로밍)</strong></td>
+              <td><span class="pill pill-each">개별</span></td>
+              <td><span class="pill pill-each">준비필요</span></td>
+              <td class="num">
+                <input class="inline-num" type="number" step="2000" id="costMeSim" value="36000" />
+              </td>
+              <td class="num">
+                <input class="inline-num" type="number" step="2000" id="costBroSim" value="18000" />
+              </td>
+              <td style="color:var(--ink-sub);font-size:12.5px">성인 스마트폰 기준 (형네 4회선 / 재현이네 2회선 × 약 ₩9,000)</td>
+            </tr>
+            <tr>
+              <td><strong>🤿 스노클링·물놀이 장비 구입</strong></td>
+              <td><span class="pill pill-each">개별</span></td>
+              <td><span class="pill pill-each">보유확인</span></td>
+              <td class="num">
+                <input class="inline-num" type="number" step="10000" id="costMeGear" value="60000" />
+              </td>
+              <td class="num">
+                <input class="inline-num" type="number" step="10000" id="costBroGear" value="100000" />
+              </td>
+              <td style="color:var(--ink-sub);font-size:12.5px">키즈 스노클링 마스크·아쿠아슈즈·암튜브 등 (기존 보유분 있으면 0원 입력)</td>
+            </tr>
+            <tr class="local-row">
+              <td><strong>🍽️ 현지 식비·카페·간식 (4.5일)</strong></td>
+              <td><span class="pill pill-joint">예상</span></td>
+              <td><span class="pill pill-warn">현지결제</span></td>
+              <td class="num">
+                <input class="inline-num" type="number" step="50000" id="costMeFood" value="700000" />
+              </td>
+              <td class="num">
+                <input class="inline-num" type="number" step="50000" id="costBroFood" value="750000" />
+              </td>
+              <td style="color:var(--ink-sub);font-size:12.5px">1인 1일 약 ₩3.5~4만 기준 (호텔·사누르 레스토랑·카페·음료 넉넉히)</td>
+            </tr>
+            <tr class="local-row">
+              <td><strong>🚤 현지 스노클링·일일차량·마사지</strong></td>
+              <td><span class="pill pill-joint">공동/선택</span></td>
+              <td><span class="pill pill-warn">일정협의</span></td>
+              <td class="num" id="costMeTourDisp">₩400,000</td>
+              <td class="num" id="costBroTourDisp">₩500,000</td>
+              <td style="color:var(--ink-sub);font-size:12.5px">
+                9인 총 예상 <input class="inline-num" style="width:105px;padding:3px 6px" type="number" step="50000" id="costJointTour" value="900000" /> 원 (차량 대절+스노클링+스파 등)
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Visual Cost Composition Bar -->
+      <div class="bar-chart">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px">
+          <strong style="font-size:14px">📊 재현이네 (5인) 예상 비용 구성 비중</strong>
+          <span style="font-size:12.5px;color:var(--ink-muted)" id="broExclFlightHint">항공권 제외 준비+현지비: ₩0</span>
+        </div>
+        <div class="bar-track" id="broBarTrack"></div>
+        <div class="bar-legend" id="broBarLegend"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: INTERACTIVE CHECKLIST -->
+    <section id="checklist">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Interactive Family Checklist</div>
+          <h2 class="sec-title">✅ 가족 여행 준비 체크리스트 (직접 추가 가능)</h2>
+          <p class="sec-desc">체크 상태와 새로 추가한 항목은 이 기기 브라우저에 자동 저장됩니다. 필요한 준비물을 자유롭게 추가해 보세요!</p>
+        </div>
+      </div>
+
+      <!-- Add New Item Form -->
+      <form class="add-form" id="addCheckForm" autocomplete="off">
+        <select class="form-select" id="newCat" aria-label="카테고리">
+          <option value="docs">🛂 입국 서류·예약</option>
+          <option value="finance">🏥 보험·통신·금융</option>
+          <option value="swim">🤿 스노클링·물놀이</option>
+          <option value="health">🌧️ 우기·상비약·생활</option>
+          <option value="flight">🚗 공항·기내·아이용품</option>
+        </select>
+        <select class="form-select" id="newOwner" aria-label="담당">
+          <option value="each">각 가족</option>
+          <option value="bro">재현이네</option>
+          <option value="joint">공동</option>
+          <option value="me">형네</option>
+        </select>
+        <input class="form-input span-2" id="newText" type="text" placeholder="추가할 준비물이나 할 일을 입력하세요 (예: 아이들 튜브 2개, 방수카메라)" required />
+        <input class="form-input" id="newNote" type="text" placeholder="메모 (선택)" />
+        <button class="btn-primary" type="submit">+ 항목 추가</button>
+      </form>
+
+      <!-- Filters & Actions -->
+      <div class="checklist-toolbar">
+        <div class="filter-bar" style="margin-bottom:0" id="checkFilters">
+          <button class="filter-btn active" type="button" data-cfilter="all">전체</button>
+          <button class="filter-btn" type="button" data-cfilter="todo">미완료만</button>
+          <button class="filter-btn" type="button" data-cfilter="bro">재현이네</button>
+          <button class="filter-btn" type="button" data-cfilter="joint">공동</button>
+          <button class="filter-btn" type="button" data-cfilter="each">각 가족</button>
+          <button class="filter-btn" type="button" data-cfilter="me">형네</button>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn-ghost" type="button" onclick="copyShareSummary()">📋 미완료 목록 복사</button>
+          <button class="btn-ghost" type="button" onclick="resetChecklist()">↺ 기본값 초기화</button>
+        </div>
+      </div>
+
+      <div id="checklistContainer"></div>
+    </section>
+
+    <!-- SECTION 6: PRACTICAL BALI TIPS -->
+    <section id="tips">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Sanur &amp; Kids Practical Guide</div>
+          <h2 class="sec-title">🤿 스노클링 장비 &amp; 1월 발리 가족여행 꿀팁</h2>
+          <p class="sec-desc">7세·12세 아이들과 함께하는 1월 사누르 여행에서 실제로 도움이 되는 핵심 팁만 모았습니다.</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="tip-card">
+          <h4>🤿 스노클링 장비 — 챙길 것 vs 대여</h4>
+          <ul>
+            <li><strong>키즈용 마스크는 한국에서 준비 강력 추천!</strong> 현지 투어 장비는 성인 기준이라 7세·12세 아이들 얼굴에 크고 물이 잘 들어옵니다.</li>
+            <li><strong>아쿠아슈즈는 전원 필수:</strong> 사누르 해변과 스노클링 해변 바닥에 산호 조각이 많아 맨발은 다치기 쉽습니다.</li>
+            <li><strong>구명조끼/암튜브:</strong> 보트 투어 시 구명조끼는 대여해 주지만, 리조트 풀·해변용으로 7세 아이들 암튜브·퍼들점퍼를 챙기면 훨씬 안전하고 편해요.</li>
+            <li><strong>오리발(핀):</strong> 부피와 무게(15kg 제한)가 크므로 현지 스노클링 투어 대여를 추천합니다.</li>
+          </ul>
+        </div>
+
+        <div class="tip-card">
+          <h4>🌧️ 1월 우기 날씨 &amp; 건강 (발리 밸리)</h4>
+          <ul>
+            <li><strong>날씨:</strong> 26~31℃의 무더운 우기! 하루 1~2회 짧은 스콜이 내릴 수 있어 <strong>초경량 접이식 우산/우비</strong>와 여벌 옷을 넉넉히 챙기세요.</li>
+            <li><strong>발리 밸리 예방:</strong> 양치·얼음·생수 주의! 아이들은 리조트에서도 <strong>생수로 양치</strong>하고, 샤워기 여행용 필터를 챙기면 피부 트러블 예방에 좋습니다.</li>
+            <li><strong>상비약:</strong> 지사제, 유산균, 경구수액(포카리 분말), 어린이 해열제, 보트 멀미약, <strong>모기 기피제(필수)</strong>.</li>
+            <li><strong>전기/콘센트:</strong> 한국과 같은 <strong>220V C/F형</strong>이라 변환 어댑터(돼지코) 불필요! 멀티포트 충전기만 챙기세요.</li>
+          </ul>
+        </div>
+
+        <div class="tip-card">
+          <h4>✈️ 제주항공 15kg &amp; 사누르 즐기기</h4>
+          <ul>
+            <li><strong>위탁수하물 15kg 체크:</strong> 4박 5일 여름옷 위주라 넉넉하지만, 물놀이 장비+기념품이 늘면 초과될 수 있으니 휴대용 저울이 유용해요.</li>
+            <li><strong>기내 반입 주의:</strong> 보조배터리·전자담배·라이터는 반드시 기내 수하물! 7시간 비행이라 기내 얇은 가디건과 아이들 오프라인 영상/간식 추천.</li>
+            <li><strong>사누르 지역 장점:</strong> 파도가 잔잔해 아이들 해변 놀이에 좋고, 리조트 근처 <strong>아이콘 발리 몰</strong>(냉방 쾌적, 식당·마트·기념품), 누사렘봉안행 <strong>사누르 항구</strong>가 가까워 동선이 아주 편합니다.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="alert-box alert-info">
+        <span style="font-size:18px;line-height:1">📞</span>
+        <div>
+          <strong>발리 긴급 연락처 (저장해 두면 안심):</strong>
+          주인도네시아 대한민국 대사관 발리 분관 <strong>+62-361-445-5076</strong> · 외교부 영사콜센터(24시간) <strong>+82-2-3210-0404</strong> · 현지 긴급구급/경찰 <strong>112</strong>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      2027 발리 두 가족 여행 공유 가이드 · 최종 정리 2026.12.27 · 개인 예약번호·결제카드·회원번호 등 민감 정보는 제외하고 구성했습니다.<br />
+      입국 규정 및 비용은 현지 사정과 환율에 따라 일부 변동될 수 있으므로 출발 전 공식 사이트를 최종 확인해 주세요.
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // ---------- D-Day Calculation ----------
+    function updateDDay() {
+      const target = new Date('2027-01-24T00:00:00+09:00');
+      const now = new Date();
+      const todayKst = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const targetDay = new Date(2027, 0, 24);
+      const diff = Math.ceil((targetDay - todayKst) / (1000 * 60 * 60 * 24));
+      const badge = document.getElementById('ddayBadge');
+      if (diff > 0) badge.textContent = `출발까지 D-${diff}`;
+      else if (diff === 0) badge.textContent = '🎉 오늘 발리 출발!';
+      else if (diff >= -5) badge.textContent = `🌴 발리 여행 Day ${Math.abs(diff) + 1}`;
+      else badge.textContent = '2027.01.24~28 발리 여행';
+    }
+
+    // ---------- Toast & Copy ----------
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+      } else {
+        fallbackCopy(text, msg);
+      }
+    }
+
+    function fallbackCopy(text, msg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(msg);
+      } catch (e) {
+        showToast('복사에 실패했습니다. 직접 선택해 복사해 주세요.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // ---------- Section 2 Filter ----------
+    document.querySelectorAll('#statusFilters .filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#statusFilters .filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('#prepGrid .prep-card').forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.status === filter) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // ---------- Section 4 Budget Calculator ----------
+    const FIXED_ME_VISA = 188284; // 12/24 실제 결제 완료 금액
+    const FIXED_JOINT_PICKUP = 55792; // 트립닷컴 11인승 예약 완료 금액
+
+    function fmtKrw(n) {
+      return '₩' + Math.round(n).toLocaleString('ko-KR');
+    }
+
+    function getNum(id) {
+      return Math.max(0, Number(document.getElementById(id).value) || 0);
+    }
+
+    function recalcBudget() {
+      const fx = Math.max(10, Number(document.getElementById('fxRate').value) || 72.42);
+      const quickIdr = Math.max(0, Number(document.getElementById('quickIdr').value) || 0);
+      document.getElementById('quickKrw').textContent = fmtKrw((quickIdr / 1000) * fx);
+
+      const includeFlight = document.getElementById('toggleIncludeFlight').checked;
+      const includeLocal = document.getElementById('toggleIncludeLocal').checked;
+      const splitMode = document.getElementById('splitMode').value;
+
+      const meRatio = splitMode === 'half' ? 0.5 : 4 / 9;
+      const broRatio = splitMode === 'half' ? 0.5 : 5 / 9;
+
+      // Toggle visual rows
+      document.querySelectorAll('.flight-row').forEach(r => r.style.opacity = includeFlight ? '1' : '0.4');
+      document.querySelectorAll('.local-row').forEach(r => r.style.opacity = includeLocal ? '1' : '0.4');
+
+      // Visa + Tax for brother's family (5 people * Rp 650,000 * ~1.03 card fee)
+      const broVisaRaw = 5 * 650 * fx * 1.03;
+      const broVisa = Math.round(broVisaRaw / 100) * 100;
+      document.getElementById('costBroVisaDisp').textContent = fmtKrw(broVisa);
+
+      // Joint transport & tour
+      const jointSend = getNum('costJointSend');
+      const jointTour = getNum('costJointTour');
+
+      const mePickup = FIXED_JOINT_PICKUP * meRatio;
+      const broPickup = FIXED_JOINT_PICKUP * broRatio;
+      const meSend = jointSend * meRatio;
+      const broSend = jointSend * broRatio;
+      const meTour = jointTour * meRatio;
+      const broTour = jointTour * broRatio;
+
+      document.getElementById('costMePickupDisp').textContent = fmtKrw(mePickup);
+      document.getElementById('costBroPickupDisp').textContent = fmtKrw(broPickup);
+      document.getElementById('costMeSendDisp').textContent = fmtKrw(meSend);
+      document.getElementById('costBroSendDisp').textContent = fmtKrw(broSend);
+      document.getElementById('costMeTourDisp').textContent = fmtKrw(meTour);
+      document.getElementById('costBroTourDisp').textContent = fmtKrw(broTour);
+
+      // Individual inputs
+      const meFlight = includeFlight ? getNum('costMeFlight') : 0;
+      const broFlight = includeFlight ? getNum('costBroFlight') : 0;
+      const meIcn = getNum('costMeIcn');
+      const broIcn = getNum('costBroIcn');
+      const meIns = getNum('costMeIns');
+      const broIns = getNum('costBroIns');
+      const meSim = getNum('costMeSim');
+      const broSim = getNum('costBroSim');
+      const meGear = getNum('costMeGear');
+      const broGear = getNum('costBroGear');
+      const meFood = includeLocal ? getNum('costMeFood') : 0;
+      const broFood = includeLocal ? getNum('costBroFood') : 0;
+      const meTourInc = includeLocal ? meTour : 0;
+      const broTourInc = includeLocal ? broTour : 0;
+
+      const mePrepOnly = FIXED_ME_VISA + meIcn + mePickup + meSend + meIns + meSim + meGear;
+      const broPrepOnly = broVisa + broIcn + broPickup + broSend + broIns + broSim + broGear;
+
+      const meTotal = meFlight + mePrepOnly + meFood + meTourInc;
+      const broTotal = broFlight + broPrepOnly + broFood + broTourInc;
+      const grandTotal = meTotal + broTotal;
+
+      // Already paid by 형네 (flight + visa + icn + full pickup)
+      const meAlreadyPaid = (includeFlight ? getNum('costMeFlight') : 0) + FIXED_ME_VISA + meIcn + FIXED_JOINT_PICKUP;
+
+      document.getElementById('sumBroTotal').textContent = fmtKrw(broTotal);
+      document.getElementById('sumBroSub').textContent =
+        `사전필수·이동·장비 ${fmtKrw(broPrepOnly)}` +
+        (includeLocal ? ` + 현지식비·투어 ${fmtKrw(broFood + broTourInc)}` : '');
+
+      document.getElementById('sumMeTotal').textContent = fmtKrw(meTotal);
+      document.getElementById('sumMeSub').textContent =
+        `기확정 약 ${fmtKrw(meAlreadyPaid - broPickup)} · 추가예상 ${fmtKrw(Math.max(0, meTotal - (meAlreadyPaid - broPickup)))}`;
+
+      document.getElementById('sumGrandTotal').textContent = fmtKrw(grandTotal);
+      const jointTotal = FIXED_JOINT_PICKUP + jointSend + (includeLocal ? jointTour : 0);
+      document.getElementById('sumJointNote').textContent =
+        `공동항목 ${fmtKrw(jointTotal)} (${splitMode === 'half' ? '가족 5:5' : '인원 4:5'} 분담 · 1/24 밴 선결제 포함)`;
+
+      // Update Brother's cost breakdown bar
+      const broExclFlight = broPrepOnly + broFood + broTourInc;
+      document.getElementById('broExclFlightHint').textContent =
+        `항공권 제외 준비+현지비 합계: ${fmtKrw(broExclFlight)} (1인 평균 ${fmtKrw(broExclFlight / 5)})`;
+
+      const segments = [
+        { label: '항공권', val: broFlight, color: '#0d6960' },
+        { label: '비자·관광세', val: broVisa, color: '#d96b27' },
+        { label: '공항이동·보험·eSIM·장비', val: broIcn + broPickup + broSend + broIns + broSim + broGear, color: '#1b6ea8' },
+        { label: '현지 식비·투어', val: broFood + broTourInc, color: '#8b5cf6' }
+      ].filter(s => s.val > 0);
+
+      const totalForBar = segments.reduce((a, b) => a + b.val, 0) || 1;
+      document.getElementById('broBarTrack').innerHTML = segments.map(s =>
+        `<div class="bar-seg" style="width:${(s.val / totalForBar * 100).toFixed(1)}%;background:${s.color}" title="${s.label}: ${fmtKrw(s.val)}"></div>`
+      ).join('');
+
+      document.getElementById('broBarLegend').innerHTML = segments.map(s =>
+        `<span><i class="legend-dot" style="background:${s.color}"></i>${s.label} <strong>${fmtKrw(s.val)}</strong> (${Math.round(s.val / totalForBar * 100)}%)</span>`
+      ).join('');
+    }
+
+    ['fxRate', 'quickIdr', 'toggleIncludeFlight', 'toggleIncludeLocal', 'splitMode',
+     'costMeFlight', 'costBroFlight', 'costMeIcn', 'costBroIcn', 'costJointSend',
+     'costMeIns', 'costBroIns', 'costMeSim', 'costBroSim', 'costMeGear', 'costBroGear',
+     'costMeFood', 'costBroFood', 'costJointTour'
+    ].forEach(id => {
+      document.getElementById(id).addEventListener('input', recalcBudget);
+      document.getElementById(id).addEventListener('change', recalcBudget);
+    });
+
+    // ---------- Section 5 Interactive Checklist ----------
+    const STORAGE_KEY = 'bali_family_trip_2027_checklist_v1';
+
+    const CATEGORIES = {
+      docs: { title: '입국 서류 · 예약', icon: '🛂' },
+      finance: { title: '보험 · 통신 · 금융', icon: '🏥' },
+      swim: { title: '스노클링 · 물놀이 장비', icon: '🤿' },
+      health: { title: '1월 우기 · 상비약 · 생활용품', icon: '🌧️' },
+      flight: { title: '공항 이동 · 기내 · 아이용품', icon: '🚗' }
+    };
+
+    const OWNER_META = {
+      me: { label: '형네', cls: 'pill-me' },
+      bro: { label: '재현이네', cls: 'pill-bro' },
+      joint: { label: '공동', cls: 'pill-joint' },
+      each: { label: '각 가족', cls: 'pill-each' }
+    };
+
+    const DEFAULT_ITEMS = [
+      // docs
+      { id: 'd1', cat: 'docs', owner: 'me', text: '하얏트 리젠시 발리 4박 3객실 예약 (스위트 1 + 스탠다드 2)', note: '포인트 예약 완료 (1/21까지 무료취소)', checked: true },
+      { id: 'd2', cat: 'docs', owner: 'me', text: '1/24 발리 도착 공항 픽업 11인승 밴 예약 (트립닷컴)', note: '성인6+아동3, ₩55,792 결제 완료', checked: true },
+      { id: 'd3', cat: 'docs', owner: 'me', text: '형네 4인 도착비자(e-VOA) + 발리 관광세 사전 결제', note: '2026.12.24 결제 완료 (₩188,284)', checked: true },
+      { id: 'd4', cat: 'docs', owner: 'each', text: '전원 여권 유효기간 확인 (2027.07.24 이후 만료) 및 전자여권 확인', note: '특히 아이들 5년 여권 만료일 꼭 체크!', checked: false },
+      { id: 'd5', cat: 'docs', owner: 'bro', text: '재현이네 5인 도착비자(e-VOA) 온라인 사전 신청', note: 'evisa.imigrasi.go.id · 1인 Rp 500,000 (7세·12세 포함 전원)', checked: false },
+      { id: 'd6', cat: 'docs', owner: 'bro', text: '재현이네 5인 발리 관광세(Love Bali) 사전 납부 + QR 저장', note: 'lovebali.baliprov.go.id · 1인 Rp 150,000 (아동 포함)', checked: false },
+      { id: 'd7', cat: 'docs', owner: 'each', text: '디지털 입국카드(All Indonesia) 작성 + QR 캡처 [1/21~1/24]', note: 'allindonesia.imigrasi.go.id · 무료, 도착 72시간 전부터 가능', checked: false },
+      { id: 'd8', cat: 'docs', owner: 'me', text: '1/10경 하얏트 호텔 요청 메일 발송', note: '엑스트라 베드, 인접 객실 배정, 1/28 레이트 체크아웃 요청', checked: false },
+      { id: 'd9', cat: 'docs', owner: 'joint', text: '1/28 귀국 공항 샌딩 11인승 프라이빗 밴 예약', note: '23:05 비행기 → 19:30~20:00 호텔 출발 권장', checked: false },
+      { id: 'd10', cat: 'docs', owner: 'joint', text: '발리 현지 스노클링 투어 / 일일 차량(9~12인승) 일정 협의', note: '아이들 체력 고려해 1~2일 외부 일정 조율', checked: false },
+
+      // finance
+      { id: 'f1', cat: 'finance', owner: 'each', text: '해외 여행자 보험 가입 (2027.01.24 12:00 ~ 01.29 10:00)', note: '해외 상해/질병 3천~5천만 원 + 항공 지연 보장 확인', checked: false },
+      { id: 'f2', cat: 'finance', owner: 'each', text: '인도네시아 5일 eSIM 구매 및 출국 전 한국에서 사전 등록', note: 'Telkomsel 망 추천 · 아이폰/갤럭시 eSIM 지원 여부 확인', checked: false },
+      { id: 'f3', cat: 'finance', owner: 'each', text: '트래블월렛 / 트래블로그 카드 충전 + 소액 루피아(IDR) 준비', note: '카드 결제 기본 + 팁/야시장/마사지용 소액 현금', checked: false },
+      { id: 'f4', cat: 'finance', owner: 'each', text: 'e-VOA · 관광세 QR · 입국카드 QR · e티켓 오프라인 저장', note: '공항 와이파이 불안정 대비 스마트폰 사진첩 즐겨찾기!', checked: false },
+
+      // swim
+      { id: 's1', cat: 'swim', owner: 'bro', text: '7세 여아 2명 · 12세 남아 1명 키즈용 스노클링 마스크 & 스노클', note: '현지 장비는 아이 얼굴에 커서 물이 들어가므로 사전 준비 강추', checked: false },
+      { id: 's2', cat: 'swim', owner: 'each', text: '성인용 스노클링 마스크 / 수경 (필요 인원)', note: '도수 수경 필요 시 한국에서 준비', checked: false },
+      { id: 's3', cat: 'swim', owner: 'each', text: '가족 전원 아쿠아슈즈', note: '사누르 해변·스노클링 포인트 산호 조각 발 보호 필수!', checked: false },
+      { id: 's4', cat: 'swim', owner: 'bro', text: '7세 아이들 구명조끼 / 암튜브 + 휴대용 미니 펌프', note: '리조트 수영장 및 잔잔한 사누르 비치 물놀이용', checked: false },
+      { id: 's5', cat: 'swim', owner: 'each', text: '래쉬가드 · 수영복 (최소 2벌) · 젖은 옷 방수파우치/지퍼백', note: '1월 우기라 습도가 높아 수영복이 하루 만에 잘 안 마름', checked: false },
+      { id: 's6', cat: 'swim', owner: 'each', text: '리프 세이프 선크림 · 선글라스 · 모자 · 스마트폰 방수팩', note: '자외선 강함 + 액션캠 있으면 메모리/배터리 챙기기', checked: false },
+
+      // health
+      { id: 'h1', cat: 'health', owner: 'each', text: '접이식 초경량 우산 / 아이들 경량 우비', note: '1월 발리는 우기(스콜성 소나기 대비)', checked: false },
+      { id: 'h2', cat: 'health', owner: 'each', text: '발리 밸리 대비 상비약 (지사제 · 유산균 · 경구수액 분말)', note: '어린이 해열제, 감기약, 보트 멀미약, 방수밴드, 소독약 포함', checked: false },
+      { id: 'h3', cat: 'health', owner: 'each', text: '모기 기피제 & 벌레 물린 데 바르는 약 (버물리 등)', note: '우기 저녁 야외 식사/산책 시 뎅기열 모기 예방 필수', checked: false },
+      { id: 'h4', cat: 'health', owner: 'each', text: '여행용 샤워기 필터 + 여분 리필', note: '아이들 피부 민감 시 발리 수질 대비 매우 유용', checked: false },
+      { id: 'h5', cat: 'health', owner: 'each', text: '멀티포트 고속충전기 & 기내용 보조배터리', note: '발리 220V 한국과 동일(돼지코 불필요), 보조배터리는 반드시 기내 반입!', checked: false },
+      { id: 'h6', cat: 'health', owner: 'each', text: '휴대용 수하물 저울 (제주항공 1인 15kg 체크용)', note: '귀국 시 기념품 무게 체크에 유용', checked: false },
+
+      // flight
+      { id: 't1', cat: 'flight', owner: 'me', text: '형네 인천공항 왕복 콜밴 예약', note: '1/24 12:00 출발 / 1/29 07:10 귀국 완료', checked: true },
+      { id: 't2', cat: 'flight', owner: 'bro', text: '재현이네 인천공항 왕복 이동편 확정 (주차 / 리무진 / 콜밴)', note: '1/24 낮 12:30~13:00 인천 T1 도착 권장', checked: false },
+      { id: 't3', cat: 'flight', owner: 'each', text: '출발 24시간 전 제주항공 모바일 체크인 & 좌석 확인', note: '1/23(토) 오후 3시 10분 이후 오픈', checked: false },
+      { id: 't4', cat: 'flight', owner: 'each', text: '기내 얇은 긴팔/가디건 · 목베개 · 아이들 태블릿 오프라인 영상/간식', note: '7시간 이상 비행(귀국은 야간 비행) 대비', checked: false }
+    ];
+
+    let checklistItems = loadChecklist();
+    let activeCheckFilter = 'all';
+
+    function loadChecklist() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        }
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+    }
+
+    function saveChecklist() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(checklistItems));
+      } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById('checklistContainer');
+      const total = checklistItems.length;
+      const done = checklistItems.filter(i => i.checked).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+
+      document.getElementById('heroProgressPct').textContent = `${pct}%`;
+      document.getElementById('heroProgressCnt').textContent = `(${done}/${total})`;
+      document.getElementById('heroProgressBar').style.width = `${pct}%`;
+
+      let html = '';
+      Object.keys(CATEGORIES).forEach(catKey => {
+        const catInfo = CATEGORIES[catKey];
+        const allInCat = checklistItems.filter(i => i.cat === catKey);
+        const filtered = allInCat.filter(i => {
+          if (activeCheckFilter === 'all') return true;
+          if (activeCheckFilter === 'todo') return !i.checked;
+          return i.owner === activeCheckFilter;
+        });
+
+        if (filtered.length === 0) return;
+
+        const catDone = allInCat.filter(i => i.checked).length;
+        html += `
+          <div class="cat-block">
+            <div class="cat-head">
+              <div class="cat-title"><span>${catInfo.icon}</span><span>${catInfo.title}</span></div>
+              <span class="cat-count">${catDone} / ${allInCat.length} 완료</span>
+            </div>
+            <ul class="check-list">
+              ${filtered.map(item => {
+                const om = OWNER_META[item.owner] || OWNER_META.each;
+                return `
+                  <li class="check-item ${item.checked ? 'checked' : ''}">
+                    <input type="checkbox" id="chk_${item.id}" ${item.checked ? 'checked' : ''} onchange="toggleCheck('${item.id}')" />
+                    <label class="check-content" for="chk_${item.id}" style="cursor:pointer">
+                      <div class="check-title-row">
+                        <span class="check-text">${escapeHtml(item.text)}</span>
+                        <span class="pill ${om.cls}">${om.label}</span>
+                        ${item.custom ? '<span class="pill pill-warn">직접추가</span>' : ''}
+                      </div>
+                      ${item.note ? `<div class="check-note">${escapeHtml(item.note)}</div>` : ''}
+                    </label>
+                    ${item.custom ? `<button class="btn-del" type="button" title="삭제" onclick="deleteCheck('${item.id}')">✕</button>` : ''}
+                  </li>
+                `;
+              }).join('')}
+            </ul>
+          </div>
+        `;
+      });
+
+      if (!html) {
+        html = `<div class="card" style="text-align:center;color:var(--ink-muted);padding:28px">선택한 필터에 해당하는 항목이 없습니다 🎉</div>`;
+      }
+      container.innerHTML = html;
+    }
+
+    function toggleCheck(id) {
+      const item = checklistItems.find(i => i.id === id);
+      if (item) {
+        item.checked = !item.checked;
+        saveChecklist();
+        renderChecklist();
+      }
+    }
+
+    function deleteCheck(id) {
+      checklistItems = checklistItems.filter(i => i.id !== id);
+      saveChecklist();
+      renderChecklist();
+      showToast('추가한 항목을 삭제했습니다.');
+    }
+
+    function resetChecklist() {
+      if (!confirm('체크 상태와 직접 추가한 항목을 기본 상태로 초기화할까요?')) return;
+      checklistItems = JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+      saveChecklist();
+      renderChecklist();
+      showToast('체크리스트를 기본값으로 초기화했습니다.');
+    }
+
+    document.getElementById('addCheckForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const text = document.getElementById('newText').value.trim();
+      if (!text) return;
+      const cat = document.getElementById('newCat').value;
+      const owner = document.getElementById('newOwner').value;
+      const note = document.getElementById('newNote').value.trim();
+      checklistItems.push({
+        id: 'u_' + Date.now(),
+        cat,
+        owner,
+        text,
+        note,
+        checked: false,
+        custom: true
+      });
+      saveChecklist();
+      renderChecklist();
+      document.getElementById('newText').value = '';
+      document.getElementById('newNote').value = '';
+      showToast('새 준비 항목을 추가했습니다!');
+    });
+
+    document.querySelectorAll('#checkFilters .filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#checkFilters .filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCheckFilter = btn.dataset.cfilter;
+        renderChecklist();
+      });
+    });
+
+    // ---------- KakaoTalk Share Summary ----------
+    function copyShareSummary() {
+      const todoBro = checklistItems.filter(i => !i.checked && i.owner === 'bro');
+      const todoJoint = checklistItems.filter(i => !i.checked && i.owner === 'joint');
+      const todoEach = checklistItems.filter(i => !i.checked && i.owner === 'each');
+
+      const lines = [
+        '🌴 [2027 발리 가족여행 준비 요약]',
+        '📅 일정: 2027.01.24(일)~01.28(목) · 하얏트 리젠시 발리 (사누르)',
+        '✈️ 항공: 제주항공 7C5303(15:10 출발) / 7C5304(23:05 귀국)',
+        '✅ 준비 완료: 숙소 3실(포인트), 1/24 발리 도착 11인승 밴, 형네 항공/비자/관광세/인천콜밴',
+        '',
+        `👨‍👩‍👧‍👦 재현이네 확인 필요 (${todoBro.length}건):`,
+        ...todoBro.map(i => ` - ${i.text}`),
+        '',
+        `🤝 함께 준비/협의 (${todoJoint.length}건):`,
+        ...todoJoint.map(i => ` - ${i.text}`),
+        '',
+        `📌 두 가족 각자 준비 (${todoEach.length}건):`,
+        ...todoEach.slice(0, 8).map(i => ` - ${i.text}`),
+        todoEach.length > 8 ? `   외 ${todoEach.length - 8}건 (웹 가이드 참고)` : '',
+        '',
+        '🔗 전체 가이드 & 체크리스트: ' + window.location.href
+      ].filter(Boolean);
+
+      copyText(lines.join('\n'), '카카오톡 공유용 요약을 복사했습니다!');
+    }
+
+    // ---------- Scrollspy for Sticky Nav ----------
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    window.addEventListener('scroll', () => {
+      let current = 'overview';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 110) current = sec.id;
+      });
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+      });
+    }, { passive: true });
+
+    // ---------- Init ----------
+    updateDDay();
+    recalcBudget();
+    renderChecklist();
+  </script>
+</body>
+</html>
