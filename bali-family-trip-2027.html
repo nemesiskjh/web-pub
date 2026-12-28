@@ -1017,6 +1017,74 @@
       color: var(--ink-muted);
     }
 
+    /* Hero & Nav Action Buttons */
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .btn-hero-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      transition: all 0.15s ease;
+    }
+
+    .btn-hero-action:hover {
+      background: rgba(255, 255, 255, 0.26);
+      border-color: rgba(255, 255, 255, 0.6);
+    }
+
+    .btn-hero-action.highlight {
+      background: #ffffff;
+      color: var(--primary-dark);
+      border-color: #ffffff;
+    }
+
+    .btn-hero-action.highlight:hover {
+      background: #e9f7f4;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .btn-print-accent {
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border: 1px solid var(--primary);
+      border-radius: 9px;
+      padding: 7px 12px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .btn-print-accent:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .print-only { display: none; }
+
     /* Responsive */
     @media (max-width: 960px) {
       .hero-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1024,6 +1092,7 @@
       .timeline-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .add-form { grid-template-columns: 1fr 1fr; }
       .add-form .span-2 { grid-column: span 2; }
+      .nav-actions { display: none; }
     }
 
     @media (max-width: 640px) {
@@ -1032,18 +1101,153 @@
       .hero-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
       .hero-kpi { padding: 12px; }
       .hero-kpi-value { font-size: 16px; }
+      .hero-actions { gap: 6px; }
+      .btn-hero-action { font-size: 12.5px; padding: 7px 12px; }
       .grid-2, .grid-3, .prep-grid, .split-banner, .timeline-row { grid-template-columns: 1fr; }
       .add-form { grid-template-columns: 1fr; }
       .add-form .span-2 { grid-column: auto; }
       .flight-time { font-size: 18px; }
-      .nav-share-btn { display: none; }
       .card { padding: 16px; }
     }
 
+    /* Print & PDF Output */
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+
     @media print {
-      .sticky-nav, .add-form, .filter-bar, .btn-copy, .btn-del, .toast { display: none !important; }
-      body { background: #fff; }
-      .card, .prep-card, .entry-card, .cat-block { box-shadow: none; break-inside: avoid; }
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      body {
+        background: #ffffff !important;
+        font-size: 12.5px;
+        line-height: 1.48;
+      }
+
+      .sticky-nav, .hero-actions, .add-form, .filter-bar, .checklist-toolbar,
+      .btn-copy, .btn-del, .btn-link, .btn-link-outline, .toast {
+        display: none !important;
+      }
+
+      .hero {
+        padding: 18px 16px 20px;
+        border-radius: 12px;
+        margin-bottom: 14px;
+      }
+
+      .hero h1 { font-size: 22px; }
+      .hero-sub { font-size: 12.5px; margin-bottom: 12px; }
+      .hero-kpi { padding: 10px 12px; }
+      .hero-kpi-value { font-size: 15px; }
+
+      main { padding: 6px 0 12px; }
+      section { margin-bottom: 18px; }
+      .sec-title { font-size: 17px; }
+
+      .card, .prep-card, .entry-card, .cat-block, .atm-loc-card, .tip-card, .alert-box {
+        box-shadow: none !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .table-wrap { overflow: visible; border-radius: 8px; }
+      table { min-width: 0 !important; width: 100%; font-size: 11.5px; }
+      th, td { padding: 7px 8px; }
+      tr { break-inside: avoid; page-break-inside: avoid; }
+
+      /* Checklist-only Print / PDF mode */
+      body.print-checklist-only .hero,
+      body.print-checklist-only footer,
+      body.print-checklist-only main > section:not(#checklist),
+      body.print-checklist-only #checklist .sec-head {
+        display: none !important;
+      }
+
+      body.print-checklist-only main {
+        padding: 0 !important;
+      }
+
+      body.print-checklist-only #checklist {
+        margin: 0 !important;
+      }
+
+      body.print-checklist-only .print-only {
+        display: block !important;
+      }
+
+      .print-cl-header {
+        border-bottom: 2px solid var(--primary);
+        padding-bottom: 10px;
+        margin-bottom: 14px;
+      }
+
+      .print-cl-header h2 {
+        font-size: 20px;
+        font-weight: 800;
+        color: var(--primary-dark);
+        margin-bottom: 4px;
+      }
+
+      .print-cl-meta {
+        font-size: 12px;
+        color: var(--ink-sub);
+        line-height: 1.5;
+      }
+
+      body.print-checklist-only .cat-block {
+        margin-bottom: 10px;
+        border-radius: 10px;
+        break-inside: auto;
+        page-break-inside: auto;
+      }
+
+      body.print-checklist-only .cat-head {
+        padding: 8px 12px;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      body.print-checklist-only .cat-title { font-size: 13.5px; }
+
+      body.print-checklist-only .check-item {
+        padding: 7px 12px;
+        gap: 9px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      body.print-checklist-only .check-item input[type="checkbox"] {
+        width: 15px;
+        height: 15px;
+      }
+
+      body.print-checklist-only .check-text { font-size: 12.5px; }
+      body.print-checklist-only .check-note { font-size: 11px; margin-top: 1px; }
+
+      .print-memo-box {
+        margin-top: 14px;
+        border: 1px solid var(--border-strong);
+        border-radius: 10px;
+        padding: 10px 14px 14px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .print-memo-title {
+        font-size: 12.5px;
+        font-weight: 800;
+        color: var(--ink-sub);
+        margin-bottom: 8px;
+      }
+
+      .print-memo-line {
+        height: 24px;
+        border-bottom: 1px dashed #c8d2ce;
+      }
     }
   </style>
 </head>
@@ -1089,6 +1293,12 @@
           <div class="progress-mini"><div class="progress-mini-fill" id="heroProgressBar" style="width:0%"></div></div>
         </div>
       </div>
+
+      <div class="hero-actions">
+        <button class="btn-hero-action highlight" type="button" onclick="printChecklistOnly()">🖨️ 체크리스트만 출력 / PDF</button>
+        <button class="btn-hero-action" type="button" onclick="printFullGuide()">📄 전체 가이드 PDF 저장 / 출력</button>
+        <button class="btn-hero-action" type="button" onclick="copyShareSummary()">💬 카톡 공유용 요약 복사</button>
+      </div>
     </div>
   </header>
 
@@ -1105,7 +1315,11 @@
         <a class="nav-link" href="#checklist">✅ 체크리스트</a>
         <a class="nav-link" href="#tips">🤿 장비·꿀팁</a>
       </div>
-      <button class="nav-share-btn" type="button" onclick="copyShareSummary()">💬 카톡 공유용 요약 복사</button>
+      <div class="nav-actions">
+        <button class="nav-share-btn" type="button" onclick="printChecklistOnly()">🖨️ 체크리스트</button>
+        <button class="nav-share-btn" type="button" onclick="printFullGuide()">📄 PDF 저장</button>
+        <button class="nav-share-btn" type="button" onclick="copyShareSummary()">💬 카톡 복사</button>
+      </div>
     </div>
   </nav>
 
@@ -1940,11 +2154,19 @@
 
     <!-- SECTION 7: INTERACTIVE CHECKLIST -->
     <section id="checklist">
+      <div class="print-only print-cl-header" id="checklistPrintHeader">
+        <h2>✅ 2027 발리 두 가족 여행 준비 체크리스트</h2>
+        <div class="print-cl-meta">
+          일정: 2027.01.24(일) ~ 01.28(목) · 하얏트 리젠시 발리(사누르) · 총 9명 (김재호 4 + 재현이네 5)<br />
+          <span id="checklistPrintMeta"></span>
+        </div>
+      </div>
+
       <div class="sec-head">
         <div>
           <div class="sec-kicker">Interactive Family Checklist</div>
           <h2 class="sec-title">✅ 가족 여행 준비 체크리스트 (직접 추가 가능)</h2>
-          <p class="sec-desc">체크 상태와 새로 추가한 항목은 이 기기 브라우저에 자동 저장됩니다. 필요한 준비물을 자유롭게 추가해 보세요!</p>
+          <p class="sec-desc">체크 상태와 새로 추가한 항목은 이 기기 브라우저에 자동 저장됩니다. 필터를 고른 뒤 <strong>체크리스트만 출력/PDF</strong> 버튼을 누르면 해당 목록만 깔끔하게 A4로 출력·저장됩니다.</p>
         </div>
       </div>
 
@@ -1979,12 +2201,22 @@
           <button class="filter-btn" type="button" data-cfilter="bro">재현이네</button>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn-print-accent" type="button" onclick="printChecklistOnly()">🖨️ 체크리스트만 출력 / PDF</button>
+          <button class="btn-ghost" type="button" onclick="printFullGuide()">📄 전체 PDF 저장 / 출력</button>
           <button class="btn-ghost" type="button" onclick="copyShareSummary()">📋 미완료 목록 복사</button>
           <button class="btn-ghost" type="button" onclick="resetChecklist()">↺ 기본값 초기화</button>
         </div>
       </div>
 
       <div id="checklistContainer"></div>
+
+      <div class="print-only print-memo-box" id="checklistPrintMemo">
+        <div class="print-memo-title">📝 추가 메모 / 출발 전 직접 체크</div>
+        <div class="print-memo-line"></div>
+        <div class="print-memo-line"></div>
+        <div class="print-memo-line"></div>
+        <div class="print-memo-line"></div>
+      </div>
     </section>
 
     <!-- SECTION 8: PRACTICAL BALI TIPS -->
@@ -2344,6 +2576,61 @@
       ].filter(Boolean);
 
       copyText(lines.join('\n'), '카카오톡 공유용 요약을 복사했습니다!');
+    }
+
+    // ---------- Print & PDF Export ----------
+    const ORIGINAL_TITLE = document.title;
+    const FILTER_LABELS = {
+      all: '전체 항목',
+      todo: '미완료 항목만',
+      each: '각 가족 준비',
+      joint: '공동 준비',
+      me: '김재호 담당',
+      bro: '재현이네 담당'
+    };
+
+    function formatToday() {
+      const d = new Date();
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}.${m}.${day}`;
+    }
+
+    function cleanupPrintMode() {
+      document.body.classList.remove('print-checklist-only');
+      document.title = ORIGINAL_TITLE;
+    }
+
+    window.addEventListener('afterprint', cleanupPrintMode);
+
+    function printChecklistOnly() {
+      const total = checklistItems.length;
+      const done = checklistItems.filter(i => i.checked).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      const filterName = FILTER_LABELS[activeCheckFilter] || '전체 항목';
+      const metaEl = document.getElementById('checklistPrintMeta');
+      if (metaEl) {
+        metaEl.textContent = `출력일: ${formatToday()} · 보기 필터: ${filterName} · 진행률: ${done}/${total} 완료 (${pct}%)`;
+      }
+
+      document.body.classList.add('print-checklist-only');
+      document.title = '2027_발리_가족여행_체크리스트';
+      showToast('체크리스트 출력/PDF 창을 엽니다. 대상에서 "PDF로 저장"을 선택할 수 있습니다.');
+      setTimeout(() => {
+        window.print();
+        setTimeout(cleanupPrintMode, 800);
+      }, 120);
+    }
+
+    function printFullGuide() {
+      document.body.classList.remove('print-checklist-only');
+      document.title = '2027_발리_가족여행_준비_가이드';
+      showToast('전체 가이드 PDF 저장/출력 창을 엽니다. 대상에서 "PDF로 저장"을 선택하세요.');
+      setTimeout(() => {
+        window.print();
+        setTimeout(cleanupPrintMode, 800);
+      }, 120);
     }
 
     // ---------- Scrollspy for Sticky Nav ----------
