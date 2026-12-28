@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026년 세제개편 기준 보은 농지·청주 대지 양도소득세 절세 전략 리포트</title>
+  <style>
+    :root {
+      --navy: #0f2942;
+      --navy-mid: #1e3a5f;
+      --navy-soft: #eef4fa;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --green: #047857;
+      --green-bg: #ecfdf5;
+      --green-border: #a7f3d0;
+      --red: #b91c1c;
+      --red-bg: #fef2f2;
+      --red-border: #fecaca;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --amber-border: #fde68a;
+      --blue: #1d4ed8;
+      --blue-bg: #eff6ff;
+      --blue-border: #bfdbfe;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 15px; scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--slate-900);
+      background: var(--bg);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+    }
+
+    .container { max-width: 1000px; margin: 0 auto; padding: 20px 16px 64px; }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+
+    /* Top utility bar */
+    .top-bar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 10px; margin-bottom: 14px; flex-wrap: wrap;
+    }
+    .top-bar-note { font-size: 0.82rem; color: var(--slate-500); }
+    .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px;
+      border-radius: 8px; font-size: 0.82rem; font-weight: 600; text-decoration: none;
+      cursor: pointer; border: 1px solid transparent; transition: all 0.15s ease; font-family: inherit;
+    }
+    .btn-primary { background: var(--navy); color: var(--white); }
+    .btn-primary:hover { background: var(--navy-mid); }
+    .btn-outline { background: var(--white); color: var(--navy); border-color: var(--slate-300); }
+    .btn-outline:hover { background: var(--slate-100); }
+
+    /* Report sheet */
+    .report-sheet {
+      background: var(--white); border: 1px solid var(--slate-200);
+      border-radius: 16px; box-shadow: 0 4px 24px rgba(15, 41, 66, 0.06); overflow: hidden;
+    }
+
+    /* Masthead */
+    .masthead {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      color: var(--white); padding: 28px 32px 24px;
+    }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .masthead-badge {
+      display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.02em;
+      padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.16); color: #e0f2fe;
+    }
+    .masthead-badge.accent { background: #f59e0b; color: #0f172a; }
+    .masthead h1 {
+      font-size: 1.56rem; font-weight: 800; line-height: 1.34;
+      letter-spacing: -0.02em; margin-bottom: 8px;
+    }
+    .masthead-sub { font-size: 0.9rem; color: #cbd5e1; margin-bottom: 18px; }
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+      padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .kpi-card {
+      background: rgba(255, 255, 255, 0.09); border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px; padding: 11px 13px;
+    }
+    .kpi-card .k-label { font-size: 0.73rem; color: #cbd5e1; }
+    .kpi-card .k-val { font-size: 1.12rem; font-weight: 800; margin: 3px 0 2px; color: #ffffff; }
+    .kpi-card .k-val.warn { color: #fde047; }
+    .kpi-card .k-val.danger { color: #fca5a5; }
+    .kpi-card .k-val.good { color: #6ee7b7; }
+    .kpi-card .k-sub { font-size: 0.72rem; color: #94a3b8; line-height: 1.35; }
+
+    /* Tabs */
+    .tab-bar {
+      display: flex; gap: 6px; padding: 14px 32px 0; background: var(--slate-100);
+      border-bottom: 1px solid var(--slate-200); overflow-x: auto; white-space: nowrap;
+    }
+    .tab-btn {
+      padding: 10px 16px; font-size: 0.86rem; font-weight: 700; color: var(--slate-600);
+      background: transparent; border: none; border-bottom: 3px solid transparent;
+      cursor: pointer; transition: all 0.15s ease; font-family: inherit;
+    }
+    .tab-btn:hover { color: var(--navy); }
+    .tab-btn.active { color: var(--navy); border-bottom-color: var(--navy); background: var(--white); border-radius: 8px 8px 0 0; }
+
+    /* Report body */
+    .report-body { padding: 26px 32px 36px; }
+    .tab-panel.hidden { display: none; }
+    .section { margin-bottom: 28px; }
+    .section:last-child { margin-bottom: 0; }
+    .sec-header {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid var(--navy);
+    }
+    .sec-title { font-size: 1.12rem; font-weight: 800; color: var(--navy); display: flex; align-items: center; gap: 8px; }
+    .sec-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 24px; height: 24px; border-radius: 6px; background: var(--navy); color: var(--white);
+      font-size: 0.78rem; font-weight: 800;
+    }
+
+    /* Cards & Grids */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .card {
+      background: var(--white); border: 1px solid var(--slate-200); border-radius: 12px; padding: 16px 18px;
+    }
+    .card-soft {
+      background: var(--bg); border: 1px solid var(--slate-200); border-radius: 12px; padding: 16px 18px;
+    }
+    .card-title { font-size: 0.94rem; font-weight: 800; color: var(--slate-900); margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+
+    /* Pills & Badges */
+    .pill {
+      display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
+    }
+    .pill-green { background: var(--green-bg); color: var(--green); border: 1px solid var(--green-border); }
+    .pill-red { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-border); }
+    .pill-amber { background: var(--amber-bg); color: var(--amber); border: 1px solid var(--amber-border); }
+    .pill-blue { background: var(--blue-bg); color: var(--blue); border: 1px solid var(--blue-border); }
+    .pill-gray { background: var(--slate-100); color: var(--slate-700); border: 1px solid var(--slate-300); }
+
+    /* Callouts */
+    .callout {
+      border-radius: 10px; padding: 14px 16px; border-left: 4px solid var(--navy); background: var(--navy-soft);
+      font-size: 0.87rem; line-height: 1.62;
+    }
+    .callout.warn { border-left-color: var(--amber); background: var(--amber-bg); }
+    .callout.danger { border-left-color: var(--red); background: var(--red-bg); }
+    .callout.good { border-left-color: var(--green); background: var(--green-bg); }
+    .callout-title { font-weight: 800; margin-bottom: 5px; font-size: 0.9rem; }
+    .callout.warn .callout-title { color: var(--amber); }
+    .callout.danger .callout-title { color: var(--red); }
+    .callout.good .callout-title { color: var(--green); }
+
+    /* Lists */
+    ul.clean-list { padding-left: 18px; font-size: 0.87rem; color: var(--slate-700); }
+    ul.clean-list li { margin-bottom: 6px; }
+    ul.clean-list li:last-child { margin-bottom: 0; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--slate-200); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; min-width: 560px; }
+    thead th {
+      background: var(--slate-100); color: var(--slate-900); font-weight: 700;
+      text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--slate-300);
+    }
+    tbody td { padding: 10px 12px; border-bottom: 1px solid var(--slate-200); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    .text-right { text-align: right; }
+    .txt-red { color: var(--red); font-weight: 700; }
+    .txt-green { color: var(--green); font-weight: 700; }
+    .txt-amber { color: var(--amber); font-weight: 700; }
+    .txt-blue { color: var(--blue); font-weight: 700; }
+    .row-hl-good { background: var(--green-bg); }
+    .row-hl-blue { background: var(--blue-bg); }
+
+    /* Timeline cards */
+    .tl-card { border-radius: 12px; padding: 15px 16px; border: 2px solid var(--slate-200); background: var(--white); }
+    .tl-card.warn { border-color: #f59e0b; background: #fffdf5; }
+    .tl-card.danger { border-color: #dc2626; background: #fff8f8; }
+    .tl-card.good { border-color: #059669; background: #f4fdf9; }
+    .tl-head { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; margin-bottom: 6px; font-weight: 700; }
+    .tl-title { font-size: 0.96rem; font-weight: 800; margin-bottom: 8px; }
+
+    /* Simulator */
+    .sim-box {
+      background: var(--bg); border: 1px solid var(--slate-200); border-radius: 12px; padding: 18px;
+    }
+    .slider-group { margin-bottom: 12px; }
+    .slider-label { display: flex; justify-content: space-between; align-items: baseline; font-size: 0.85rem; margin-bottom: 5px; gap: 8px; flex-wrap: wrap; }
+    .slider-label strong { color: var(--slate-900); }
+    .slider-val { font-weight: 800; color: var(--navy); }
+    input[type="range"] { width: 100%; accent-color: var(--navy); cursor: pointer; height: 6px; }
+    .slider-ticks { display: flex; justify-content: space-between; font-size: 0.74rem; color: var(--slate-500); margin-top: 2px; }
+
+    .metric-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0 16px; }
+    .metric-box { background: var(--white); border: 1px solid var(--slate-200); border-radius: 10px; padding: 12px 14px; }
+    .metric-box .m-label { font-size: 0.75rem; color: var(--slate-500); }
+    .metric-box .m-val { font-size: 1.12rem; font-weight: 800; margin-top: 2px; }
+
+    .bar-row { margin-bottom: 13px; }
+    .bar-row:last-child { margin-bottom: 0; }
+    .bar-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 0.85rem; margin-bottom: 4px; }
+    .bar-track { width: 100%; height: 12px; background: var(--slate-200); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; transition: width 0.3s ease; }
+    .bar-sub { font-size: 0.76rem; color: var(--slate-600); margin-top: 3px; }
+
+    /* Checklist */
+    .chk-item {
+      display: flex; align-items: flex-start; gap: 10px; padding: 11px 13px;
+      border-radius: 10px; background: var(--bg); border: 1px solid var(--slate-200);
+      font-size: 0.85rem; cursor: pointer; margin-bottom: 8px;
+    }
+    .chk-item input { margin-top: 3px; accent-color: var(--navy); width: 15px; height: 15px; flex-shrink: 0; }
+    .chk-item.done { opacity: 0.65; text-decoration: line-through; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82em;
+      background: var(--slate-100); padding: 1px 5px; border-radius: 4px; color: var(--navy);
+    }
+
+    @media (max-width: 760px) {
+      .masthead, .report-body { padding: 20px 16px; }
+      .tab-bar { padding: 10px 16px 0; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .grid-2, .grid-3, .metric-strip { grid-template-columns: 1fr; }
+      .masthead h1 { font-size: 1.3rem; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .container { max-width: 100%; padding: 0; }
+      .report-sheet { border: none; box-shadow: none; border-radius: 0; }
+      .no-print { display: none !important; }
+      .tab-panel { display: block !important; page-break-inside: avoid; margin-bottom: 20px; }
+      .masthead { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .bar-fill, .callout, .pill, .tl-card { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Utility Bar -->
+    <div class="top-bar no-print">
+      <div class="top-bar-note">작성 기준일: 2026년 12월 28일 · 2026년 세제개편 확정 공포 법률 기준</div>
+      <div class="btn-group">
+        <button id="toggleAllBtn" type="button" class="btn btn-outline">전체 펼쳐보기</button>
+        <button id="downloadHtmlBtn" type="button" class="btn btn-outline">HTML 다운로드</button>
+        <button type="button" onclick="window.print()" class="btn btn-primary">인쇄 / PDF 저장</button>
+      </div>
+    </div>
+
+    <div class="report-sheet">
+      <!-- Masthead -->
+      <header class="masthead">
+        <div class="badge-row">
+          <span class="masthead-badge accent">2026년 세제개편 확정 반영</span>
+          <span class="masthead-badge">개정 소득세법 (2026.12.02 통과 · 12.22 공포)</span>
+          <span class="masthead-badge">개정 농지법 (2026.08.28 시행)</span>
+        </div>
+        <h1>보은 농지(6,989㎡ · 2,114평) · 청주 대지(5,000만 원)<br />양도소득세 절세 전략 리포트</h1>
+        <p class="masthead-sub">
+          2028년 1월 1일부터 시행되는 <strong>비사업용 토지 장기보유특별공제 전면 폐지 및 중과세율 +20%p 인상</strong>에 대응하여,
+          부친 미자경 보은 농지(1차 5,041㎡·5,000만 원 / 2차 1,948㎡·2,900만 원)의 농지은행 8년 수탁 효과와 청주 나대지의 현실적 처분 전략을 정밀 시뮬레이션했습니다.
+        </p>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="k-label">비사업용 마지막 유예</div>
+            <div class="k-val warn mono">2027.12.31</div>
+            <div class="k-sub">잔금 기준 현행(+10%p · 장특공 유지)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="k-label">2028년 비사업용 중과</div>
+            <div class="k-val danger mono">+20%p · 공제 0%</div>
+            <div class="k-sub">국세 최고 65% (지방세 포함 71.5%)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="k-label">보은 농지 사업용 전환</div>
+            <div class="k-val good mono">2034년 1월~</div>
+            <div class="k-sub">농지은행 만 8년 수탁 충족 시</div>
+          </div>
+          <div class="kpi-card">
+            <div class="k-label">보은 농지 취득원가</div>
+            <div class="k-val mono">7,900만 원</div>
+            <div class="k-sub">총 6,989㎡ (1차 5,000만 + 2차 2,900만)</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Tabs -->
+      <nav class="tab-bar no-print" aria-label="리포트 목차">
+        <button type="button" data-tab="overview" class="tab-btn active">1. 2026 세제개편 핵심</button>
+        <button type="button" data-tab="boeun" class="tab-btn">2. 보은 농지 (6,989㎡)</button>
+        <button type="button" data-tab="cheongju" class="tab-btn">3. 청주 대지 (5천만 원)</button>
+        <button type="button" data-tab="action" class="tab-btn">4. 체크리스트 & 법령</button>
+      </nav>
+
+      <main class="report-body">
+
+        <!-- TAB 1: 핵심 요약 & 2026 세제개편 -->
+        <section id="tab-overview" class="tab-panel">
+          <div class="section">
+            <div class="sec-header">
+              <h2 class="sec-title"><span class="sec-num">1</span>핵심 결론 요약 (확정 사실관계 반영)</h2>
+            </div>
+
+            <div class="grid-2">
+              <div class="card-soft">
+                <div class="card-title">
+                  <span>① 보은 농지 6,989㎡ (약 2,114평 · 본인 명의)</span>
+                  <span class="pill pill-green">2034년~ 분할매도 최적</span>
+                </div>
+                <ul class="clean-list">
+                  <li><strong>현재 상태 확정</strong>: 아버지께서 과거 경작한 이력이 없으므로 직계존속 8년 자경 특례 적용 <strong>불가</strong>. 현재 100% 비사업용 토지입니다.</li>
+                  <li><strong>사업용 전환 필수 기간</strong>: 2026년 1월 개시한 농지은행 임대수탁을 <strong>만 8년 이상(2034년 1월 이후)</strong> 유지해야 비사업용에서 제외됩니다. 7년 11개월 등 8년 미만 매도 시 1일도 인정되지 않습니다.</li>
+                  <li><strong>보유기간 합산 효과</strong>: 만 8년 충족 후 매도 시 <strong>장기보유 소득공제는 최초 증여일(2008.05 / 2018년)부터 전체 보유기간으로 계산</strong>되어 1차(26년)·2차(16년) 모두 <strong>최대 30% 공제</strong>를 받습니다.</li>
+                  <li><strong>주의(감면 구분)</strong>: 농지은행 위탁은 직접 자경이 아니므로 조특법 제69조 '8년 자경 1억 세액감면'은 불가하며, 혜택은 <strong>중과(+20%p) 배제 + 일반세율 + 장특공 30%</strong>입니다.</li>
+                  <li><strong>매도 타이밍</strong>: <span class="txt-red">2028~2033년 매도는 절대 회피</span>. 현금화가 급하면 <strong>2027.12.31 전</strong>, 세금 최소화는 <strong>2034·2035년 연도 분할 매도</strong>(필지 3개 활용 분산 가능).</li>
+                </ul>
+              </div>
+
+              <div class="card-soft">
+                <div class="card-title">
+                  <span>② 청주 대지 약 5,000만 원 (부친 명의 · 20년+)</span>
+                  <span class="pill pill-amber">전환 비효율 · 조기매도/상속</span>
+                </div>
+                <ul class="clean-list">
+                  <li><strong>현재 상태 확정</strong>: 정식 건축물·임대차계약서·사업자등록이 없는 고물상 임대 나대지는 <strong>100% 비사업용 토지</strong>입니다.</li>
+                  <li><strong>2028년 세부담 급증</strong>: 시세 5,000만 원·양도차익 3,500만 원 가정 시, 2027년 매도 세금은 <strong>약 466만 원</strong>이지만 2028년 이후에는 장특공 0% + 중과 20%p로 <strong>약 1,113만 원</strong>(2.4배)으로 뜁니다.</li>
+                  <li><strong>사업용 전환 실익</strong>: 신축·주차장 전환은 비용과 원거리 관리 부담이 절세액(약 240만 원)을 훨씬 초과해 <strong>실익 없음</strong>.</li>
+                  <li><strong>최적 전략 A (매도 시)</strong>: 비용 0원으로 <strong>2027년 12월 31일 전(잔금 기준) 현 상태 매도</strong>.</li>
+                  <li><strong>최적 전략 B (보유 시)</strong>: <strong>향후 상속 시 시가·공시지가로 취득가액 리셋</strong> → 상속세 면제한도(배우자 유 10억/무 5억) 내라면 양도세 ≈ 0원. (고물상 서면 사용확인서·원상복구 약정 필수)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="section">
+            <div class="sec-header">
+              <h2 class="sec-title"><span class="sec-num">2</span>2026년 세제개편안(개정 소득세법) 비사업용 토지 변경점</h2>
+              <span class="pill pill-blue">2026.12.22 공포 · 2028.01.01 시행</span>
+            </div>
+
+            <div class="table-wrap" style="margin-bottom:14px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>구분</th>
+                    <th>사업용 토지 (전환 완료)</th>
+                    <th>비사업용 (~2027.12.31 양도)</th>
+                    <th class="txt-red">비사업용 (2028.01.01~ 양도)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>양도소득세율 (국세)</strong></td>
+                    <td class="txt-green">기본세율 6% ~ 45%</td>
+                    <td>기본세율 + 10%p (16% ~ 55%)</td>
+                    <td class="txt-red">기본세율 + 20%p (26% ~ 65%)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>지방소득세 포함 최고세율</strong></td>
+                    <td>49.5%</td>
+                    <td>60.5%</td>
+                    <td class="txt-red">71.5% (지방세법 동시 상향)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>장기보유 소득공제 (구 장특공)</strong></td>
+                    <td class="txt-green">연 2%, 15년 이상 최대 30% 유지</td>
+                    <td>연 2%, 15년 이상 최대 30%</td>
+                    <td class="txt-red">전면 배제 (0%)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>시행 적용 기준일</strong></td>
+                    <td colspan="3">계약일이 아닌 <strong>양도일(잔금청산일과 등기접수일 중 빠른 날)</strong> 기준. 2027년 계약 후 2028년 잔금 시 강화 규정 적용.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>종합합산 토지 종부세</strong></td>
+                    <td>별도합산/분리과세</td>
+                    <td>과표 45억 초과 최고 3%</td>
+                    <td>과표 45억 초과 최고 4% (2028~)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="callout warn" style="margin-bottom:16px;">
+              <div class="callout-title">함께 반영할 2026년 농지법 개정 (2026년 8월 28일 시행)</div>
+              2026년 8월 28일부터 비자경·불법임대 농지에 대한 지자체의 <strong>처분명령이 의무화</strong>되었으며, 미이행 시 매년 <strong>감정가액과 개별공시지가 중 높은 금액의 25%가 이행강제금</strong>으로 부과됩니다.
+              3년 이상 소유한 보은 농지를 <strong>2026년 1월부터 농지은행에 임대수탁하신 것은 적법 임대로 인정받아 처분명령·이행강제금 리스크를 사전에 완벽히 차단한 조치</strong>입니다.
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>과세표준 구간</th>
+                    <th>사업용 (기본)</th>
+                    <th>비사업용 (~2027)</th>
+                    <th class="txt-red">비사업용 (2028~)</th>
+                    <th class="text-right">누진공제액 (공통)</th>
+                  </tr>
+                </thead>
+                <tbody class="mono">
+                  <tr><td style="font-family:inherit;">1,400만 원 이하</td><td>6%</td><td>16%</td><td class="txt-red">26%</td><td class="text-right">0원</td></tr>
+                  <tr><td style="font-family:inherit;">1,400만 원 ~ 5,000만 원</td><td>15%</td><td>25%</td><td class="txt-red">35%</td><td class="text-right">126만 원</td></tr>
+                  <tr><td style="font-family:inherit;">5,000만 원 ~ 8,800만 원</td><td>24%</td><td>34%</td><td class="txt-red">44%</td><td class="text-right">576만 원</td></tr>
+                  <tr><td style="font-family:inherit;">8,800만 원 ~ 1.5억 원</td><td>35%</td><td>45%</td><td class="txt-red">55%</td><td class="text-right">1,544만 원</td></tr>
+                  <tr><td style="font-family:inherit;">1.5억 원 ~ 3억 원</td><td>38%</td><td>48%</td><td class="txt-red">58%</td><td class="text-right">1,994만 원</td></tr>
+                  <tr><td style="font-family:inherit;">3억 원 ~ 5억 원</td><td>40%</td><td>50%</td><td class="txt-red">60%</td><td class="text-right">2,594만 원</td></tr>
+                  <tr><td style="font-family:inherit;">5억 원 ~ 10억 원</td><td>42%</td><td>52%</td><td class="txt-red">62%</td><td class="text-right">3,594만 원</td></tr>
+                  <tr><td style="font-family:inherit;">10억 원 초과</td><td>45%</td><td>55%</td><td class="txt-red">65%</td><td class="text-right">6,594만 원</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: 보은 농지 (6,989㎡) -->
+        <section id="tab-boeun" class="tab-panel hidden">
+          <div class="section">
+            <div class="sec-header">
+              <h2 class="sec-title"><span class="sec-num">1</span>보은 농지 필지 명세 및 확정 진단</h2>
+              <span class="pill pill-red">부친 미자경 확정 → 농지은행 8년 수탁 필수</span>
+            </div>
+
+            <div class="table-wrap" style="margin-bottom:14px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>구분</th>
+                    <th>취득(증여) 시점</th>
+                    <th class="text-right">면적 (㎡ / 평)</th>
+                    <th class="text-right">증여가액 (취득가)</th>
+                    <th class="text-right">취득 평당가</th>
+                    <th>2027년 보유 / 공제</th>
+                    <th>2034년 보유 / 공제</th>
+                  </tr>
+                </thead>
+                <tbody class="tabular">
+                  <tr>
+                    <td><strong>1차 증여 (2필지)</strong><br /><span style="font-size:0.75rem;color:var(--slate-500);">4,207㎡ + 834㎡</span></td>
+                    <td>2008년 5월</td>
+                    <td class="text-right"><strong>5,041㎡</strong><br /><span style="font-size:0.75rem;color:var(--slate-500);">약 1,525평 (1,273+252평)</span></td>
+                    <td class="text-right"><strong>약 5,000만 원</strong></td>
+                    <td class="text-right">약 3.28만 원</td>
+                    <td>19년 / <strong>30%</strong></td>
+                    <td class="txt-green">26년 / <strong>30%</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>2차 증여 (2회 신고)</strong><br /><span style="font-size:0.75rem;color:var(--slate-500);">증여신고 완료</span></td>
+                    <td>2018년</td>
+                    <td class="text-right"><strong>1,948㎡</strong><br /><span style="font-size:0.75rem;color:var(--slate-500);">약 589평</span></td>
+                    <td class="text-right"><strong>2,900만 원</strong></td>
+                    <td class="text-right">약 4.92만 원</td>
+                    <td>9년 / <strong>18%</strong></td>
+                    <td class="txt-green">16년 / <strong>30%</strong></td>
+                  </tr>
+                  <tr style="background:var(--slate-100);font-weight:700;">
+                    <td>합계</td>
+                    <td>농지은행 2026.01~</td>
+                    <td class="text-right">6,989㎡ (약 2,114평)</td>
+                    <td class="text-right">7,900만 원</td>
+                    <td class="text-right">평균 3.74만 원</td>
+                    <td>비사업용 (+10%p)</td>
+                    <td class="txt-green">사업용 (일반세율)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="callout danger" style="margin-bottom:14px;">
+              <div class="callout-title">부친 미자경 확정에 따른 법적 결론</div>
+              아버지께서 경작한 이력이 없으므로 <code>소득세법 시행령 제168조의14 제3항 제1호의2</code>(직계존속 8년 자경 증여 특례)는 <strong>적용할 수 없습니다</strong>.
+              따라서 현재 두 토지 모두 100% 비사업용 농지이며, 본인이 직접 보은으로 이주해 재촌·자경하지 않는 한 <strong>2026년 1월부터 시작한 한국농어촌공사 농지은행 임대수탁을 만 8년 채우는 것이 사업용 전환의 유일하고 확실한 방법</strong>입니다.
+            </div>
+
+            <!-- 3 Core Q&As -->
+            <div class="grid-3">
+              <div class="card">
+                <div class="card-title"><span>Q1. 몇 년 수탁해야 사업용?</span><span class="pill pill-blue">만 8년</span></div>
+                <p style="font-size:0.83rem;color:var(--slate-700);">
+                  <code>소득세법 시행령 제168조의8 제3항 제9호</code>에 따라 <strong>한국농어촌공사에 만 8년 이상 수탁</strong>해야 합니다.
+                  2026년 1월 개시 기준 <strong>2034년 1월(계약개시일 기준 일수 만 8년 경과) 이후</strong> 양도해야 사업용으로 인정됩니다.
+                  <br /><strong class="txt-red">※ 8년 미만(예: 6년, 7년 11개월) 중도 매도 시 1일도 사업용 불인정!</strong>
+                </p>
+              </div>
+
+              <div class="card">
+                <div class="card-title"><span>Q2. 과거 보유기간 합산?</span><span class="pill pill-green">공제 최대 30%</span></div>
+                <p style="font-size:0.83rem;color:var(--slate-700);">
+                  ① <strong>사업용 판정</strong>: 8년 수탁 시 '직전 3년 중 2년 / 직전 5년 중 3년' 기간기준(택 1)을 완벽 충족해 토지 전체가 사업용 확정.<br />
+                  ② <strong>장기보유 소득공제</strong>: 사업용 확정 시 <strong>최초 증여일(2008.05 / 2018년)부터 전체 보유기간 합산</strong> → 2034년 매도 시 1차(26년)·2차(16년) 모두 <strong>최대 30%</strong> 적용!
+                </p>
+              </div>
+
+              <div class="card">
+                <div class="card-title"><span>Q3. 8년 자경 감면(1억)?</span><span class="pill pill-red">적용 불가</span></div>
+                <p style="font-size:0.83rem;color:var(--slate-700);">
+                  조특법 제69조 '8년 자경농지 양도세 100% 감면(연 1억 한도)'은 본인이 직접 농사를 지은 경우만 가능합니다.
+                  농지은행 수탁의 혜택은 <strong>세액감면이 아니라 ① 비사업용 중과(+20%p) 배제 + ② 장기보유 소득공제 30% 유지</strong>이며, 2028년 개편 후에는 이 차이만으로도 세금이 60~75% 줄어듭니다.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Roadmap -->
+          <div class="section">
+            <div class="sec-header">
+              <h2 class="sec-title"><span class="sec-num">2</span>언제 파는 것이 가장 효율적인가? (매도 구간별 전략)</h2>
+            </div>
+
+            <div class="grid-3">
+              <div class="tl-card warn">
+                <div class="tl-head"><span class="txt-amber">구간 1 · 조기 청산 차선</span><span class="mono">~ 2027.12.31</span></div>
+                <div class="tl-title">현행 비사업용 유예 마지막 해</div>
+                <ul class="clean-list">
+                  <li>세율: 기본세율 <strong>+ 10%p</strong></li>
+                  <li>공제: 1차 <strong>30%</strong> / 2차 <strong>18%</strong></li>
+                  <li>8년 대기가 불가능하거나, 취득가가 상대적으로 높은 <strong>2차 토지(1,948㎡)만 선제 현금화</strong>할 때 검토.</li>
+                  <li>농지은행 임차인 지위 승계 조건 매매 필요.</li>
+                </ul>
+              </div>
+
+              <div class="tl-card danger">
+                <div class="tl-head"><span class="txt-red">구간 2 · 절대 매도 금지</span><span class="mono">2028.01 ~ 2033.12</span></div>
+                <div class="tl-title">세금 폭탄 (개편 시행 + 8년 미달)</div>
+                <ul class="clean-list">
+                  <li>세율: 기본세율 <strong class="txt-red">+ 20%p (최고 65%)</strong></li>
+                  <li>공제: <strong class="txt-red">0% (장기보유공제 폐지)</strong></li>
+                  <li>농지은행 수탁 8년 미달로 수탁기간 전액 무효.</li>
+                  <li><strong>이 6년간은 어떤 경우에도 매도 회피 필수!</strong></li>
+                </ul>
+              </div>
+
+              <div class="tl-card good">
+                <div class="tl-head"><span class="txt-green">구간 3 · 최우선 추천</span><span class="mono">2034.01 이후</span></div>
+                <div class="tl-title">농지은행 만 8년 → 사업용 분할매도</div>
+                <ul class="clean-list">
+                  <li>세율: <strong class="txt-green">일반 기본세율 (중과 0%)</strong></li>
+                  <li>공제: <strong class="txt-green">1차·2차 모두 최대 30%</strong></li>
+                  <li><strong>3필지 연도 분산 매도</strong>: 4,207㎡ / 834㎡ / 1,948㎡를 2~3개 연도에 나누어 팔면 누진세율 구간 하향 + 기본공제 연 250만 원 복수 적용!</li>
+                  <li>※ 수탁 종료 시 1~2년 내 매도해야 사업용 유지.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Boeun Simulator -->
+          <div class="section">
+            <div class="sec-header">
+              <h2 class="sec-title"><span class="sec-num">3</span>보은 농지 맞춤형 양도소득세 시뮬레이터 (실제 면적·증여가 반영)</h2>
+              <span class="pill pill-gray">지방소득세 10% 포함 · 단위: 만 원</span>
+            </div>
+
+            <div class="sim-box">
+              <div class="callout good" style="margin-bottom:14px;padding:10px 14px;font-size:0.82rem;">
+                <strong>고정 입력값</strong>: 1차 증여 <code>5,041㎡(1,525평) / 취득가 5,000만 원</code> · 2차 증여 <code>1,948㎡(589평) / 취득가 2,900만 원</code> · 필요경비(증여취득세·중개보수 등) 매도가의 1.5% 자동 반영. 아래 <strong>예상 평당 매도가</strong>를 움직여 보세요!
+              </div>
+
+              <div class="grid-2">
+                <div class="slider-group">
+                  <div class="slider-label">
+                    <strong>1차 토지 (1,525평 · 4,207+834㎡) 예상 평당 매도가</strong>
+                    <span id="pricePerPyeongALabel" class="slider-val mono">12만 원/평 (총 18,300만)</span>
+                  </div>
+                  <input id="pricePerPyeongA" type="range" min="5" max="35" step="1" value="12" />
+                  <div class="slider-ticks"><span>5만/평</span><span>12만/평 (기본)</span><span>25만/평</span><span>35만/평</span></div>
+                </div>
+
+                <div class="slider-group">
+                  <div class="slider-label">
+                    <strong>2차 토지 (589평 · 1,948㎡) 예상 평당 매도가</strong>
+                    <span id="pricePerPyeongBLabel" class="slider-val mono">12만 원/평 (총 7,068만)</span>
+                  </div>
+                  <input id="pricePerPyeongB" type="range" min="5" max="35" step="1" value="12" />
+                  <div class="slider-ticks"><span>5만/평</span><span>12만/평 (기본)</span><span>25만/평</span><span>35만/평</span></div>
+                </div>
+              </div>
+
+              <div id="boeunSimOutput"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: 청주 대지 (5천만 원) -->
+        <section id="tab-cheongju" class="tab-panel hidden">
+          <div class="section">
+            <div class="sec-header">
+              <h2 class="sec-title"><span class="sec-num">1</span>청주 대지 (부친 소유 · 20년+ · 약 5,000만 원) 정밀 진단</h2>
+              <span class="pill pill-red">현 상태: 비사업용 토지 100%</span>
+            </div>
+
+            <div class="grid-2" style="margin-bottom:16px;">
+              <div class="card-soft">
+                <div class="card-title"><span>왜 현재 상태가 비사업용 토지인가요?</span></div>
+                <ul class="clean-list">
+                  <li>주택가 대지이지만 정식 허가 건축물이 없는 <strong>나대지</strong>입니다.</li>
+                  <li>나대지는 원칙적으로 지방세법상 <strong>재산세 종합합산과세대상</strong>으로 분류되어 양도세법상 비사업용 토지가 됩니다(<code>소득세법 제104조의3</code>).</li>
+                  <li>고물상에 구두로 세를 주고 있으나 <strong>임대차계약서·정식 건축물·임대사업자 등록이 모두 부재</strong>하여 사업용 예외 인정을 받을 증빙이 없습니다.</li>
+                </ul>
+              </div>
+
+              <div class="card-soft">
+                <div class="card-title"><span class="txt-red">2028년부터 소액 토지도 세금 2.4배 급증</span></div>
+                <p style="font-size:0.86rem;color:var(--slate-700);">
+                  토지 가치가 5,000만 원에 불과해도 20년 이상 보유한 나대지라면 취득가액이 낮아 양도차익이 3,000~4,000만 원 발생합니다.
+                  <strong>2028년 이후 비사업용으로 팔면 30% 장기보유공제가 사라지고 중과 +20%p(세율 35%+지방세)</strong>가 붙어,
+                  차익 3,500만 원 기준 세금이 <strong>466만 원(2027) → 1,113만 원(2028)</strong>으로 약 647만 원 늘어납니다.
+                </p>
+              </div>
+            </div>
+
+            <div class="sec-header">
+              <h3 class="sec-title"><span class="sec-num">2</span>사업용 전환 방법 vs 현실적 대안 ROI 평가</h3>
+            </div>
+
+            <div class="table-wrap" style="margin-bottom:16px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>전략 / 전환 방법</th>
+                    <th>법적 요건 (소득세법 시행령 §168의11 등)</th>
+                    <th>비용 · 방문 부담</th>
+                    <th>5천만 원 땅 판정</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="row-hl-good">
+                    <td class="txt-green">★ 대안 1. 2027년 말 전 매도</td>
+                    <td>2027.12.31 이전 잔금 완료 (현행 장특공 30% + 중과 10%p 적용)</td>
+                    <td class="txt-green">비용 0원 · 최소 방문</td>
+                    <td><span class="pill pill-green">최우선 추천 (현금화 시)</span></td>
+                  </tr>
+                  <tr class="row-hl-blue">
+                    <td class="txt-blue">★ 대안 2. 보유 후 상속 매도</td>
+                    <td>상속개시일 시가·감정가로 취득가액 리셋 → 직후 매도 시 양도차익 ≈ 0원 (상속공제 5억/10억 내 전제)</td>
+                    <td class="txt-blue">양도세 ≈ 0원 (상속취득세 ~158만)</td>
+                    <td><span class="pill pill-blue">최우선 추천 (보유 가능 시)</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>전환 ① 고물상 하치장 공식화</strong></td>
+                    <td>임차인 정식 사업자 + 임대차계약서 + 부친 임대사업자 등록 + 주거지역 적법 영업 + 보관 최대면적 120% 이내 입증 + 2년 유지</td>
+                    <td>저비용이나 주거지역 적법성·협조 난관</td>
+                    <td><span class="pill pill-amber">조건부 제한적 검토</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>전환 ② 노외주차장 운영</strong></td>
+                    <td>지자체 설치신고 + 주차장 사업자등록 + 토지가액 연 3% 이상(연 150만+) 매출 증빙 + 2년 유지</td>
+                    <td>포장·구획 수백만 원 + 원거리 관리</td>
+                    <td><span class="pill pill-red">비추천 (비용 > 절세)</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>전환 ③ 정식 건축물 신축</strong></td>
+                    <td>허가 건축물(시가표준액 ≥ 토지 2%) + 용도지역 배율 내 부속토지 + 2년 유지</td>
+                    <td>최소 수천만 원 + 현장 감독</td>
+                    <td><span class="pill pill-red">절대 비추천 (배보다 배꼽)</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>특례 ④ 무주택 1세대 나대지</strong></td>
+                    <td>부친 세대가 무주택이고 660㎡ 이내 나대지 1필지인 경우 (보유주택 있으면 불가)</td>
+                    <td>비용 0원</td>
+                    <td><span class="pill pill-gray">무주택 여부 확인용</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="callout danger" style="margin-bottom:20px;">
+              <div class="callout-title">⚠️ 세금보다 시급한 고물상 무계약 임대 2대 법률 리스크</div>
+              <ul class="clean-list" style="color:#7f1d1d;">
+                <li><strong>점유취득시효 및 명도 분쟁</strong>: 계약서 없이 장기간 점유하면 추후 매각 시 퇴거 거부·권리 주장 분쟁 소지가 큽니다. 세무 전환과 무관하게 <strong>'임대차(사용대차) 확인서'와 '매도 통보 시 ○개월 내 퇴거·원상복구' 약정</strong>을 우편·비대면으로라도 반드시 확보하세요.</li>
+                <li><strong>폐기물 무단 방치 리스크</strong>: 5,000만 원 땅에 고물·폐기물이 쌓인 채 임차인이 잠적하면 철거·처리비만 수백만~수천만 원이 듭니다. 2027년 매도를 택한다면 <strong>고물상 정리·명도 협의를 2027년 상반기부터 우선 착수</strong>해야 합니다.</li>
+              </ul>
+            </div>
+
+            <!-- Interactive Cheongju Simulator -->
+            <div class="sec-header">
+              <h3 class="sec-title"><span class="sec-num">3</span>청주 대지 시나리오별 세금 비교 시뮬레이터</h3>
+              <span class="pill pill-gray">20년 이상 보유 · 지방세 10% 포함</span>
+            </div>
+
+            <div class="sim-box">
+              <div class="grid-2">
+                <div class="slider-group">
+                  <div class="slider-label">
+                    <strong>예상 매도가액</strong>
+                    <span id="cjSellLabel" class="slider-val mono">5,000만 원</span>
+                  </div>
+                  <input id="cjSellPrice" type="range" min="3000" max="15000" step="500" value="5000" />
+                  <div class="slider-ticks"><span>3천만</span><span>5천만 (기본)</span><span>1억</span><span>1.5억</span></div>
+                </div>
+
+                <div class="slider-group">
+                  <div class="slider-label">
+                    <strong>취득가액 + 필요경비 (환산취득가 포함 추정)</strong>
+                    <span id="cjAcqLabel" class="slider-val mono">1,500만 원</span>
+                  </div>
+                  <input id="cjAcqPrice" type="range" min="300" max="8000" step="100" value="1500" />
+                  <div class="slider-ticks"><span>300만</span><span>1,500만 (기본)</span><span>4,000만</span><span>8,000만</span></div>
+                </div>
+              </div>
+
+              <div id="cjSimOutput"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 4: 체크리스트 & 법령 근거 -->
+        <section id="tab-action" class="tab-panel hidden">
+          <div class="section">
+            <div class="sec-header">
+              <h2 class="sec-title"><span class="sec-num">1</span>실행 체크리스트 (클릭해 진행상황 표시)</h2>
+              <span id="checkProgress" class="pill pill-blue mono">0 / 8 완료</span>
+            </div>
+
+            <div class="grid-2">
+              <div>
+                <div style="font-weight:800;color:var(--green);margin-bottom:8px;font-size:0.92rem;">보은 농지 (6,989㎡) 점검 항목</div>
+                <label class="chk-item"><input type="checkbox" class="action-chk" /><span><strong>농지은행 수탁계약서 지번·개시일 확인</strong>: 4,207㎡, 834㎡, 1,948㎡ 전체 지번이 빠짐없이 포함되었는지, 2026년 1월 정확한 수탁개시일(만 8년 일수 계산 기준) 확인</span></label>
+                <label class="chk-item"><input type="checkbox" class="action-chk" /><span><strong>토지이용계획확인원 조회</strong>: 보은 3개 필지가 비도시지역(농림·관리·녹지지역)인지 확인 (주거·상업·공업지역 편입 시 농지 사업용 특례 제한)</span></label>
+                <label class="chk-item"><input type="checkbox" class="action-chk" /><span><strong>증여 취득원가·필요경비 증빙 보관</strong>: 2008년 5월(약 5,000만)·2018년(2,900만) 증여세 신고서 및 당시 납부한 취득세·법무사 영수증 확보</span></label>
+                <label class="chk-item"><input type="checkbox" class="action-chk" /><span><strong>2034년 이후 연도 분할 매도 계획</strong>: 만 8년 경과(2034.01~) 후 4,207㎡ / 834㎡ / 1,948㎡를 2~3개 연도에 분산 매도하여 누진세율 구간 하향</span></label>
+              </div>
+
+              <div>
+                <div style="font-weight:800;color:var(--amber);margin-bottom:8px;font-size:0.92rem;">청주 대지 (5,000만 원) 점검 항목</div>
+                <label class="chk-item"><input type="checkbox" class="action-chk" /><span><strong>재산세 과세내역서 & 개별공시지가 확인</strong>: 위택스/정부24에서 현재 종합합산 과세 여부와 2026년 개별공시지가 확인</span></label>
+                <label class="chk-item"><input type="checkbox" class="action-chk" /><span><strong>2027년 매도 vs 상속 보유 의사결정</strong>: 부친 전체 상속재산이 공제한도(배우자 유 10억 / 무 5억) 이내인지 점검해 방향 확정</span></label>
+                <label class="chk-item"><input type="checkbox" class="action-chk" /><span><strong>고물상 서면 사용확인서·원상복구 약정 확보</strong>: 점유취득시효 분쟁 및 폐기물 무단 방치 예방을 위한 최소한의 서면 합의</span></label>
+                <label class="chk-item"><input type="checkbox" class="action-chk" /><span><strong>2027년 매도 선택 시 잔금 일정 관리</strong>: 반드시 <strong>2027년 12월 31일 이전</strong> 잔금 및 등기접수가 끝나도록 2027년 상반기부터 명도·매각 추진</span></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="section">
+            <div class="sec-header">
+              <h2 class="sec-title"><span class="sec-num">2</span>적용 법령 및 근거 출처 (2026년 12월 확정 기준)</h2>
+            </div>
+            <div class="card-soft">
+              <ul class="clean-list">
+                <li><strong>2026년 세제개편안(개정 소득세법·지방세법)</strong>: 2026.08.03 발표, 2026.12.02 국회 본회의 의결, 2026.12.22 공포 — 2028.01.01 이후 양도하는 비사업용 토지의 장기보유특별공제 배제(소득세법 제95조) 및 중과세율 +20%p 상향(소득세법 제104조).</li>
+                <li><strong>소득세법 시행령 제168조의6 (비사업용 토지의 기간기준)</strong>: 5년 이상 보유 토지는 ① 직전 3년 중 2년, ② 직전 5년 중 3년, ③ 전체 보유기간의 60% 중 하나만 사업용으로 충족해도 사업용 토지 인정(일수 계산).</li>
+                <li><strong>소득세법 시행령 제168조의8 제3항 제9호 (농지은행 8년 수탁)</strong>: 한국농어촌공사가 개인에게서 8년 이상 수탁하여 임대·사용대한 농지를 비사업용 토지 판정 시 재촌·자경 기간으로 인정(국세청 예규 재산세과-972 등: 8년 미만 중도 양도 시 불인정).</li>
+                <li><strong>소득세법 시행령 제168조의14 제3항 제1호의2</strong>: 직계존속이 8년 이상 재촌·자경한 농지 증여 특례 — 본 사안은 부친 미자경 확정으로 적용 불가.</li>
+                <li><strong>소득세법 시행령 제168조의11</strong>: 나대지 중 하치장·야적장(제7호, 보관 최대면적 120% 이내), 노외주차장(토지가액 3% 이상 수입), 무주택 1세대 1나대지(660㎡ 이내) 등 사업용 예외 규정.</li>
+                <li><strong>개정 농지법 제11조·제63조 (2026.08.28 시행)</strong>: 비자경·불법임대 농지 처분명령 의무화 및 이행강제금(감정가·공시지가 중 높은 금액의 25%/년). 농지은행 임대수탁 시 적법 임대로 제외.</li>
+                <li><strong>상속세 및 증여세법 제60조 · 소득세법 시행령 제163조 제9항</strong>: 상속 부동산은 상속개시일 시가(감정가 포함) 또는 공시지가가 향후 양도세 취득가액으로 리셋됨.</li>
+              </ul>
+              <p style="font-size:0.78rem;color:var(--slate-500);margin-top:12px;padding-top:10px;border-top:1px solid var(--slate-200);">
+                ※ 본 리포트는 2026년 12월 공포된 개정 법률과 현행 시행령을 바탕으로 작성되었습니다. 2027년 초 공포될 시행령 세부 규정 및 실제 매매·증여 서류에 따라 최종 세액이 달라질 수 있으므로, 매도 계약 전 세무 전문가의 확인을 권장합니다.
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    // ---- Tax Engine (2026 Tax Reform) ----
+    const BRACKETS = [
+      { limit: 1400, baseRate: 6, ded: 0 },
+      { limit: 5000, baseRate: 15, ded: 126 },
+      { limit: 8800, baseRate: 24, ded: 576 },
+      { limit: 15000, baseRate: 35, ded: 1544 },
+      { limit: 30000, baseRate: 38, ded: 1994 },
+      { limit: 50000, baseRate: 40, ded: 2594 },
+      { limit: 100000, baseRate: 42, ded: 3594 },
+      { limit: Infinity, baseRate: 45, ded: 6594 }
+    ];
+
+    function calcTransferTax(gain, holdYears, type) {
+      if (gain <= 0) {
+        return { ltcRate: 0, ltcAmt: 0, taxBase: 0, rate: 0, nationalTax: 0, localTax: 0, totalTax: 0 };
+      }
+      let ltcRate = 0;
+      if (type === 'business' || type === 'non_2027') {
+        if (holdYears >= 3) ltcRate = Math.min(Math.floor(holdYears) * 2, 30);
+      }
+      const ltcAmt = Math.round(gain * (ltcRate / 100));
+      const taxBase = Math.max(0, gain - ltcAmt - 250);
+      if (taxBase <= 0) {
+        return { ltcRate, ltcAmt, taxBase: 0, rate: 0, nationalTax: 0, localTax: 0, totalTax: 0 };
+      }
+      const surcharge = type === 'business' ? 0 : (type === 'non_2027' ? 10 : 20);
+      const b = BRACKETS.find(r => taxBase <= r.limit);
+      const appliedRate = b.baseRate + surcharge;
+      const nationalTax = Math.max(0, Math.round(taxBase * (appliedRate / 100) - b.ded));
+      const localTax = Math.round(nationalTax * 0.1);
+      return { ltcRate, ltcAmt, taxBase, rate: appliedRate, nationalTax, localTax, totalTax: nationalTax + localTax };
+    }
+
+    function calcCombinedSameYear(gainA, holdA, gainB, holdB, type) {
+      const ltcRateA = (type === 'non_2028' || holdA < 3) ? 0 : Math.min(holdA * 2, 30);
+      const ltcRateB = (type === 'non_2028' || holdB < 3) ? 0 : Math.min(holdB * 2, 30);
+      const ltcAmt = Math.round(Math.max(0, gainA) * (ltcRateA / 100)) + Math.round(Math.max(0, gainB) * (ltcRateB / 100));
+      const totalGain = Math.max(0, gainA) + Math.max(0, gainB);
+      const taxBase = Math.max(0, totalGain - ltcAmt - 250);
+      if (taxBase <= 0) return { ltcAmt, taxBase: 0, rate: 0, nationalTax: 0, localTax: 0, totalTax: 0 };
+      const surcharge = type === 'business' ? 0 : (type === 'non_2027' ? 10 : 20);
+      const b = BRACKETS.find(r => taxBase <= r.limit);
+      const appliedRate = b.baseRate + surcharge;
+      const nationalTax = Math.max(0, Math.round(taxBase * (appliedRate / 100) - b.ded));
+      const localTax = Math.round(nationalTax * 0.1);
+      return { ltcAmt, taxBase, rate: appliedRate, nationalTax, localTax, totalTax: nationalTax + localTax };
+    }
+
+    const fmt = n => Math.round(n).toLocaleString('ko-KR') + '만 원';
+
+    // ---- Boeun Farmland Simulator (Exact Areas & Gift Values) ----
+    // 1차: 4,207 + 834 = 5,041㎡ (1,524.9평), 취득가 5,000만 원
+    //   - 4,207㎡ (1,272.6평, 비중 83.46%), 취득가 약 4,173만
+    //   - 834㎡   (252.3평,   비중 16.54%), 취득가 약 827만
+    // 2차: 1,948㎡ (589.3평), 취득가 2,900만 원
+    function renderBoeunSim() {
+      const pA = parseInt(document.getElementById('pricePerPyeongA').value, 10);
+      const pB = parseInt(document.getElementById('pricePerPyeongB').value, 10);
+
+      const pyeongA = 5041 / 3.305785; // 1524.9
+      const pyeongA1 = 4207 / 3.305785; // 1272.6
+      const pyeongA2 = 834 / 3.305785; // 252.3
+      const pyeongB = 1948 / 3.305785; // 589.3
+
+      const sellA = Math.round(pyeongA * pA);
+      const sellB = Math.round(pyeongB * pB);
+      const acqA = 5000;
+      const acqB = 2900;
+      const expA = Math.round(sellA * 0.015);
+      const expB = Math.round(sellB * 0.015);
+
+      const gainA = Math.max(0, sellA - acqA - expA);
+      const gainB = Math.max(0, sellB - acqB - expB);
+      const totalSell = sellA + sellB;
+      const totalGain = gainA + gainB;
+
+      document.getElementById('pricePerPyeongALabel').textContent = `${pA}만 원/평 (총 ${fmt(sellA)} · 차익 ${fmt(gainA)})`;
+      document.getElementById('pricePerPyeongBLabel').textContent = `${pB}만 원/평 (총 ${fmt(sellB)} · 차익 ${fmt(gainB)})`;
+
+      // Scenarios
+      const s2028Same = calcCombinedSameYear(gainA, 20, gainB, 10, 'non_2028');
+      const s2027Same = calcCombinedSameYear(gainA, 19, gainB, 9, 'non_2027');
+      const s2034Same = calcCombinedSameYear(gainA, 26, gainB, 16, 'business');
+
+      // 2년 분할 (2034년 1차 5,041㎡, 2035년 2차 1,948㎡)
+      const s2034A = calcTransferTax(gainA, 26, 'business');
+      const s2035B = calcTransferTax(gainB, 17, 'business');
+      const sSplit2 = s2034A.totalTax + s2035B.totalTax;
+
+      // 3필지 2년 최적화 분할 (2034년 4,207㎡ 단독, 2035년 834㎡ + 1,948㎡ 합산)
+      const ratioA1 = 4207 / 5041;
+      const gainA1 = Math.round(gainA * ratioA1);
+      const gainA2 = Math.max(0, gainA - gainA1);
+      const sOptY1 = calcTransferTax(gainA1, 26, 'business');
+      const sOptY2 = calcCombinedSameYear(gainA2, 27, gainB, 17, 'business');
+      const sSplitOpt = sOptY1.totalTax + sOptY2.totalTax;
+
+      const bestTax = Math.min(sSplit2, sSplitOpt);
+      const maxTax = Math.max(s2028Same.totalTax, s2027Same.totalTax, s2034Same.totalTax, sSplit2, 1);
+
+      const rows = [
+        {
+          label: '① 2028~2033년 매도 (비사업용 · 8년 미달 · 동시)',
+          sub: `장특공 0% · 세율 ${s2028Same.rate}% (+20%p 중과) · 실수령 ${fmt(totalSell - s2028Same.totalTax)}`,
+          val: s2028Same.totalTax,
+          color: '#dc2626',
+          pill: '<span class="pill pill-red">절대 회피</span>'
+        },
+        {
+          label: '② 2027년 말 이전 매도 (현행 비사업용 · 동시)',
+          sub: `장특공 1차 30% / 2차 18% · 세율 ${s2027Same.rate}% (+10%p) · 실수령 ${fmt(totalSell - s2027Same.totalTax)}`,
+          val: s2027Same.totalTax,
+          color: '#d97706',
+          pill: '<span class="pill pill-amber">조기청산 차선</span>'
+        },
+        {
+          label: '③ 2034년 이후 매도 (농지은행 만 8년 · 사업용 동시)',
+          sub: `장특공 1·2차 모두 30% · 일반세율 ${s2034Same.rate}% · 실수령 ${fmt(totalSell - s2034Same.totalTax)}`,
+          val: s2034Same.totalTax,
+          color: '#2563eb',
+          pill: '<span class="pill pill-blue">사업용 전환</span>'
+        },
+        {
+          label: '④ 2034·2035년 분할 매도 (1차 5,041㎡ / 2차 1,948㎡ 분리)',
+          sub: `2034년(${fmt(s2034A.totalTax)}, ${s2034A.rate}%) + 2035년(${fmt(s2035B.totalTax)}, ${s2035B.rate}%) · 실수령 ${fmt(totalSell - sSplit2)}`,
+          val: sSplit2,
+          color: '#059669',
+          pill: '<span class="pill pill-green">연도 분할</span>'
+        },
+        {
+          label: '⑤ 3필지 균형 분할 (2034년 4,207㎡ / 2035년 834㎡+1,948㎡)',
+          sub: `2034년(${fmt(sOptY1.totalTax)}, ${sOptY1.rate}%) + 2035년(${fmt(sOptY2.totalTax)}, ${sOptY2.rate}%) · 실수령 ${fmt(totalSell - sSplitOpt)}`,
+          val: sSplitOpt,
+          color: '#047857',
+          pill: '<span class="pill pill-green">최대 절세</span>'
+        }
+      ];
+
+      let html = `
+        <div class="metric-strip">
+          <div class="metric-box">
+            <div class="m-label">총 매도가 / 총 양도차익</div>
+            <div class="m-val mono">${fmt(totalSell)} <span style="font-size:0.78rem;color:var(--slate-500);">(차익 ${fmt(totalGain)})</span></div>
+          </div>
+          <div class="metric-box">
+            <div class="m-label">2028~33년 대비 최대 절세액</div>
+            <div class="m-val mono txt-green">-${fmt(s2028Same.totalTax - bestTax)}</div>
+          </div>
+          <div class="metric-box">
+            <div class="m-label">2027년 매도 대비 추가 절세액</div>
+            <div class="m-val mono txt-blue">-${fmt(s2027Same.totalTax - bestTax)}</div>
+          </div>
+        </div>
+      `;
+
+      rows.forEach(r => {
+        const pct = Math.max(4, Math.round((r.val / maxTax) * 100));
+        html += `
+          <div class="bar-row">
+            <div class="bar-head">
+              <div><strong>${r.label}</strong> ${r.pill}</div>
+              <div class="mono" style="font-weight:800;">${fmt(r.val)}</div>
+            </div>
+            <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${r.color};"></div></div>
+            <div class="bar-sub">${r.sub}</div>
+          </div>
+        `;
+      });
+
+      html += `
+        <div class="callout good" style="margin-top:14px;font-size:0.82rem;">
+          <strong>💡 3개 필지 균형 분할 팁</strong>: 1차 증여 토지가 <code>4,207㎡(1,273평)</code>와 <code>834㎡(252평)</code> 두 필지로 나뉘어 있으므로,
+          2034년 만 8년 충족 후 <strong>1차로 큰 필지(4,207㎡)만 단독 매도하고, 이듬해(2035년)에 834㎡ + 1,948㎡를 묶어 매도</strong>하면 양쪽 연도의 과세표준이 균등하게 분산되어 누진세율 구간을 추가로 낮출 수 있습니다.
+        </div>
+      `;
+      document.getElementById('boeunSimOutput').innerHTML = html;
+    }
+
+    // ---- Cheongju Vacant Land Simulator ----
+    function renderCjSim() {
+      const sell = parseInt(document.getElementById('cjSellPrice').value, 10);
+      let acq = parseInt(document.getElementById('cjAcqPrice').value, 10);
+      if (acq >= sell) {
+        acq = Math.max(300, sell - 500);
+        document.getElementById('cjAcqPrice').value = acq;
+      }
+      document.getElementById('cjSellLabel').textContent = fmt(sell);
+      document.getElementById('cjAcqLabel').textContent = fmt(acq);
+
+      const gain = Math.max(0, sell - acq);
+      const s2028 = calcTransferTax(gain, 20, 'non_2028');
+      const s2027 = calcTransferTax(gain, 20, 'non_2027');
+      const sBiz = calcTransferTax(gain, 20, 'business');
+      const inheritAcqTax = Math.round(sell * 0.0316);
+
+      const maxTax = Math.max(s2028.totalTax, s2027.totalTax, sBiz.totalTax, inheritAcqTax, 1);
+      const save2027 = s2028.totalTax - s2027.totalTax;
+      const extraBizVs2027 = s2027.totalTax - sBiz.totalTax;
+
+      const rows = [
+        {
+          label: '① 2028년 이후 비사업용 매도 (방치 시)',
+          sub: `양도차익 ${fmt(gain)} · 장특공 0% · 적용세율 ${s2028.rate}% (+20%p 중과)`,
+          val: s2028.totalTax,
+          color: '#dc2626',
+          pill: `<span class="pill pill-red">차익의 ${gain > 0 ? Math.round((s2028.totalTax / gain) * 100) : 0}%</span>`
+        },
+        {
+          label: '② 2027년 12월 31일 이전 현 상태 매도 (추천 A)',
+          sub: `양도차익 ${fmt(gain)} · 장특공 30% 유지 · 적용세율 ${s2027.rate}% (+10%p)`,
+          val: s2027.totalTax,
+          color: '#d97706',
+          pill: `<span class="pill pill-amber">2028 대비 -${fmt(save2027)}</span>`
+        },
+        {
+          label: '③ 사업용 전환 후 매도 (2년+ 유지 · 전환비용 미포함)',
+          sub: `양도차익 ${fmt(gain)} · 장특공 30% · 일반세율 ${sBiz.rate}%`,
+          val: sBiz.totalTax,
+          color: '#2563eb',
+          pill: `<span class="pill pill-gray">② 대비 추가절세 ${fmt(extraBizVs2027)}뿐</span>`
+        },
+        {
+          label: '④ 보유 유지 → 향후 상속 후 시가 매도 (추천 B)',
+          sub: `상속공제 한도 내 가정 · 양도세 ≈ 0원 · 상속 취득세(약 3.16%)만 부담`,
+          val: inheritAcqTax,
+          color: '#059669',
+          pill: '<span class="pill pill-green">취득가액 리셋</span>'
+        }
+      ];
+
+      let html = `
+        <div class="metric-strip">
+          <div class="metric-box">
+            <div class="m-label">추정 양도차익</div>
+            <div class="m-val mono">${fmt(gain)}</div>
+          </div>
+          <div class="metric-box">
+            <div class="m-label">2027년 조기 매도 절세 (①→②)</div>
+            <div class="m-val mono txt-green">-${fmt(save2027)}</div>
+          </div>
+          <div class="metric-box">
+            <div class="m-label">사업용 전환 추가 실익 (②→③)</div>
+            <div class="m-val mono txt-amber">${fmt(extraBizVs2027)}</div>
+          </div>
+        </div>
+      `;
+
+      rows.forEach(r => {
+        const pct = Math.max(4, Math.round((r.val / maxTax) * 100));
+        html += `
+          <div class="bar-row">
+            <div class="bar-head">
+              <div><strong>${r.label}</strong> ${r.pill}</div>
+              <div class="mono" style="font-weight:800;">${fmt(r.val)}</div>
+            </div>
+            <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${r.color};"></div></div>
+            <div class="bar-sub">${r.sub}</div>
+          </div>
+        `;
+      });
+
+      html += `
+        <div class="callout" style="margin-top:14px;font-size:0.82rem;">
+          <strong>💡 실익 결론</strong>: 2027년 말 이전 매도(②)와 사업용 전환 매도(③)의 세금 차이는 <strong>${fmt(extraBizVs2027)}</strong>에 불과합니다.
+          원거리 이동·시설 투자·임대사업 관리 비용을 감안하면 <strong>별도 비용을 들여 사업용 전환을 시도할 실익이 없으므로, 2027년 말 이전 매도 또는 상속 후 매도가 가장 현명한 선택</strong>입니다.
+        </div>
+      `;
+      document.getElementById('cjSimOutput').innerHTML = html;
+    }
+
+    // ---- Tab & View Controls ----
+    let showAllMode = false;
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+    const toggleAllBtn = document.getElementById('toggleAllBtn');
+
+    function activateTab(tabId) {
+      showAllMode = false;
+      toggleAllBtn.textContent = '전체 펼쳐보기';
+      tabBtns.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+      tabPanels.forEach(p => p.classList.toggle('hidden', p.id !== 'tab-' + tabId));
+    }
+    tabBtns.forEach(btn => btn.addEventListener('click', () => activateTab(btn.dataset.tab)));
+
+    toggleAllBtn.addEventListener('click', () => {
+      showAllMode = !showAllMode;
+      if (showAllMode) {
+        toggleAllBtn.textContent = '탭 보기로 돌아가기';
+        tabBtns.forEach(b => b.classList.remove('active'));
+        tabPanels.forEach(p => p.classList.remove('hidden'));
+      } else {
+        activateTab('overview');
+      }
+    });
+
+    // ---- HTML Download Button ----
+    document.getElementById('downloadHtmlBtn').addEventListener('click', () => {
+      if (window.location.hostname.endsWith('.run.app')) {
+        window.location.href = '/download';
+        return;
+      }
+      const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'land-tax-strategy-2026.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+
+    // ---- Checklist Progress ----
+    const chks = document.querySelectorAll('.action-chk');
+    function updateChecklist() {
+      let done = 0;
+      chks.forEach(c => {
+        if (c.checked) done++;
+        c.closest('.chk-item').classList.toggle('done', c.checked);
+      });
+      document.getElementById('checkProgress').textContent = `${done} / ${chks.length} 완료`;
+    }
+    chks.forEach(c => c.addEventListener('change', updateChecklist));
+
+    // ---- Wire Sliders ----
+    document.getElementById('pricePerPyeongA').addEventListener('input', renderBoeunSim);
+    document.getElementById('pricePerPyeongB').addEventListener('input', renderBoeunSim);
+    document.getElementById('cjSellPrice').addEventListener('input', renderCjSim);
+    document.getElementById('cjAcqPrice').addEventListener('input', renderCjSim);
+
+    // Init
+    renderBoeunSim();
+    renderCjSim();
+    updateChecklist();
+  </script>
+</body>
+</html>
