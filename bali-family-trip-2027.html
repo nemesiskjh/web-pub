@@ -134,8 +134,8 @@
 
     .hero-sub {
       font-size: 15px;
-      color: rgba(255, 255, 255, 0.9);
-      max-width: 780px;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 820px;
       margin-bottom: 22px;
     }
 
@@ -155,19 +155,19 @@
 
     .hero-kpi-label {
       font-size: 12px;
-      color: rgba(255, 255, 255, 0.8);
+      color: rgba(255, 255, 255, 0.82);
       margin-bottom: 4px;
     }
 
     .hero-kpi-value {
-      font-size: 19px;
+      font-size: 18px;
       font-weight: 800;
-      line-height: 1.25;
+      line-height: 1.28;
     }
 
     .hero-kpi-note {
       font-size: 12px;
-      color: rgba(255, 255, 255, 0.84);
+      color: rgba(255, 255, 255, 0.86);
       margin-top: 4px;
     }
 
@@ -191,7 +191,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
@@ -204,7 +204,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
 
     .nav-links {
@@ -220,9 +220,9 @@
 
     .nav-link {
       white-space: nowrap;
-      padding: 7px 13px;
+      padding: 7px 12px;
       border-radius: 999px;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
       color: var(--ink-sub);
       transition: all 0.15s ease;
@@ -260,12 +260,10 @@
     }
 
     /* Main layout */
-    main {
-      padding: 26px 0 64px;
-    }
+    main { padding: 26px 0 64px; }
 
     section {
-      margin-bottom: 34px;
+      margin-bottom: 38px;
       scroll-margin-top: 72px;
     }
 
@@ -337,7 +335,7 @@
       gap: 8px;
     }
 
-    /* Pills & Tags */
+    /* Pills */
     .pill {
       display: inline-flex;
       align-items: center;
@@ -385,11 +383,7 @@
       gap: 10px;
     }
 
-    .flight-port {
-      display: flex;
-      flex-direction: column;
-    }
-
+    .flight-port { display: flex; flex-direction: column; }
     .flight-port.right { text-align: right; }
 
     .flight-time {
@@ -416,7 +410,6 @@
       width: 72px;
       background: linear-gradient(90deg, var(--primary), var(--ocean));
       margin: 4px auto;
-      position: relative;
       border-radius: 2px;
     }
 
@@ -536,23 +529,9 @@
       background: linear-gradient(180deg, #f3fbf9 0%, #ffffff 100%);
     }
 
-    .day-tag {
-      font-size: 11.5px;
-      font-weight: 800;
-      color: var(--primary);
-    }
-
-    .day-title {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--ink);
-    }
-
-    .day-body {
-      font-size: 12.5px;
-      color: var(--ink-sub);
-      line-height: 1.5;
-    }
+    .day-tag { font-size: 11.5px; font-weight: 800; color: var(--primary); }
+    .day-title { font-size: 14px; font-weight: 700; color: var(--ink); }
+    .day-body { font-size: 12.5px; color: var(--ink-sub); line-height: 1.5; }
 
     /* Filter tabs */
     .filter-bar {
@@ -575,16 +554,8 @@
       transition: all 0.15s ease;
     }
 
-    .filter-btn:hover {
-      border-color: var(--primary);
-      color: var(--primary-dark);
-    }
-
-    .filter-btn.active {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
-    }
+    .filter-btn:hover { border-color: var(--primary); color: var(--primary-dark); }
+    .filter-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
 
     /* Status cards */
     .prep-grid {
@@ -607,7 +578,6 @@
 
     .prep-card[data-status="done"] { border-top-color: var(--success); }
     .prep-card[data-status="joint"] { border-top-color: var(--ocean); }
-    .prep-card[data-status="bro"] { border-top-color: var(--accent); }
     .prep-card[data-status="each"] { border-top-color: var(--purple); }
 
     .prep-card-top {
@@ -641,10 +611,7 @@
       gap: 8px;
     }
 
-    .prep-cost {
-      font-weight: 800;
-      color: var(--ink);
-    }
+    .prep-cost { font-weight: 800; color: var(--ink); }
 
     /* Entry 3-step cards */
     .entry-card {
@@ -672,22 +639,9 @@
       flex-shrink: 0;
     }
 
-    .entry-head {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .entry-title {
-      font-size: 16px;
-      font-weight: 800;
-      line-height: 1.3;
-    }
-
-    .entry-sub {
-      font-size: 12.5px;
-      color: var(--ink-muted);
-    }
+    .entry-head { display: flex; align-items: center; gap: 10px; }
+    .entry-title { font-size: 16px; font-weight: 800; line-height: 1.3; }
+    .entry-sub { font-size: 12.5px; color: var(--ink-muted); }
 
     .entry-kv {
       display: grid;
@@ -707,11 +661,11 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 10px 14px;
+      padding: 9px 13px;
       border-radius: 10px;
       background: var(--primary);
       color: #fff !important;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 700;
       text-decoration: none !important;
       margin-top: auto;
@@ -719,6 +673,25 @@
     }
 
     .btn-link:hover { background: var(--primary-dark); }
+
+    .btn-link-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark) !important;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none !important;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .btn-link-outline:hover { background: var(--primary); color: #fff !important; }
 
     .alert-box {
       border-radius: 12px;
@@ -730,107 +703,18 @@
       margin-top: 14px;
     }
 
-    .alert-warn {
-      background: var(--warning-soft);
-      border: 1px solid #f0cf99;
-      color: #6b3b06;
-    }
+    .alert-warn { background: var(--warning-soft); border: 1px solid #f0cf99; color: #6b3b06; }
+    .alert-info { background: var(--ocean-soft); border: 1px solid #bedaf2; color: #12446b; }
+    .alert-danger { background: var(--danger-soft); border: 1px solid #f5c6c2; color: #7a1f16; }
 
-    .alert-info {
-      background: var(--ocean-soft);
-      border: 1px solid #bedaf2;
-      color: #12446b;
-    }
-
-    /* Budget & Interactive Calculator */
-    .fx-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 16px;
-      margin-bottom: 16px;
-    }
-
-    .fx-group {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      font-size: 13.5px;
-    }
-
-    .fx-input {
-      width: 92px;
-      padding: 6px 9px;
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 13.5px;
-      font-weight: 700;
-      text-align: right;
-      background: #fff;
-      color: var(--ink);
-    }
-
-    .fx-input-wide { width: 120px; }
-
-    .budget-summary-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-      margin-bottom: 18px;
-    }
-
-    .sum-box {
-      border-radius: 14px;
-      padding: 16px 18px;
-      border: 1px solid var(--border);
-      background: #fff;
-    }
-
-    .sum-box.primary {
-      background: linear-gradient(135deg, #0d6960 0%, #157d72 100%);
-      color: #fff;
-      border-color: transparent;
-    }
-
-    .sum-box.warm {
-      background: var(--surface-warm);
-      border-color: #ecd1b3;
-    }
-
-    .sum-label {
-      font-size: 12.5px;
-      font-weight: 600;
-      opacity: 0.85;
-      margin-bottom: 4px;
-    }
-
-    .sum-amount {
-      font-size: 24px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .sum-sub {
-      font-size: 12px;
-      opacity: 0.85;
-      margin-top: 5px;
-      line-height: 1.45;
-    }
-
+    /* Tables */
     .table-wrap {
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
       border: 1px solid var(--border);
       border-radius: 12px;
       background: #fff;
+      margin-top: 12px;
     }
 
     table {
@@ -853,89 +737,78 @@
     td {
       padding: 11px 12px;
       border-bottom: 1px solid #edf1ef;
-      vertical-align: middle;
+      vertical-align: top;
     }
 
     tr:last-child td { border-bottom: none; }
-    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
-    .inline-num {
-      width: 112px;
-      padding: 5px 8px;
-      border: 1px solid var(--border-strong);
-      border-radius: 7px;
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 700;
-      text-align: right;
+    /* Subheadings inside sections */
+    .sub-block-title {
+      font-size: 16.5px;
+      font-weight: 800;
       color: var(--ink);
-      background: #fbfdfb;
-    }
-
-    .inline-num:focus {
-      outline: none;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(13, 105, 96, 0.14);
-    }
-
-    .sim-controls {
+      margin: 22px 0 10px;
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
       align-items: center;
-      margin-bottom: 14px;
-      font-size: 13.5px;
+      gap: 8px;
     }
 
-    .sim-toggle {
+    .step-list {
+      list-style: none;
+      counter-reset: st;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--ink-sub);
+      margin-top: 8px;
+    }
+
+    .step-list li {
+      counter-increment: st;
+      display: flex;
+      gap: 9px;
+      align-items: flex-start;
+    }
+
+    .step-list li::before {
+      content: counter(st);
+      width: 21px;
+      height: 21px;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-size: 12px;
+      font-weight: 800;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      cursor: pointer;
-      font-weight: 600;
-      color: var(--ink-sub);
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
     }
 
-    .sim-toggle input { accent-color: var(--primary); width: 16px; height: 16px; }
-
-    /* Stacked bar chart */
-    .bar-chart {
-      margin-top: 16px;
-      background: #fff;
+    .atm-loc-card {
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-    }
-
-    .bar-track {
+      border-radius: 14px;
+      padding: 16px;
       display: flex;
-      height: 16px;
-      border-radius: 999px;
-      overflow: hidden;
-      background: #ecefed;
-      margin: 10px 0 12px;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
     }
 
-    .bar-seg {
-      height: 100%;
-      transition: width 0.3s ease;
+    .atm-loc-card h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--ink);
     }
 
-    .bar-legend {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
-      font-size: 12.5px;
+    .atm-loc-meta {
+      font-size: 13px;
       color: var(--ink-sub);
-    }
-
-    .legend-dot {
-      display: inline-block;
-      width: 10px;
-      height: 10px;
-      border-radius: 3px;
-      margin-right: 5px;
-      vertical-align: middle;
+      line-height: 1.55;
+      flex: 1;
     }
 
     /* Checklist */
@@ -950,7 +823,7 @@
 
     .add-form {
       display: grid;
-      grid-template-columns: 150px 110px 1fr 140px auto;
+      grid-template-columns: 165px 115px 1fr 145px auto;
       gap: 8px;
       background: var(--surface-soft);
       border: 1px solid var(--border);
@@ -970,10 +843,7 @@
       color: var(--ink);
     }
 
-    .form-input:focus, .form-select:focus {
-      outline: none;
-      border-color: var(--primary);
-    }
+    .form-input:focus, .form-select:focus { outline: none; border-color: var(--primary); }
 
     .btn-primary {
       background: var(--primary);
@@ -1041,9 +911,7 @@
       border-radius: 999px;
     }
 
-    .check-list {
-      list-style: none;
-    }
+    .check-list { list-style: none; }
 
     .check-item {
       display: flex;
@@ -1076,22 +944,9 @@
       gap: 6px;
     }
 
-    .check-text {
-      font-size: 14.5px;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .check-item.checked .check-text {
-      text-decoration: line-through;
-      color: var(--ink-muted);
-    }
-
-    .check-note {
-      font-size: 12.5px;
-      color: var(--ink-muted);
-      margin-top: 3px;
-    }
+    .check-text { font-size: 14.5px; font-weight: 600; color: var(--ink); }
+    .check-item.checked .check-text { text-decoration: line-through; color: var(--ink-muted); }
+    .check-note { font-size: 12.5px; color: var(--ink-muted); margin-top: 3px; }
 
     .btn-del {
       background: transparent;
@@ -1129,7 +984,7 @@
       color: var(--ink-sub);
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 6px;
     }
 
     /* Toast */
@@ -1152,10 +1007,7 @@
       white-space: nowrap;
     }
 
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     footer {
       border-top: 1px solid var(--border);
@@ -1168,7 +1020,7 @@
     /* Responsive */
     @media (max-width: 960px) {
       .hero-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .grid-3, .prep-grid, .budget-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3, .prep-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .timeline-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .add-form { grid-template-columns: 1fr 1fr; }
       .add-form .span-2 { grid-column: span 2; }
@@ -1180,9 +1032,7 @@
       .hero-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
       .hero-kpi { padding: 12px; }
       .hero-kpi-value { font-size: 16px; }
-      .grid-2, .grid-3, .prep-grid, .split-banner, .budget-summary-grid, .timeline-row {
-        grid-template-columns: 1fr;
-      }
+      .grid-2, .grid-3, .prep-grid, .split-banner, .timeline-row { grid-template-columns: 1fr; }
       .add-form { grid-template-columns: 1fr; }
       .add-form .span-2 { grid-column: auto; }
       .flight-time { font-size: 18px; }
@@ -1213,25 +1063,25 @@
 
       <h1>2027 발리 가족여행 준비 &amp; 공유 가이드</h1>
       <p class="hero-sub">
-        우리 가족(성인 4명)과 재현이네 가족(성인 2명 · 12세 남 1 · 7세 여 2)이 함께 떠나는 발리 여행!
-        이미 예약 완료한 항목, 앞으로 준비해야 할 입국 서류·장비, 예상 비용과 체크리스트를 한눈에 정리했습니다.
+        김재호 가족(성인 4명)과 재현이네 가족(성인 2명 · 12세 남 1 · 7세 여 2)이 함께 떠나는 발리 여행!
+        예약 완료 항목, 각 가족별 입국 서류, 트래블카드·무료 ATM 가이드, eSIM·택시앱·보험 비교와 체크리스트를 한곳에 정리했습니다.
       </p>
 
       <div class="hero-kpi-grid">
         <div class="hero-kpi">
           <div class="hero-kpi-label">여행 인원 구성</div>
           <div class="hero-kpi-value">총 9명 (성인 6 · 아동 3)</div>
-          <div class="hero-kpi-note">우리 가족 4 + 재현이네 5</div>
+          <div class="hero-kpi-note">김재호 가족 4 + 재현이네 5</div>
         </div>
         <div class="hero-kpi">
-          <div class="hero-kpi-label">사전 예약 완료 (공동)</div>
-          <div class="hero-kpi-value">숙소 3실 · 도착 11인승 밴</div>
-          <div class="hero-kpi-note">형네 항공·인천콜밴·비자/관광세 완료</div>
+          <div class="hero-kpi-label">사전 예약 완료</div>
+          <div class="hero-kpi-value">항공 · 숙소 3실 · 인천/발리 도착</div>
+          <div class="hero-kpi-note">두 가족 항공·인천이동 + 발리 11인승 픽업</div>
         </div>
         <div class="hero-kpi">
-          <div class="hero-kpi-label">재현이네 필수 사전신청</div>
+          <div class="hero-kpi-label">각 가족 필수 사전준비</div>
           <div class="hero-kpi-value">e-VOA · 관광세 · 입국카드</div>
-          <div class="hero-kpi-note">5인 비자+관광세 약 ₩24만원</div>
+          <div class="hero-kpi-note">두 가족 모두 신청 필요 (+보험·eSIM·택시앱)</div>
         </div>
         <div class="hero-kpi">
           <div class="hero-kpi-label">체크리스트 진행률</div>
@@ -1249,10 +1099,11 @@
         <a class="nav-link active" href="#overview">✈️ 일정·숙소</a>
         <a class="nav-link" href="#status">📋 준비 현황</a>
         <a class="nav-link" href="#entry">🛂 입국 3종 서류</a>
-        <a class="nav-link" href="#budget">💰 예상 비용</a>
+        <a class="nav-link" href="#money">💳 카드·ATM</a>
+        <a class="nav-link" href="#esim">📶 eSIM·택시앱</a>
         <a class="nav-link" href="#insurance">🛡️ 보험비교</a>
         <a class="nav-link" href="#checklist">✅ 체크리스트</a>
-        <a class="nav-link" href="#tips">🤿 추천준비물·꿀팁</a>
+        <a class="nav-link" href="#tips">🤿 장비·꿀팁</a>
       </div>
       <button class="nav-share-btn" type="button" onclick="copyShareSummary()">💬 카톡 공유용 요약 복사</button>
     </div>
@@ -1266,7 +1117,7 @@
         <div>
           <div class="sec-kicker">Trip Overview</div>
           <h2 class="sec-title">✈️ 항공 · 숙소 · 이동 계획 한눈에</h2>
-          <p class="sec-desc">인천공항 이동은 두 가족이 각자 따로, 발리 도착 후부터는 9명 전원 함께 이동합니다.</p>
+          <p class="sec-desc">인천공항 왕복은 두 가족 모두 각자 준비 완료! 발리 도착 후부터는 9명 전원 함께 이동합니다.</p>
         </div>
       </div>
 
@@ -1275,7 +1126,7 @@
         <div class="card">
           <div class="card-title-row">
             <div class="card-title">🛫 항공편 (제주항공 직항)</div>
-            <span class="pill pill-done">일정 확정</span>
+            <span class="pill pill-done">두 가족 예약 완료</span>
           </div>
 
           <div class="flight-box">
@@ -1324,7 +1175,7 @@
 
           <ul class="info-list">
             <li>🧳 <span><strong>무료 수하물:</strong> 1인당 위탁수하물 <strong>15kg</strong> (세 변 합 203cm 이하) + 기내 10kg</span></li>
-            <li>⏰ <span><strong>공항 도착 권장:</strong> 1/24(일) <strong>12:30~13:00까지 인천공항 T1</strong> 집결 (수속·점심·면세 여유)</span></li>
+            <li>⏰ <span><strong>공항 집결 권장:</strong> 1/24(일) <strong>12:30~13:00까지 인천공항 1터미널</strong> 집결</span></li>
             <li>📌 <span><strong>수수료 참고:</strong> 변경 구간당 4만원 · 환불 시점별 2~12만원 · No-Show 20만원</span></li>
           </ul>
         </div>
@@ -1333,15 +1184,15 @@
         <div class="card">
           <div class="card-title-row">
             <div class="card-title">🏨 숙소 · 하얏트 리젠시 발리</div>
-            <span class="pill pill-done">3객실 예약 완료</span>
+            <span class="pill pill-done">김재호 3객실 완료</span>
           </div>
 
           <ul class="info-list" style="margin-top:0">
             <li>📅 <span><strong>투숙 기간:</strong> 2027.01.24(일) ~ 01.28(목) · <strong>4박 5일</strong> (1/21까지 무료취소)</span></li>
             <li>🛏️ <span><strong>객실 구성:</strong> 총 3객실 — <strong>패밀리 스위트 1실 + 스탠다드 2실</strong></span></li>
-            <li>✨ <span><strong>숙박비 안내:</strong> 하얏트 포인트로 3객실 모두 예약 완료 (<strong>별도 숙박비 부담 없음</strong>)</span></li>
-            <li>📧 <span><strong>추가 요청 예정 (1/10경):</strong> 호텔 측에 엑스트라 베드, 인접 객실 배정, 얼리 체크인 및 <strong>레이트 체크아웃(28일 밤 23:05 비행기 대비)</strong> 요청 메일 발송 예정</span></li>
-            <li>🏖️ <span><strong>위치 장점:</strong> 사누르 해변 바로 앞 리조트! 공항에서 약 25~30분 거리이며, 바로 옆 도보권에 <strong>아이콘 발리(Icon Bali) 몰</strong>과 잔잔한 사누르 비치가 있어 아이들과 지내기 최적입니다.</span></li>
+            <li>✨ <span><strong>숙박비 안내:</strong> 김재호 하얏트 포인트로 3객실 모두 예약 완료 (<strong>별도 숙박비 부담 없음</strong>)</span></li>
+            <li>📧 <span><strong>추가 요청 예정 (1/10경):</strong> 호텔 측에 엑스트라 베드, 커넥팅/인접 객실 배정, 얼리 체크인 및 <strong>레이트 체크아웃(28일 밤 23:05 비행기 대비)</strong>·체크아웃 후 샤워/짐보관 문의 메일 발송 예정</span></li>
+            <li>🏖️ <span><strong>위치 장점:</strong> 사누르 해변 바로 앞 리조트! 공항에서 약 25~30분 거리, 도보권에 <strong>아이콘 발리(ICON Bali) 몰</strong>과 잔잔한 사누르 비치가 있어 아이들과 지내기 최적입니다.</span></li>
           </ul>
 
           <div class="copy-box">
@@ -1357,18 +1208,18 @@
       <!-- Transport split -->
       <div class="split-banner">
         <div class="split-card kr">
-          <h4>🇰🇷 한국 내 이동 (인천공항 왕복) — 두 가족 별도 이동</h4>
+          <h4>🇰🇷 한국 내 이동 (집 ↔ 인천공항) — 두 가족 모두 준비 완료</h4>
           <p>
-            • <strong>우리 가족(4인):</strong> 인천공항 왕복 콜밴 예약 완료 (1/24 낮 12:00 출발 / 1/29 07:10 귀국)<br />
-            • <strong>재현이네(5인):</strong> 자차 장기주차, 공항리무진, 또는 5인 콜밴 등 편한 방식으로 별도 준비 → 인천 1터미널에서 만나요!
+            • <strong>김재호 가족(4인) &amp; 재현이네(5인):</strong> 각 가족별로 집↔인천공항 왕복 이동편 준비 완료!<br />
+            • 1/24(일) 낮 12:30~13:00 인천공항 제1터미널에서 만나 함께 출국 수속합니다.
           </p>
         </div>
         <div class="split-card id">
           <h4>🇮🇩 인도네시아 현지 이동 — 9명 전원 함께 이동</h4>
           <p>
-            • <strong>1/24 밤 공항 → 호텔:</strong> <strong>11인승 대형 밴 예약 완료!</strong> (트립닷컴, 성인6+아동3, ₩55,792)<br />
+            • <strong>1/24 밤 공항 → 호텔:</strong> 김재호 <strong>11인승 대형 밴 예약 완료!</strong> (트립닷컴, 성인6+아동3, ₩55,792)<br />
             • <strong>1/28 밤 호텔 → 공항:</strong> 9~11인승 프라이빗 밴 추가 예약 예정 (19:30~20:00 호텔 출발 권장)<br />
-            • <strong>현지 투어/외출:</strong> 일정 조율 후 9~12인승 밴(하이에이스 등) 일일 대절 여부 결정
+            • <strong>시내 단거리 이동:</strong> Grab / Gojek(XL 2대) 또는 현지 9~12인승 밴 일일 대절 협의
           </p>
         </div>
       </div>
@@ -1383,7 +1234,7 @@
         <div class="day-card">
           <div class="day-tag">DAY 2 · 01.25 (월)</div>
           <div class="day-title">사누르 리조트 휴양</div>
-          <div class="day-body">늦은 아침 조식 후 리조트 수영장·사누르 비치 물놀이, 아이콘 발리 몰·마사지·해변 저녁식사 (여유로운 적응일)</div>
+          <div class="day-body">조식 후 리조트 수영장·사누르 비치 물놀이, 아이콘 발리 몰(ATM·식사·마트)·마사지 등 여유로운 적응일</div>
         </div>
         <div class="day-card">
           <div class="day-tag">DAY 3 · 01.26 (화)</div>
@@ -1409,33 +1260,32 @@
         <div>
           <div class="sec-kicker">Who Prepares What</div>
           <h2 class="sec-title">📋 준비 완료 vs 앞으로 준비할 것</h2>
-          <p class="sec-desc">형네가 이미 준비한 항목과 재현이네·함께 준비해야 할 항목을 역할별로 구분했습니다.</p>
+          <p class="sec-desc">완료된 예약과 함께 준비할 항목, 그리고 김재호 가족·재현이네 각 가족별로 준비해야 할 항목을 정리했습니다.</p>
         </div>
       </div>
 
       <div class="filter-bar" id="statusFilters">
-        <button class="filter-btn active" type="button" data-filter="all">전체 보기 (16)</button>
-        <button class="filter-btn" type="button" data-filter="done">✅ 형네 준비 완료 (5)</button>
-        <button class="filter-btn" type="button" data-filter="joint">🤝 함께 준비·협의 (4)</button>
-        <button class="filter-btn" type="button" data-filter="bro">👨‍👩‍👧‍👦 재현이네 준비 (3)</button>
-        <button class="filter-btn" type="button" data-filter="each">📌 두 가족 각자 준비 (4)</button>
+        <button class="filter-btn active" type="button" data-filter="all">전체 보기 (15)</button>
+        <button class="filter-btn" type="button" data-filter="done">✅ 준비 완료 (4)</button>
+        <button class="filter-btn" type="button" data-filter="joint">🤝 함께 준비·협의 (3)</button>
+        <button class="filter-btn" type="button" data-filter="each">👨‍👩‍👧‍👦 각 가족 준비 (8)</button>
       </div>
 
       <div class="prep-grid" id="prepGrid">
-        <!-- Done by 형네 -->
+        <!-- Done -->
         <article class="prep-card" data-status="done">
           <div class="prep-card-top">
             <h4>🏨 하얏트 리젠시 발리 4박 (3객실)</h4>
-            <span class="pill pill-done">형네 완료</span>
+            <span class="pill pill-done">김재호 완료</span>
           </div>
-          <p>패밀리 스위트 1실 + 스탠다드 2실(1/24~1/28) 포인트 예약 완료. 1/10경 엑스트라 베드·레이트 체크아웃 요청 메일 발송 예정.</p>
+          <p>패밀리 스위트 1실 + 스탠다드 2실(1/24~1/28) 포인트 예약 완료. 1/10경 엑스트라 베드·커넥팅룸·레이트 체크아웃 요청 메일 발송 예정.</p>
           <div class="prep-meta"><span>공동 숙소</span><span class="prep-cost">포인트 완료 (₩0)</span></div>
         </article>
 
         <article class="prep-card" data-status="done">
           <div class="prep-card-top">
             <h4>🚐 1/24 밤 발리공항 → 호텔 픽업 (11인승)</h4>
-            <span class="pill pill-done">형네 완료</span>
+            <span class="pill pill-done">김재호 완료</span>
           </div>
           <p>트립닷컴 11인승 대형 밴 예약 완료 (성인 6 + 아동 3 + 캐리어 수용). 21:50 도착 후 두 가족 함께 호텔로 이동합니다. (1/24 16:31 전 무료취소)</p>
           <div class="prep-meta"><span>공동 9인 차량</span><span class="prep-cost">₩55,792 결제완료</span></div>
@@ -1443,29 +1293,20 @@
 
         <article class="prep-card" data-status="done">
           <div class="prep-card-top">
-            <h4>✈️ 형네 4인 왕복 항공권</h4>
-            <span class="pill pill-done">형네 완료</span>
+            <h4>✈️ 왕복 항공권 (제주항공 7C5303/5304)</h4>
+            <span class="pill pill-done">두 가족 완료</span>
           </div>
-          <p>제주항공 7C5303(1/24 15:10) / 7C5304(1/28 23:05) 성인 4인 발권 완료. 무료 위탁수하물 1인 15kg 포함.</p>
-          <div class="prep-meta"><span>우리 가족 4인</span><span class="prep-cost">₩3,036,000 완료</span></div>
+          <p>김재호 가족(4인)과 재현이네(5인) 모두 동일 편명 왕복 발권 완료! 무료 위탁수하물 1인 15kg + 기내 10kg 포함.</p>
+          <div class="prep-meta"><span>9인 전원</span><span class="prep-cost">예약 완료</span></div>
         </article>
 
         <article class="prep-card" data-status="done">
           <div class="prep-card-top">
-            <h4>🛂 형네 4인 도착비자(e-VOA) + 관광세</h4>
-            <span class="pill pill-done">형네 완료</span>
+            <h4>🚕 집 ↔ 인천공항 왕복 이동편</h4>
+            <span class="pill pill-done">두 가족 완료</span>
           </div>
-          <p>2026.12.24 기준 성인 4인분 인도네시아 e-VOA(Rp 50만/인) + 발리 관광세(Rp 15만/인) 신청 및 결제 완료.</p>
-          <div class="prep-meta"><span>우리 가족 4인</span><span class="prep-cost">₩188,284 완료</span></div>
-        </article>
-
-        <article class="prep-card" data-status="done">
-          <div class="prep-card-top">
-            <h4>🚕 형네 인천공항 왕복 콜밴</h4>
-            <span class="pill pill-done">형네 완료</span>
-          </div>
-          <p>1/24 낮 12:00 출발 / 1/29 오전 07:10 귀국 왕복 콜밴 예약 완료. 인천 1터미널에서 재현이네와 합류합니다.</p>
-          <div class="prep-meta"><span>우리 가족 개별</span><span class="prep-cost">₩170,000 확정</span></div>
+          <p>김재호 가족(왕복 콜밴) 및 재현이네 모두 공항 왕복 이동 준비 완료. 1/24 낮 12:30~13:00 인천공항 제1터미널에서 집결합니다.</p>
+          <div class="prep-meta"><span>가족별 이동</span><span class="prep-cost">준비 완료</span></div>
         </article>
 
         <!-- Joint -->
@@ -1475,72 +1316,80 @@
             <span class="pill pill-joint">함께 준비</span>
           </div>
           <p>귀국편(23:05 출발) 대비 19:30~20:00경 호텔 출발 프라이빗 밴 예약 필요. 도착 픽업과 동일하게 11인승 예약 권장.</p>
-          <div class="prep-meta"><span>공동 9인 차량</span><span class="prep-cost">예상 ₩56,000~70,000</span></div>
+          <div class="prep-meta"><span>공동 9인 차량</span><span class="prep-cost">예상 ₩5.5~7만</span></div>
         </article>
 
         <article class="prep-card" data-status="joint">
           <div class="prep-card-top">
-            <h4>📧 호텔 업그레이드·엑스트라 베드 메일</h4>
-            <span class="pill pill-joint">1/10 진행</span>
+            <h4>📧 1/10 호텔 요청 메일 발송</h4>
+            <span class="pill pill-me">김재호 진행</span>
           </div>
-          <p>1월 10일경 하얏트 리젠시 발리에 3객실 인접 배정, 아이들용 엑스트라 베드, 1/28 야간 비행용 레이트 체크아웃 요청 예정.</p>
-          <div class="prep-meta"><span>형네 발송 예정</span><span class="prep-cost">추가비용 현장확인</span></div>
+          <p>하얏트 리젠시 발리에 3객실 인접/커넥팅 배정, 엑스트라 베드, 1/28 야간 비행용 레이트 체크아웃 및 체크아웃 후 샤워·짐보관 문의 예정.</p>
+          <div class="prep-meta"><span>1/10경 발송</span><span class="prep-cost">김재호 담당</span></div>
         </article>
 
         <article class="prep-card" data-status="joint">
           <div class="prep-card-top">
-            <h4>🏝️ 현지 투어·스노클링 &amp; 일일 차량 협의</h4>
+            <h4>🏝️ 현지 스노클링·투어 &amp; 일일 차량 협의</h4>
             <span class="pill pill-joint">일정 협의</span>
           </div>
-          <p>스노클링 투어(사누르 항구→누사렘봉안/파당바이 등) 및 우붓·사파리 이동 시 9~12인승 밴(기사 포함) 일일 대절 여부 결정.</p>
+          <p>사누르 항구 출발 스노클링(누사렘봉안/파당바이) 및 우붓·사파리 이동 시 9~12인승 밴(기사 포함) 일일 대절 여부 결정.</p>
           <div class="prep-meta"><span>공동 선택</span><span class="prep-cost">밴 1일 약 ₩8~13만</span></div>
         </article>
 
-        <article class="prep-card" data-status="joint">
+        <!-- Each Family -->
+        <article class="prep-card" data-status="each">
           <div class="prep-card-top">
-            <h4>💳 현지 공동 경비·환전 방식 정하기</h4>
-            <span class="pill pill-joint">사전 협의</span>
+            <h4>🛂 인도네시아 도착비자 (e-VOA) 사전 신청</h4>
+            <span class="pill pill-each">각 가족 준비</span>
           </div>
-          <p>트래블월렛/트래블로그 카드 결제 위주 + 팁·마사지·야시장용 소액 루피아 현금 준비. 공동 식대/차량비 정산 방식(균등 vs 인원비례) 합의.</p>
-          <div class="prep-meta"><span>두 가족 협의</span><span class="prep-cost">예산 탭에서 계산</span></div>
+          <p>김재호 가족(4인) · 재현이네(5인) <strong>모두 미신청</strong> 상태! 공식 사이트(evisa.imigrasi.go.id)에서 성인·아동 전원 개별 신청 필요.</p>
+          <div class="prep-meta"><span>1인 Rp 500,000+수수료</span><span class="prep-cost">약 ₩3.8만/인</span></div>
         </article>
 
-        <!-- Brother's family specific -->
-        <article class="prep-card" data-status="bro">
+        <article class="prep-card" data-status="each">
           <div class="prep-card-top">
-            <h4>🛂 재현이네 5인 도착비자(e-VOA) 사전 신청</h4>
-            <span class="pill pill-bro">재현이네 필수</span>
+            <h4>🌺 발리 관광세 (Love Bali) 사전 납부</h4>
+            <span class="pill pill-each">각 가족 준비</span>
           </div>
-          <p>성인 2 + 아동 3(12세·7세×2) <strong>전원 개별 신청</strong> 필수! 공식 사이트(evisa.imigrasi.go.id)에서 미리 발급하면 만 6세 이상 자동입국심사대 이용 가능.</p>
-          <div class="prep-meta"><span>5인 × Rp 500,000</span><span class="prep-cost">약 ₩181,000~190,000</span></div>
+          <p>김재호 가족(4인) · 재현이네(5인) <strong>모두 미납부</strong> 상태! 공식 사이트(lovebali.baliprov.go.id)에서 아동 포함 전원 납부 후 QR 저장.</p>
+          <div class="prep-meta"><span>1인 Rp 150,000</span><span class="prep-cost">약 ₩1.1만/인</span></div>
         </article>
 
-        <article class="prep-card" data-status="bro">
-          <div class="prep-card-top">
-            <h4>🌺 재현이네 5인 발리 관광세 (Love Bali)</h4>
-            <span class="pill pill-bro">재현이네 필수</span>
-          </div>
-          <p>아동 포함 외국인 방문객 전원 1회 납부 필수! 공식 사이트(lovebali.baliprov.go.id) 결제 후 QR 바우처 이메일 저장.</p>
-          <div class="prep-meta"><span>5인 × Rp 150,000</span><span class="prep-cost">약 ₩54,300~58,000</span></div>
-        </article>
-
-        <article class="prep-card" data-status="bro">
-          <div class="prep-card-top">
-            <h4>🚗 재현이네 인천공항 왕복 이동편</h4>
-            <span class="pill pill-bro">재현이네 개별</span>
-          </div>
-          <p>1/24 낮 12:30~13:00 인천공항 1터미널 도착 목표. 자차 장기주차(약 5.5만원), 공항리무진, 5인 가족 콜밴 중 편한 방법 선택.</p>
-          <div class="prep-meta"><span>재현이네 5인</span><span class="prep-cost">약 ₩55,000~180,000</span></div>
-        </article>
-
-        <!-- Both families separately -->
         <article class="prep-card" data-status="each">
           <div class="prep-card-top">
             <h4>📱 디지털 입국카드 (All Indonesia)</h4>
-            <span class="pill pill-each">전원 필수 · D-3</span>
+            <span class="pill pill-each">각 가족 · D-3</span>
           </div>
-          <p><strong>2027.01.21(목)~01.24(일)</strong> 사이에 두 가족 모두 작성! 입국·세관·건강검역 통합 양식이며 가족 단위 일괄 제출 후 QR 캡처.</p>
-          <div class="prep-meta"><span>두 가족 9인 전원</span><span class="prep-cost">무료 (₩0)</span></div>
+          <p><strong>2027.01.21(목)~01.24(일)</strong> 사이에 두 가족 각자 가족 단위로 작성! 입국·세관·건강검역 통합 양식이며 QR 캡처 필수.</p>
+          <div class="prep-meta"><span>9인 전원 필수</span><span class="prep-cost">무료 (₩0)</span></div>
+        </article>
+
+        <article class="prep-card" data-status="each">
+          <div class="prep-card-top">
+            <h4>💳 트래블로그 / 트래블월렛 카드 준비</h4>
+            <span class="pill pill-each">각 가족 준비</span>
+          </div>
+          <p>해외결제 &amp; 현지 ATM 현금인출용 체크카드 발급(출발 2주 전 권장) 및 앱 충전·DCC 차단 설정. <strong>IDR 무료환전은 하나 트래블로그가 유리!</strong></p>
+          <div class="prep-meta"><span>아래 카드·ATM 가이드</span><span class="prep-cost">연회비 ₩0</span></div>
+        </article>
+
+        <article class="prep-card" data-status="each">
+          <div class="prep-card-top">
+            <h4>🚕 발리 택시앱 설치 &amp; 카드 등록</h4>
+            <span class="pill pill-each">각 가족 준비</span>
+          </div>
+          <p><strong>Grab(그랩) · Gojek(고젝) · MyBluebird</strong> 앱을 한국에서 미리 설치하고 문자 인증 + 트래블카드 결제 등록까지 완료해 두세요!</p>
+          <div class="prep-meta"><span>현지 이동·배달 필수</span><span class="prep-cost">무료 설치</span></div>
+        </article>
+
+        <article class="prep-card" data-status="each">
+          <div class="prep-card-top">
+            <h4>📶 인도네시아 eSIM 준비 (텔콤셀 추천)</h4>
+            <span class="pill pill-each">각 가족 준비</span>
+          </div>
+          <p>커버리지 1위 <strong>Telkomsel 망 5일권(매일 1~2GB)</strong> 추천! 클룩·유심사·도시락·말톡 등 아래 비교표에서 구매 후 출국 전 QR 사전 등록.</p>
+          <div class="prep-meta"><span>성인 회선 기준</span><span class="prep-cost">약 ₩5천~1만/인</span></div>
         </article>
 
         <article class="prep-card" data-status="each">
@@ -1548,17 +1397,8 @@
             <h4>🛡️ 해외 여행자 보험 가입 (1/24~1/29)</h4>
             <span class="pill pill-each">각 가족 가입</span>
           </div>
-          <p>보장기간 1/24 12:00 ~ 1/29 10:00 (6일). 발리 밸리(장염)·물놀이 상해 의료비 3천~5천만 원 및 항공기 지연 보장 추천.</p>
-          <div class="prep-meta"><span>1인 약 ₩1~1.3만</span><span class="prep-cost">가족당 ₩4~6.5만</span></div>
-        </article>
-
-        <article class="prep-card" data-status="each">
-          <div class="prep-card-top">
-            <h4>📶 인도네시아 eSIM / 로밍 준비</h4>
-            <span class="pill pill-each">각 가족 준비</span>
-          </div>
-          <p>발리 현지 수신율이 좋은 <strong>Telkomsel 망</strong> 기반 5일 eSIM 추천 (성인 스마트폰 기준). 출국 전 한국에서 미리 QR 등록!</p>
-          <div class="prep-meta"><span>1회선 약 ₩7~10,000</span><span class="prep-cost">가족당 ₩1.8~4만</span></div>
+          <p>보장기간 1/24 12:00 ~ 1/29 10:00 (6일). KB손보 필수형(1인 1만원 이하·휴대품 100만) 또는 카카오페이·캐롯 동반할인 비교 후 가입.</p>
+          <div class="prep-meta"><span>휴대품 50~100만 기준</span><span class="prep-cost">약 ₩7~9천/인</span></div>
         </article>
 
         <article class="prep-card" data-status="each">
@@ -1566,8 +1406,8 @@
             <h4>🤿 스노클링 &amp; 물놀이 장비 챙기기</h4>
             <span class="pill pill-each">각 가족 준비</span>
           </div>
-          <p><strong>키즈용 스노클링 마스크(7세·12세)</strong>, 가족 전원 <strong>아쿠아슈즈</strong>, 7세 구명조끼/암튜브, 래쉬가드, 방수팩, 리프세이프 선크림 등.</p>
-          <div class="prep-meta"><span>보유 장비 확인 후 구매</span><span class="prep-cost">가족당 ₩0~12만</span></div>
+          <p><strong>키즈용 스노클링 마스크(7세·12세)</strong>, 성인 수경/마스크, 가족 전원 <strong>아쿠아슈즈</strong>, 크록스/샌들, 래쉬가드·수영복 2벌, 방수팩·드라이백.</p>
+          <div class="prep-meta"><span>보유 장비 확인</span><span class="prep-cost">필요분만 구매</span></div>
         </article>
       </div>
     </section>
@@ -1576,9 +1416,9 @@
     <section id="entry">
       <div class="sec-head">
         <div>
-          <div class="sec-kicker">Mandatory Entry Guide</div>
-          <h2 class="sec-title">🛂 발리 입국 필수 3종 서류 (공식 링크)</h2>
-          <p class="sec-desc">출발 전 온라인으로 3가지만 끝내두면 밤 9시 50분 발리 도착 후 대기 없이 빠르게 리조트로 갈 수 있습니다.</p>
+          <div class="sec-kicker">Mandatory Entry Guide (Both Families)</div>
+          <h2 class="sec-title">🛂 발리 입국 필수 3종 서류 (각 가족별 준비)</h2>
+          <p class="sec-desc">김재호 가족(4인)과 재현이네(5인) 모두 아직 신청 전입니다. 출발 전 온라인으로 3가지를 끝내두면 밤 9시 50분 도착 후 빠르게 통과할 수 있습니다.</p>
         </div>
       </div>
 
@@ -1589,17 +1429,17 @@
             <span class="entry-step-num">1</span>
             <div>
               <div class="entry-title">전자 도착비자 (e-VOA)</div>
-              <div class="entry-sub">형네 4인 완료 · <strong>재현이네 5인 신청 필요</strong></div>
+              <div class="entry-sub"><strong>김재호(4인) · 재현이네(5인) 각 가족 신청</strong></div>
             </div>
           </div>
           <dl class="entry-kv">
-            <dt>비용</dt><dd>Rp 500,000 / 1인 (약 ₩38,000, 카드수수료 포함)</dd>
-            <dt>대상</dt><dd>성인·아동 구분 없이 <strong>전원 필수</strong> (30일 체류)</dd>
+            <dt>비용</dt><dd>Rp 500,000 / 1인 (카드수수료 포함 약 ₩38,000)</dd>
+            <dt>대상</dt><dd>성인·아동 구분 없이 <strong>9명 전원 필수</strong> (30일 체류)</dd>
             <dt>신청 시기</dt><dd>지금 바로 가능 (발급 후 90일 내 입국)</dd>
-            <dt>준비물</dt><dd>여권 사본(만료일 2027.07.24 이후), 증명사진 파일, 숙소 주소, 해외결제 카드</dd>
+            <dt>준비물</dt><dd>여권 사본(만료일 2027.07.24 이후), 증명사진 파일, 호텔 주소, 해외결제 카드</dd>
           </dl>
           <p style="font-size:13px;color:var(--ink-sub)">
-            ✅ <strong>가족 꿀팁:</strong> 한국 전자여권 + e-VOA 사전 발급 시 <strong>만 6세 이상 전원 자동입국심사대(Autogate)</strong> 통과 가능! (7세·12세 아이들도 이용 가능, 혹시 키가 안 닿으면 옆 가족 전용 창구로 바로 안내해 줍니다.)
+            ✅ <strong>가족 꿀팁:</strong> 한국 전자여권 + e-VOA 사전 발급 시 <strong>만 6세 이상 전원 자동입국심사대(Autogate)</strong> 통과 가능! (7세·12세 아이들도 이용 가능, 키가 안 닿으면 바로 옆 가족 전용 창구로 안내해 줍니다.)
           </p>
           <a class="btn-link" href="https://evisa.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">공식 e-VOA 신청 사이트 열기 ↗</a>
         </div>
@@ -1610,7 +1450,7 @@
             <span class="entry-step-num">2</span>
             <div>
               <div class="entry-title">발리 관광세 (Love Bali)</div>
-              <div class="entry-sub">형네 4인 완료 · <strong>재현이네 5인 결제 필요</strong></div>
+              <div class="entry-sub"><strong>김재호(4인) · 재현이네(5인) 각 가족 결제</strong></div>
             </div>
           </div>
           <dl class="entry-kv">
@@ -1620,7 +1460,7 @@
             <dt>보관 방법</dt><dd>결제 후 이메일로 오는 <strong>QR 바우처 캡처/PDF 저장</strong></dd>
           </dl>
           <p style="font-size:13px;color:var(--ink-sub)">
-            ⚠️ <strong>주의:</strong> 검색 상단에 뜨는 사설 대행 사이트는 수수료를 5~10배 받습니다. 반드시 발리 주정부 공식 도메인(<code>lovebali.baliprov.go.id</code>)만 이용하세요!
+            ⚠️ <strong>피싱 주의:</strong> 검색 상단에 뜨는 사설 대행 사이트는 수수료를 5~10배 받습니다. 반드시 발리 주정부 공식 도메인(<code>lovebali.baliprov.go.id</code>)만 이용하세요!
           </p>
           <a class="btn-link" href="https://lovebali.baliprov.go.id/" target="_blank" rel="noopener noreferrer">공식 Love Bali 관광세 납부 ↗</a>
         </div>
@@ -1631,7 +1471,7 @@
             <span class="entry-step-num">3</span>
             <div>
               <div class="entry-title">디지털 입국카드 (All Indonesia)</div>
-              <div class="entry-sub"><strong>두 가족 9인 전원 필수 (D-3 오픈)</strong></div>
+              <div class="entry-sub"><strong>김재호(4인) · 재현이네(5인) 각 가족 작성 (D-3)</strong></div>
             </div>
           </div>
           <dl class="entry-kv">
@@ -1652,222 +1492,351 @@
         <div>
           <strong>최우선 확인 — 여권 유효기간 (6개월 규정):</strong>
           인도네시아 입국일(2027.01.24) 기준 여권 잔여 유효기간이 <strong>6개월 이상 (2027년 7월 24일 이후 만료)</strong>이어야 합니다.
-          아이들 여권은 유효기간이 5년으로 짧으니 지금 바로 두 가족 전원 여권 만료일과 훼손 여부를 꼭 확인해 주세요!
+          아이들 여권은 유효기간이 5년으로 짧으니 지금 바로 전원 여권 만료일과 훼손 여부를 꼭 확인해 주세요!
         </div>
       </div>
     </section>
 
-    <!-- SECTION 4: INTERACTIVE BUDGET -->
-    <section id="budget">
+    <!-- SECTION 4: TRAVEL CARDS & BALI FEE-FREE ATM (DOUBLE-CHECKED) -->
+    <section id="money">
       <div class="sec-head">
         <div>
-          <div class="sec-kicker">Interactive Budget Estimator</div>
-          <h2 class="sec-title">💰 가족별 비용 정리 &amp; 예상 경비 시뮬레이터</h2>
-          <p class="sec-desc">확정된 비용과 앞으로 들 예상 비용을 정리했습니다. 숫자를 직접 수정하면 가족별 총액과 공동 경비 정산이 즉시 계산됩니다.</p>
+          <div class="sec-kicker">Fact-Checked 2026.12 · Cards &amp; Local ATMs</div>
+          <h2 class="sec-title">💳 트래블로그·트래블월렛 발급 &amp; 발리 수수료 무료 ATM 가이드</h2>
+          <p class="sec-desc">인도네시아 ATM 수수료 정책은 2026년 큰 변동(특히 Bank Mandiri 유료화!)이 있어 구버전 블로그 허위 정보를 걸러내고 최신 팩트로 더블체크했습니다.</p>
         </div>
       </div>
 
-      <!-- FX Converter Bar -->
-      <div class="fx-bar">
-        <div class="fx-group">
-          <strong>💱 기준 환율:</strong>
-          <span>Rp 1,000 =</span>
-          <input class="fx-input" id="fxRate" type="number" step="0.1" value="72.42" aria-label="1000루피아당 원화" />
-          <span>원</span>
-          <span style="color:var(--ink-muted);font-size:12.5px">(스프레드시트 기준 ₩72.42)</span>
+      <!-- Card Comparison & Issuance -->
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title-row">
+            <div class="card-title">🟢 하나 트래블로그 / 트래블GO 체크카드</div>
+            <span class="pill pill-done">발리 IDR 환전 0% 1순위</span>
+          </div>
+          <p style="font-size:13.5px;color:var(--ink-sub);margin-bottom:10px">
+            <strong>58종 전 통화(인도네시아 루피아 IDR 포함!) 환율 100% 우대(환전 수수료 0%)</strong> · 해외 가맹점 결제 수수료 0% · 카드사 해외 ATM 인출 수수료 0%!
+            <em>(단, 남은 외화를 원화로 재환전 시 1% 수수료 → 현지에서 쓸 만큼만 실시간 충전 추천)</em>
+          </p>
+          <div style="font-size:13px;font-weight:700;color:var(--primary-dark);margin-bottom:4px">📌 발급 방법 &amp; 브랜드 선택</div>
+          <ol class="step-list">
+            <li><span><strong>하나머니 앱</strong> 설치 &amp; 회원가입 → 본인 명의 은행 계좌 연결 (하나은행 계좌 없어도 타행 계좌 오픈뱅킹 연결 가능!)</span></li>
+            <li><span>앱에서 체크카드 신청: <strong>트래블로그(Mastercard / UnionPay)</strong> 또는 <strong>트래블GO(VISA)</strong> 선택 (연회비 무료)</span></li>
+            <li><span><strong>수령 기간:</strong> 앱 신청 시 등기 배송 약 3~5영업일 (출발 최소 2주 전 신청 권장! 급하면 가까운 하나은행 영업점에 <em>즉시발급 가능 재고</em> 전화 확인 후 신분증 지참 방문)</span></li>
+            <li><span>앱 → [외화 충전]에서 <strong>IDR(인도네시아 루피아)</strong> 무료 충전 후 사용 (ATM 인출 전 해외결제/ATM 출금 ON 확인)</span></li>
+          </ol>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn-link-outline" href="https://m.hanacard.co.kr/MKCONT3100M.web" target="_blank" rel="noopener noreferrer">하나카드 트래블로그 공식 안내 ↗</a>
+          </div>
         </div>
-        <div class="fx-group">
-          <strong>빠른 환산:</strong>
-          <input class="fx-input fx-input-wide" id="quickIdr" type="number" step="10000" value="650000" aria-label="루피아 입력" />
-          <span>IDR ≈</span>
-          <strong style="color:var(--primary-dark)" id="quickKrw">₩47,073</strong>
+
+        <div class="card">
+          <div class="card-title-row">
+            <div class="card-title">🔵 트래블월렛 (트래블페이 VISA)</div>
+            <span class="pill pill-joint">서브 카드 · VISA 범용성</span>
+          </div>
+          <p style="font-size:13.5px;color:var(--ink-sub);margin-bottom:10px">
+            시중 모든 은행 계좌 연동 가능 · 해외 가맹점 결제 수수료 0% · 월 $500 이하 카드사 ATM 수수료 면제.
+            <strong style="color:var(--warning)">⚠️ 공식 약관 팩트체크:</strong> USD·EUR·JPY는 환전 수수료 0%지만, <strong>인도네시아 IDR은 매매기준율 + 0.5%~2.5% 환전 수수료가 부과</strong>됩니다! (트래블로그가 있다면 메인은 트래블로그, 서브/비상용으로 트래블월렛 추천)
+          </p>
+          <div style="font-size:13px;font-weight:700;color:var(--ocean);margin-bottom:4px">📌 발급 방법 (앱 전용 · 영업점 없음)</div>
+          <ol class="step-list">
+            <li><span><strong>트래블월렛(Travel Wallet) 앱</strong> 설치 → 본인인증 및 시중 은행 계좌 연결</span></li>
+            <li><span>앱에서 <strong>실물카드 발급 신청</strong> (VISA 브랜드, 연회비·발급비 무료 — 모바일카드만으로는 ATM 인출 불가!)</span></li>
+            <li><span><strong>수령 기간:</strong> 우편/등기 배송 약 3~7영업일 소요 → <strong>출발 최소 2주 전 신청 필수!</strong></span></li>
+            <li><span>카드 수령 후 앱에서 카드 등록·비밀번호(4자리) 설정 → IDR 충전 후 사용</span></li>
+          </ol>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn-link-outline" href="https://www.travel-wallet.com/" target="_blank" rel="noopener noreferrer">트래블월렛 공식 홈페이지 ↗</a>
+          </div>
         </div>
       </div>
 
-      <!-- View Controls -->
-      <div class="sim-controls">
-        <label class="sim-toggle">
-          <input type="checkbox" id="toggleIncludeFlight" checked />
-          항공권 포함해서 총액 보기
-        </label>
-        <label class="sim-toggle">
-          <input type="checkbox" id="toggleIncludeLocal" checked />
-          현지 식비·투어 예상치 포함
-        </label>
-        <div style="display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:wrap">
-          <span style="font-weight:700;color:var(--ink-sub)">공동 경비 분담 방식:</span>
-          <select class="form-select" id="splitMode" style="width:auto;padding:6px 28px 6px 10px;font-size:13px">
-            <option value="headcount">인원 비례 (형네 4/9 · 재현이네 5/9)</option>
-            <option value="half">가족 균등 (50% : 50%)</option>
-          </select>
+      <div class="alert-box alert-info">
+        <span style="font-size:18px;line-height:1">💡</span>
+        <div>
+          <strong>추천 체크카드 조합 (추가 대안 포함):</strong>
+          ① <strong>1순위 메인:</strong> 하나 트래블로그(Mastercard) 또는 트래블GO(VISA) — IDR 무료환전 0%!
+          ② <strong>브랜드 분산 비상카드:</strong> 부부/가족 간 <strong>Mastercard + VISA 2장</strong>을 나눠 챙기면 한 카드가 ATM에서 오류 나도 안전합니다.
+          ③ 이미 <strong>토스뱅크 체크카드</strong>(Mastercard · 재환전 수수료도 0%)나 <strong>신한 SOL트래블 체크카드</strong>가 있다면 그대로 사용해도 IDR 무료환전·해외 ATM 수수료 면제 혜택이 동일합니다!
+          ④ <em>보너스 팁:</em> 하나 트래블로그 <strong>UnionPay</strong> 카드는 Bank Mandiri 해외카드 수수료(Rp 5~10만) 면제 대상이지만 일반 식당 결제처가 적으므로 반드시 Mastercard/VISA와 병행하세요.
         </div>
       </div>
 
-      <!-- Summary KPI boxes -->
-      <div class="budget-summary-grid">
-        <div class="sum-box warm">
-          <div class="sum-label">👨‍👩‍👧‍👦 재현이네 (5인) 예상 총비용</div>
-          <div class="sum-amount" id="sumBroTotal">₩0</div>
-          <div class="sum-sub" id="sumBroSub">사전필수 + 공동분담 + 현지예상</div>
-        </div>
-        <div class="sum-box">
-          <div class="sum-label">👨‍👩‍👧‍👦 우리 가족 (4인) 예상 총비용</div>
-          <div class="sum-amount" id="sumMeTotal">₩0</div>
-          <div class="sum-sub" id="sumMeSub">기결제 완료 + 추가예상</div>
-        </div>
-        <div class="sum-box primary">
-          <div class="sum-label">🌴 두 가족 전체 합계 (9인 · 숙박 ₩0)</div>
-          <div class="sum-amount" id="sumGrandTotal">₩0</div>
-          <div class="sum-sub" id="sumJointNote">공동 차량·투어 정산 기준</div>
-        </div>
-      </div>
+      <!-- Double-Checked ATM Bank Table -->
+      <div class="sub-block-title">🏧 인도네시아 발리 ATM 은행별 현지 기기 수수료 (2026년 12월 더블체크)</div>
+      <p style="font-size:13.5px;color:var(--ink-sub)">
+        한국 카드사 수수료가 0원이어도 <strong>인도네시아 현지 은행 ATM 기기 자체 수수료(Access Fee / Surcharge)</strong>는 별도입니다. 구버전 블로그의 “만디리·BCA·BNI 다 무료” 정보는 <strong>2026년부터 틀린 정보</strong>가 섞여 있으니 아래 표를 꼭 확인하세요!
+      </p>
 
-      <!-- Interactive Cost Table -->
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>항목</th>
-              <th>구분</th>
-              <th>상태</th>
-              <th class="num">우리 가족 (4인)</th>
-              <th class="num">재현이네 (5인)</th>
-              <th>산출 근거 / 메모 (직접 수정 가능)</th>
+              <th>은행명 (간판 색)</th>
+              <th>외국 Visa/Master 현지 기기 수수료</th>
+              <th>1회 인출 한도</th>
+              <th>추천도 &amp; 더블체크 팩트</th>
             </tr>
           </thead>
           <tbody>
-            <tr>
-              <td><strong>🏨 하얏트 리젠시 발리 (4박·3실)</strong></td>
-              <td><span class="pill pill-joint">공동</span></td>
-              <td><span class="pill pill-done">예약완료</span></td>
-              <td class="num"><strong>₩0</strong></td>
-              <td class="num"><strong>₩0</strong></td>
-              <td style="color:var(--ink-sub);font-size:12.5px">하얏트 포인트 예약 완료 (유료 기준 약 ₩400~500만 상당 절약!)</td>
-            </tr>
-            <tr class="flight-row">
-              <td><strong>✈️ 왕복 항공권 (제주항공)</strong></td>
-              <td><span class="pill pill-each">개별</span></td>
-              <td><span class="pill pill-me">형네완료</span></td>
-              <td class="num">
-                <input class="inline-num" type="number" step="10000" id="costMeFlight" value="3036000" />
-              </td>
-              <td class="num">
-                <input class="inline-num" type="number" step="10000" id="costBroFlight" value="3795000" />
-              </td>
-              <td style="color:var(--ink-sub);font-size:12.5px">형네 4인 ₩3,036,000(1인 ₩75.9만). 재현이네는 실제 발권가로 수정하세요!</td>
-            </tr>
-            <tr>
-              <td><strong>🛂 도착비자 (e-VOA) + 관광세</strong></td>
-              <td><span class="pill pill-each">개별</span></td>
-              <td><span class="pill pill-bro">재현이네 필요</span></td>
-              <td class="num"><strong id="costMeVisaDisp">₩188,284</strong></td>
-              <td class="num"><strong id="costBroVisaDisp" style="color:var(--accent)">₩242,000</strong></td>
-              <td style="color:var(--ink-sub);font-size:12.5px">1인 Rp 650,000 + 카드수수료(약 3%). 형네 12/24 완료 / 재현이네 5인 사전결제 필요</td>
-            </tr>
-            <tr>
-              <td><strong>🚕 인천공항 왕복 이동</strong></td>
-              <td><span class="pill pill-each">개별</span></td>
-              <td><span class="pill pill-bro">재현이네 선택</span></td>
-              <td class="num">
-                <input class="inline-num" type="number" step="5000" id="costMeIcn" value="170000" />
-              </td>
-              <td class="num">
-                <input class="inline-num" type="number" step="5000" id="costBroIcn" value="60000" />
-              </td>
-              <td style="color:var(--ink-sub);font-size:12.5px">형네 콜밴 ₩17만 완료 / 재현이네 기본값 자차주차(₩6만) — 콜밴이면 ₩17만으로 수정</td>
-            </tr>
-            <tr>
-              <td><strong>🚐 발리 공항 픽업 (1/24·11인승)</strong></td>
-              <td><span class="pill pill-joint">공동</span></td>
-              <td><span class="pill pill-done">형네선결제</span></td>
-              <td class="num" id="costMePickupDisp">₩24,796</td>
-              <td class="num" id="costBroPickupDisp">₩30,996</td>
-              <td style="color:var(--ink-sub);font-size:12.5px">총 <strong>₩55,792</strong> (트립닷컴 완료) — 상단 분담 방식에 따라 자동 계산</td>
-            </tr>
-            <tr>
-              <td><strong>🚐 발리 공항 샌딩 (1/28·11인승)</strong></td>
-              <td><span class="pill pill-joint">공동</span></td>
-              <td><span class="pill pill-joint">예약예정</span></td>
-              <td class="num" id="costMeSendDisp">₩26,667</td>
-              <td class="num" id="costBroSendDisp">₩33,333</td>
-              <td style="color:var(--ink-sub);font-size:12.5px">
-                총 예상 <input class="inline-num" style="width:90px;padding:3px 6px" type="number" step="5000" id="costJointSend" value="60000" /> 원 (공동 분담)
+            <tr style="background:#f3fbf9">
+              <td><strong>🥇 Bank BNI</strong><br /><span style="font-size:12px;color:#d96b27;font-weight:700">주황·청록 간판 (국영)</span></td>
+              <td><strong style="color:var(--success)">대부분 무료 (Rp 0)</strong><br /><span style="font-size:12px;color:var(--ink-muted)">일부 구형/독립 기기 Rp 25,000</span></td>
+              <td>약 Rp 1,500,000 ~ 2,000,000<br /><span style="font-size:12px;color:var(--ink-muted)">(약 ₩11만~14.5만)</span></td>
+              <td style="font-size:13px;color:var(--ink-sub)">
+                <span class="pill pill-done">최우선 1순위</span><br />
+                2026년 기준 트래블로그·트래블월렛 모두 <strong>수수료 Rp 0 인출 후기가 가장 일관된 은행</strong>! 최종 화면에서 수수료 0 확인 후 인출.
               </td>
             </tr>
             <tr>
-              <td><strong>🛡️ 여행자 보험 (6일 · 휴대품 100만)</strong></td>
-              <td><span class="pill pill-each">개별</span></td>
-              <td><span class="pill pill-each">가입필요</span></td>
-              <td class="num">
-                <input class="inline-num" type="number" step="2000" id="costMeIns" value="32000" />
+              <td><strong>🥈 Bank BCA</strong><br /><span style="font-size:12px;color:#1b6ea8;font-weight:700">파란 간판 (최대 민영)</span></td>
+              <td><strong>무료(Rp 0) ~ Rp 25,000 혼재</strong><br /><span style="font-size:12px;color:var(--ink-muted)">(약 ₩0 ~ ₩1,800)</span></td>
+              <td><strong>최대 Rp 2,500,000 ~ 3,000,000</strong><br /><span style="font-size:12px;color:var(--ink-muted)">(약 ₩18만~22만 · 최고 한도)</span></td>
+              <td style="font-size:13px;color:var(--ink-sub)">
+                <span class="pill pill-joint">차선 2순위 · 접근성 최고</span><br />
+                기기·카드별로 0원 또는 Rp 25,000 혼재. <strong>DCC(원화 환산) 팝업이 자주 뜨므로 반드시 거절(IDR 선택)</strong>하세요! 한도가 커서 1회 인출에 유리.
               </td>
-              <td class="num">
-                <input class="inline-num" type="number" step="2000" id="costBroIns" value="40000" />
+            </tr>
+            <tr style="background:#fff7f6">
+              <td><strong>🚨 Bank Mandiri</strong><br /><span style="font-size:12px;color:#0b3b75;font-weight:700">남색·노란 간판 (국영)</span></td>
+              <td><strong style="color:var(--danger)">Rp 50,000 ~ 100,000 유료!</strong><br /><span style="font-size:12px;color:var(--danger)">(약 ₩3,600 ~ ₩7,200)</span></td>
+              <td>Rp 1,250,000 ~ 2,500,000</td>
+              <td style="font-size:13px;color:var(--ink-sub)">
+                <span class="pill pill-danger">허위정보 주의 · 비추천</span><br />
+                <strong>2026년 2월 22일부터 외국 Visa/Master에 Rp 50,000 공식 부과</strong>(11월 Rp 100,000 인상 공지)! <em>단, JCB·UnionPay는 면제</em>.
               </td>
-              <td style="color:var(--ink-sub);font-size:12.5px">KB손보 필수형 기준 1인 약 ₩7,500~₩8,000 (휴대품 100만 · 아래 보험비교 참고)</td>
             </tr>
             <tr>
-              <td><strong>📶 통신 (eSIM / 로밍)</strong></td>
-              <td><span class="pill pill-each">개별</span></td>
-              <td><span class="pill pill-each">준비필요</span></td>
-              <td class="num">
-                <input class="inline-num" type="number" step="2000" id="costMeSim" value="36000" />
+              <td><strong>BRI / CIMB Niaga</strong><br /><span style="font-size:12px;color:var(--ink-muted)">기타 시중은행</span></td>
+              <td><strong>Rp 25,000~30,000 또는 2.5~3%</strong></td>
+              <td>Rp 2,000,000 ~ 2,500,000</td>
+              <td style="font-size:13px;color:var(--ink-sub)">
+                <span class="pill pill-warn">비상 시 화면 확인 후 이용</span><br />
+                무료 후기와 유료(2.5~3%) 후기가 섞여 있어 BNI·BCA 이용 불가 시에만 확인 후 사용.
               </td>
-              <td class="num">
-                <input class="inline-num" type="number" step="2000" id="costBroSim" value="18000" />
-              </td>
-              <td style="color:var(--ink-sub);font-size:12.5px">성인 스마트폰 기준 (형네 4회선 / 재현이네 2회선 × 약 ₩9,000)</td>
             </tr>
             <tr>
-              <td><strong>🤿 스노클링·물놀이 장비 구입</strong></td>
-              <td><span class="pill pill-each">개별</span></td>
-              <td><span class="pill pill-each">보유확인</span></td>
-              <td class="num">
-                <input class="inline-num" type="number" step="10000" id="costMeGear" value="60000" />
-              </td>
-              <td class="num">
-                <input class="inline-num" type="number" step="10000" id="costBroGear" value="100000" />
-              </td>
-              <td style="color:var(--ink-sub);font-size:12.5px">키즈 스노클링 마스크·아쿠아슈즈·암튜브 등 (기존 보유분 있으면 0원 입력)</td>
-            </tr>
-            <tr class="local-row">
-              <td><strong>🍽️ 현지 식비·카페·간식 (4.5일)</strong></td>
-              <td><span class="pill pill-joint">예상</span></td>
-              <td><span class="pill pill-warn">현지결제</span></td>
-              <td class="num">
-                <input class="inline-num" type="number" step="50000" id="costMeFood" value="700000" />
-              </td>
-              <td class="num">
-                <input class="inline-num" type="number" step="50000" id="costBroFood" value="750000" />
-              </td>
-              <td style="color:var(--ink-sub);font-size:12.5px">1인 1일 약 ₩3.5~4만 기준 (호텔·사누르 레스토랑·카페·음료 넉넉히)</td>
-            </tr>
-            <tr class="local-row">
-              <td><strong>🚤 현지 스노클링·일일차량·마사지</strong></td>
-              <td><span class="pill pill-joint">공동/선택</span></td>
-              <td><span class="pill pill-warn">일정협의</span></td>
-              <td class="num" id="costMeTourDisp">₩400,000</td>
-              <td class="num" id="costBroTourDisp">₩500,000</td>
-              <td style="color:var(--ink-sub);font-size:12.5px">
-                9인 총 예상 <input class="inline-num" style="width:105px;padding:3px 6px" type="number" step="50000" id="costJointTour" value="900000" /> 원 (차량 대절+스노클링+스파 등)
+              <td><strong>길거리 독립/사설 ATM</strong><br /><span style="font-size:12px;color:var(--danger)">흰색 부스 · 편의점 구석</span></td>
+              <td><strong style="color:var(--danger)">Rp 50,000 ~ 85,000+</strong></td>
+              <td>Rp 1,500,000 이하</td>
+              <td style="font-size:13px;color:var(--ink-sub)">
+                <span class="pill pill-danger">절대 사용 금지</span><br />
+                높은 수수료 + 나쁜 환율 + <strong>카드 복제(스키밍) 위험 1순위!</strong>
               </td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <!-- Visual Cost Composition Bar -->
-      <div class="bar-chart">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px">
-          <strong style="font-size:14px">📊 재현이네 (5인) 예상 비용 구성 비중</strong>
-          <span style="font-size:12.5px;color:var(--ink-muted)" id="broExclFlightHint">항공권 제외 준비+현지비: ₩0</span>
+      <div class="alert-box alert-danger">
+        <span style="font-size:18px;line-height:1">🛡️</span>
+        <div>
+          <strong>허위 정보·수수료 폭탄·스키밍 100% 차단 4대 철칙:</strong>
+          ① <strong>최종 확인 화면 확인:</strong> 인도네시아 ATM은 출금 직전 화면에 현지 수수료(Access Fee)를 반드시 띄웁니다. <strong>Rp 0이 아니면 즉시 Cancel(취소)</strong>하고 옆 기기로 가세요!
+          ② <strong>DCC(원화 결제) 무조건 거절:</strong> "Charge in KRW / With Conversion" → <strong>거절(Decline / Without Conversion / IDR)</strong> 선택!
+          ③ <strong>10만 루피아(100,000) 스티커 확인:</strong> 5만 루피아권 기기는 한도가 절반(125만)이니 <strong>100,000 지폐 표시 기기</strong>를 쓰세요.
+          ④ <strong>안전 체크:</strong> 카드 투입구 흔들어보기 · 비밀번호 입력 시 손으로 가리기 · 현금보다 <strong>카드 회수 먼저</strong> 확인!
         </div>
-        <div class="bar-track" id="broBarTrack"></div>
-        <div class="bar-legend" id="broBarLegend"></div>
+      </div>
+
+      <!-- Specific ATM Locations & Directions -->
+      <div class="sub-block-title">📍 발리 공항 &amp; 하얏트 리젠시 발리(사누르) 근처 안전한 ATM 위치와 가는 법</div>
+      <div class="grid-3">
+        <div class="atm-loc-card">
+          <div class="prep-card-top">
+            <h4>✈️ 1. 발리 공항(DPS) 입국장 ATM 구역</h4>
+            <span class="pill pill-done">도착 직후 추천</span>
+          </div>
+          <div class="atm-loc-meta">
+            <strong>• 위치:</strong> 응우라라이 국제공항 1층 입국장 — 세관(All Indonesia QR) 통과 후 외부 출구로 나오면 <strong>오른편·정면 환전소 및 픽업 미팅존 라인</strong>에 <code>BNI · BCA · BRI · Mandiri</code> ATM이 일렬로 모여 있음.<br />
+            <strong>• 이용 팁:</strong> 1/24(일) 21:50 도착이라 픽업 기사님 만나기 전 <strong>BNI(주황) → BCA(파랑)</strong> 순으로 확인해 첫날·둘째날용 소액(Rp 100~200만)만 뽑으세요. <em>(일요일 밤이라 현금이 비었으면 무리하지 말고 다음 날 사누르에서 인출!)</em>
+          </div>
+          <a class="btn-link-outline" href="https://www.google.com/maps/search/BNI+ATM+Ngurah+Rai+International+Airport+Bali" target="_blank" rel="noopener noreferrer">🗺️ 공항 BNI ATM 지도 보기 ↗</a>
+        </div>
+
+        <div class="atm-loc-card" style="border-color:#9dd4ca;background:linear-gradient(180deg,#f5fcfa 0%,#fff 100%)">
+          <div class="prep-card-top">
+            <h4>🏬 2. 아이콘 발리 몰 (ICON Bali) ATM 센터</h4>
+            <span class="pill pill-me">숙소 근처 최추천!</span>
+          </div>
+          <div class="atm-loc-meta">
+            <strong>• 주소:</strong> <code>Jl. Danau Tamblingan No.27, Sanur</code> (운영 10:00~22:00)<br />
+            <strong>• 가는 법:</strong> 하얏트 리젠시 발리(No.89)에서 <strong>해변 산책로 또는 정문 대로변을 따라 북쪽으로 도보 약 7~10분 (약 600~700m)</strong> / Grab 2분!<br />
+            <strong>• 장점:</strong> 대형 신축 쇼핑몰 <strong>실내 ATM 센터(보안요원·CCTV·에어컨)</strong>라 스키밍 걱정 없이 BNI·BCA 등 여러 은행 기기를 비교해 수수료 0원 기기에서 안전하게 인출 가능! 마트·식당·카페도 바로 해결.
+          </div>
+          <a class="btn-link-outline" href="https://www.google.com/maps/search/ICON+BALI+Sanur+Jl+Danau+Tamblingan+No+27" target="_blank" rel="noopener noreferrer">🗺️ 아이콘 발리 몰 길찾기 ↗</a>
+        </div>
+
+        <div class="atm-loc-card">
+          <div class="prep-card-top">
+            <h4>🏦 3. 사누르 대로변 · 은행 정식 지점 ATM</h4>
+            <span class="pill pill-joint">도보 5분 / 차 3~5분</span>
+          </div>
+          <div class="atm-loc-meta">
+            <strong>• Bank BCA (대로변):</strong> <code>Jl. Danau Tamblingan No.136</code> — 하얏트 정문에서 <strong>남쪽으로 도보 약 5~7분 (450m)</strong>.<br />
+            <strong>• BCA KCP Sanur Kingdom (정식 지점):</strong> <code>Jl. Bypass Ngurah Rai No.287</code> — Grab 3분 (750m).<br />
+            <strong>• Bank BNI Sanur Beach (정식 지점):</strong> <code>Jl. Bypass Ngurah Rai No.9d</code> — Grab 5분 (1.8km).<br />
+            <strong>• 장점:</strong> 은행 정식 지점 ATM은 현금 보충이 빠르고(평일 오전~오후 추천), 혹시 카드가 삼켜져도 지점 회수가 가능합니다.
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <a class="btn-link-outline" href="https://www.google.com/maps/search/BNI+ATM+Sanur+Bali" target="_blank" rel="noopener noreferrer">🗺️ 사누르 BNI ↗</a>
+            <a class="btn-link-outline" href="https://www.google.com/maps/search/BCA+ATM+Jl+Danau+Tamblingan+Sanur+Bali" target="_blank" rel="noopener noreferrer">🗺️ 사누르 BCA ↗</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- SECTION 4.5: TRAVEL INSURANCE COMPARISON -->
+    <!-- SECTION 5: BALI eSIM & TAXI APPS -->
+    <section id="esim">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Connectivity &amp; Local Mobility</div>
+          <h2 class="sec-title">📶 발리 eSIM 통신사·업체 추천 &amp; 택시앱 세팅 가이드</h2>
+          <p class="sec-desc">2026년 발리 현지 70곳 실측 데이터 기준 통신사 추천과 인기 eSIM 구매처 링크, 현지 택시앱 준비 방법입니다.</p>
+        </div>
+      </div>
+
+      <!-- Carrier Comparison -->
+      <div class="sub-block-title" style="margin-top:0">📡 인도네시아 발리 3대 통신사 속도·커버리지 비교 (2026 실측)</div>
+      <div class="grid-3">
+        <div class="card" style="border-top:4px solid var(--success)">
+          <div class="card-title-row" style="margin-bottom:8px">
+            <div class="card-title" style="font-size:15.5px">🥇 Telkomsel (텔콤셀)</div>
+            <span class="pill pill-done">최우선 추천</span>
+          </div>
+          <p style="font-size:13.5px;color:var(--ink-sub)">
+            • <strong>커버리지 압도적 1위</strong> (Opensignal 2026 8.6/10점, 발리 70곳 중 66곳 고속)<br />
+            • <strong>남부 발리(사누르·꾸따·울루와뚜) 100% 고속</strong>, 평균 ~129 Mbps<br />
+            • 스노클링 섬(<strong>누사렘봉안·누사페니다</strong>)이나 우붓 외곽에서도 유일하게 안정적!
+          </p>
+        </div>
+        <div class="card" style="border-top:4px solid var(--ocean)">
+          <div class="card-title-row" style="margin-bottom:8px">
+            <div class="card-title" style="font-size:15.5px">🥈 XL Axiata (엑셀)</div>
+            <span class="pill pill-joint">도심·관광지 양호</span>
+          </div>
+          <p style="font-size:13.5px;color:var(--ink-sub)">
+            • Opensignal 속도 부문 우수, 발리 64/70곳 고속 (평균 ~76 Mbps)<br />
+            • 사누르·우붓 시내에서는 쾌적하지만, 울루와뚜 일부 해변·누사 섬 지역은 텔콤셀보다 신호가 약할 수 있음<br />
+            • <em>Telkomsel/XL 자동 겸용 eSIM이면 굿!</em>
+          </p>
+        </div>
+        <div class="card" style="border-top:4px solid var(--warning)">
+          <div class="card-title-row" style="margin-bottom:8px">
+            <div class="card-title" style="font-size:15.5px">🥉 Indosat Ooredoo (인도삿)</div>
+            <span class="pill pill-warn">도심 빠름·외곽 약세</span>
+          </div>
+          <p style="font-size:13.5px;color:var(--ink-sub)">
+            • 도심 피크 속도(평균 ~159 Mbps)는 빠르나, 해변·섬·외곽에서 음영 지역(신호 끊김)이 상대적으로 많음<br />
+            • 가족 여행은 <strong>무조건 Telkomsel 망 기반 eSIM</strong> 선택을 권장합니다!
+          </p>
+        </div>
+      </div>
+
+      <!-- eSIM Providers Table -->
+      <div class="sub-block-title">🛒 발리 인기 eSIM 구매 업체 비교 &amp; 바로가기 (우리 일정: 5일권 · 매일 1~2GB 추천)</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>구매 업체</th>
+              <th>사용 통신망</th>
+              <th>특징 &amp; 추천 대상</th>
+              <th>가격대 (5일·매일 1GB 기준)</th>
+              <th>구매 링크</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:#f3fbf9">
+              <td><strong>🥇 클룩 (Klook)</strong><br /><span class="pill pill-done" style="margin-top:4px">가성비 최강</span></td>
+              <td><strong>Telkomsel 5G</strong> / XL</td>
+              <td style="font-size:13px;color:var(--ink-sub)">쿠폰 없이도 상시 최저가! 앱 내 원클릭 설치·QR 바로사용 지원, 핫스팟 가능. <em>(스마트폰 설정 익숙한 분 강력 추천)</em></td>
+              <td><strong>약 ₩3,500 ~ ₩6,000</strong></td>
+              <td><a class="btn-link-outline" href="https://www.klook.com/ko/activity/109371-indonesia-esim-high-speed-internet-qr-code-voucher/" target="_blank" rel="noopener noreferrer">클룩 바로가기 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>🥈 유심사 (USIMSA)</strong><br /><span class="pill pill-bro" style="margin-top:4px">24시간 카톡 CS</span></td>
+              <td><strong>Telkomsel</strong> 로컬/로밍</td>
+              <td style="font-size:13px;color:var(--ink-sub)">365일 24시간 실시간 카카오톡 한국어 상담! 밤 9시 50분 도착 시 돌발 오류 대비 <strong>가족 중 최소 1명은 유심사</strong> 추천.</td>
+              <td><strong>약 ₩6,000 ~ ₩9,500</strong><br /><span style="font-size:11.5px;color:var(--ink-muted)">(앱 쿠폰 시 할인)</span></td>
+              <td><a class="btn-link-outline" href="https://www.usimsa.com/" target="_blank" rel="noopener noreferrer">유심사 바로가기 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>🥉 도시락 eSIM</strong><br /><span class="pill pill-joint" style="margin-top:4px">24시간 카운트</span></td>
+              <td><strong>Telkomsel 5G</strong> / XL</td>
+              <td style="font-size:13px;color:var(--ink-sub)">개통 시점부터 정확히 24시간×5일(120시간) 카운트! 전용 앱 바로설치 + 안정적인 국내 고객센터.</td>
+              <td><strong>약 ₩7,000 ~ ₩10,500</strong></td>
+              <td><a class="btn-link-outline" href="https://dosirakesim.com/" target="_blank" rel="noopener noreferrer">도시락eSIM ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>말톡 (MaalTalk)</strong><br /><span class="pill pill-each" style="margin-top:4px">070 한국통화 지원</span></td>
+              <td>Telkomsel 5G / 로밍</td>
+              <td style="font-size:13px;color:var(--ink-sub)">말톡 앱 연동으로 한국 070 무료 통화·수발신이 필요한 분에게 적합. 매일 1GB/2GB 플랜 다양.</td>
+              <td><strong>약 ₩8,000 ~ ₩11,000</strong></td>
+              <td><a class="btn-link-outline" href="https://store.maaltalk.com/goods/goods_list.php?cateCd=002016" target="_blank" rel="noopener noreferrer">말톡 바로가기 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>에어알로 (Airalo)</strong><br /><span class="pill pill-warn" style="margin-top:4px">글로벌 1위 앱</span></td>
+              <td>Telkomsel / Indosat</td>
+              <td style="font-size:13px;color:var(--ink-sub)">글로벌 최대 eSIM 앱, 잔여 데이터 실시간 확인 및 즉시 추가 충전(Top-up) 편리. (달러/유로 결제)</td>
+              <td><strong>약 $4.5 ~ $10</strong><br /><span style="font-size:11.5px;color:var(--ink-muted)">(총량제 1~5GB 등)</span></td>
+              <td><a class="btn-link-outline" href="https://www.airalo.com/indonesia-esim" target="_blank" rel="noopener noreferrer">Airalo 바로가기 ↗</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="alert-box alert-warn">
+        <span style="font-size:18px;line-height:1">⚡</span>
+        <div>
+          <strong>eSIM 구매·세팅 필수 주의사항 3가지:</strong>
+          ① <strong>5일권 필수!</strong> (1/24 21:50 도착 ~ 1/28 23:05 출발 = 약 97시간 체류 → 4일권은 마지막 날 공항 이동 중 끊깁니다. <strong>5일권, 매일 1~2GB</strong> 추천!)
+          ② <strong>한국에서 출국 전 미리 QR 등록</strong>하되, 도착 전 절대 프로파일을 삭제하지 마세요 (1회용이라 재발급 불가).
+          ③ <strong>요금 폭탄 방지 세팅:</strong> 기존 한국 유심 <code>데이터 로밍 OFF</code> + 새로 깐 발리 eSIM <code>데이터 로밍 ON</code> &amp; 셀룰러 데이터 회선을 eSIM으로 지정! (한국 금융 인증 문자 수신은 무료 유지)
+        </div>
+      </div>
+
+      <!-- Taxi Apps -->
+      <div class="sub-block-title">🚕 발리 필수 택시앱 &amp; 연락앱 준비 (출국 전 한국에서 세팅 필수!)</div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-title-row" style="margin-bottom:8px">
+            <div class="card-title" style="font-size:15.5px">🟢 Grab (그랩)</div>
+            <span class="pill pill-done">필수 1순위</span>
+          </div>
+          <p style="font-size:13.5px;color:var(--ink-sub)">
+            • 사누르 시내 이동(레스토랑·마사지·아이콘발리) 및 <strong>GrabFood(리조트 야식/과일 배달)</strong> 1순위 앱!<br />
+            • <strong>한국에서 미리:</strong> 앱 설치 → 휴대폰 번호 SMS 인증 → <strong>트래블로그/트래블월렛 카드 등록</strong> 완료! <em>(현지에서 인증하면 한국 문자 수신 오류로 막히는 경우 많음)</em><br />
+            • <strong>9명 이동 팁:</strong> 6인승 <strong>GrabCar XL 2대</strong>로 나눠 호출하면 쾌적합니다.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-title-row" style="margin-bottom:8px">
+            <div class="card-title" style="font-size:15.5px">🟩 Gojek (고젝)</div>
+            <span class="pill pill-joint">필수 2순위</span>
+          </div>
+          <p style="font-size:13.5px;color:var(--ink-sub)">
+            • 인도네시아 토종 1위 호출앱! 그랩보다 요금이 저렴하거나 피크·우기 스콜 시간대에 배차가 훨씬 빠를 때가 많습니다.<br />
+            • 그랩과 함께 설치·카드 등록해 두고, 호출 시 <strong>그랩 vs 고젝 요금·대기시간 비교</strong> 후 빠른 쪽 이용! (6인승 <strong>GoCar L</strong> 선택)
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-title-row" style="margin-bottom:8px">
+            <div class="card-title" style="font-size:15.5px">💬 WhatsApp &amp; MyBluebird</div>
+            <span class="pill pill-each">기사님 연락·공식택시</span>
+          </div>
+          <p style="font-size:13.5px;color:var(--ink-sub)">
+            • <strong>WhatsApp(왓츠앱):</strong> 1/24 공항 픽업 기사님, 1/28 샌딩 기사님, 스노클링 투어·마사지샵 예약 소통 100% 왓츠앱! 한국에서 미리 가입 필수.<br />
+            • <strong>MyBluebird:</strong> 발리 정식 미터기 택시(파란 새 로고) 공식 앱 — 길에서 잡을 땐 유사 짝퉁 파란 택시 주의하고 앱으로 호출하세요.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: TRAVEL INSURANCE COMPARISON -->
     <section id="insurance">
       <div class="sec-head">
         <div>
@@ -1896,7 +1865,7 @@
               </td>
               <td><strong>약 ₩7,000 ~ ₩8,000</strong><br /><span style="font-size:12px;color:var(--ink-muted)">4인 ~₩3.1만 · 5인 ~₩3.9만</span></td>
               <td><strong>100만 원</strong><br /><span style="font-size:12px;color:var(--ink-muted)">개당 20만 한도</span></td>
-              <td>가족 동반 가입 할인<br /><span style="font-size:12px;color:var(--ink-muted)">기본 요율 자체가 13개 손보사 중 최저권</span></td>
+              <td>가족 동반 가입 할인<br /><span style="font-size:12px;color:var(--ink-muted)">기본 요율 13개 손보사 중 최저권</span></td>
               <td style="font-size:13px;color:var(--ink-sub)">
                 • <strong>국내 출국 2h+ 지연 지수형</strong>(영수증 없이 4~10만 원)<br />
                 • 해외의료비 3천만·배상 5천만·온열질환 특약 가능
@@ -1924,7 +1893,7 @@
               <td><strong>50~100만 원</strong><br /><span style="font-size:12px;color:var(--ink-muted)">개당 20만 한도</span></td>
               <td><strong>4인+ 동반 20%</strong> + D-7 사전 3%<br />+ 무사고 10% 포인트 환급</td>
               <td style="font-size:13px;color:var(--ink-sub)">
-                • 우리 가족(4인)·재현이네(5인) 모두 <strong>최대 20% 할인 구간</strong> 해당<br />
+                • 김재호 가족(4인)·재현이네(5인) 모두 <strong>최대 20% 할인 구간</strong> 해당<br />
                 • 국내 출국 2h+ 지연 지수형 보장
               </td>
             </tr>
@@ -1969,7 +1938,7 @@
       </div>
     </section>
 
-    <!-- SECTION 5: INTERACTIVE CHECKLIST -->
+    <!-- SECTION 7: INTERACTIVE CHECKLIST -->
     <section id="checklist">
       <div class="sec-head">
         <div>
@@ -1983,18 +1952,18 @@
       <form class="add-form" id="addCheckForm" autocomplete="off">
         <select class="form-select" id="newCat" aria-label="카테고리">
           <option value="docs">🛂 입국 서류·예약</option>
-          <option value="finance">🏥 보험·통신·금융</option>
+          <option value="finance">💳 카드·보험·eSIM·앱</option>
           <option value="swim">🤿 스노클링·물놀이</option>
           <option value="health">🌧️ 우기·상비약·생활</option>
-          <option value="flight">🚗 공항·기내·아이용품</option>
+          <option value="flight">✈️ 공항·기내·아이용품</option>
         </select>
         <select class="form-select" id="newOwner" aria-label="담당">
           <option value="each">각 가족</option>
-          <option value="bro">재현이네</option>
           <option value="joint">공동</option>
-          <option value="me">형네</option>
+          <option value="me">김재호</option>
+          <option value="bro">재현이네</option>
         </select>
-        <input class="form-input span-2" id="newText" type="text" placeholder="추가할 준비물이나 할 일을 입력하세요 (예: 아이들 튜브 2개, 방수카메라)" required />
+        <input class="form-input span-2" id="newText" type="text" placeholder="추가할 준비물이나 할 일을 입력하세요 (예: 아이들 간식, 방수카메라)" required />
         <input class="form-input" id="newNote" type="text" placeholder="메모 (선택)" />
         <button class="btn-primary" type="submit">+ 항목 추가</button>
       </form>
@@ -2004,10 +1973,10 @@
         <div class="filter-bar" style="margin-bottom:0" id="checkFilters">
           <button class="filter-btn active" type="button" data-cfilter="all">전체</button>
           <button class="filter-btn" type="button" data-cfilter="todo">미완료만</button>
-          <button class="filter-btn" type="button" data-cfilter="bro">재현이네</button>
-          <button class="filter-btn" type="button" data-cfilter="joint">공동</button>
           <button class="filter-btn" type="button" data-cfilter="each">각 가족</button>
-          <button class="filter-btn" type="button" data-cfilter="me">형네</button>
+          <button class="filter-btn" type="button" data-cfilter="joint">공동</button>
+          <button class="filter-btn" type="button" data-cfilter="me">김재호</button>
+          <button class="filter-btn" type="button" data-cfilter="bro">재현이네</button>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap">
           <button class="btn-ghost" type="button" onclick="copyShareSummary()">📋 미완료 목록 복사</button>
@@ -2018,64 +1987,33 @@
       <div id="checklistContainer"></div>
     </section>
 
-    <!-- SECTION 6: PRACTICAL BALI TIPS -->
+    <!-- SECTION 8: PRACTICAL BALI TIPS -->
     <section id="tips">
       <div class="sec-head">
         <div>
-          <div class="sec-kicker">Additional Prep &amp; Practical Guide</div>
-          <h2 class="sec-title">🤿 추가 추천 준비물 · 필수 앱 · 1월 사누르 꿀팁</h2>
-          <p class="sec-desc">1월 우기 발리 + 7세·12세 아이 동반 + 사누르 하얏트 리젠시 일정에 맞춰 놓치기 쉬운 준비물과 현지 팁을 보강했습니다.</p>
+          <div class="sec-kicker">Sanur &amp; Kids Practical Guide</div>
+          <h2 class="sec-title">🤿 스노클링 장비 · 1월 우기 · 하얏트 리젠시 꿀팁</h2>
+          <p class="sec-desc">7세·12세 아이들과 함께하는 1월 사누르 여행에서 실제로 도움이 되는 핵심 팁만 추렸습니다.</p>
         </div>
       </div>
 
       <div class="grid-3">
         <div class="tip-card">
-          <h4>📱 출국 전 설치·등록 필수 앱 4종</h4>
-          <ul>
-            <li><strong>WhatsApp (왓츠앱):</strong> 발리 공항 픽업/샌딩 기사님, 스노클링 투어, 마사지·식당 예약 연락 100% 왓츠앱 사용! 한국에서 미리 가입 필수.</li>
-            <li><strong>Grab (그랩) &amp; Gojek (고젝):</strong> 사누르 시내 이동 및 리조트 야식/과일 배달(GrabFood) 필수 앱. <strong>한국에서 문자 인증+트래블카드 등록</strong>을 끝내야 현지에서 안 막혀요. <em>(9명은 GrabCar XL 2대로 이동)</em></li>
-            <li><strong>Google Maps 오프라인 지도:</strong> 발리(사누르·우붓·공항) 오프라인 지도 미리 다운로드.</li>
-            <li><strong>트래블월렛/트래블로그 앱:</strong> 카드 잠금/해제 및 <strong>원화결제(DCC) 차단</strong> 미리 설정!</li>
-          </ul>
-        </div>
-
-        <div class="tip-card">
-          <h4>🏧 발리 ATM·환전 안전 가이드</h4>
-          <ul>
-            <li><strong>안전한 은행 ATM만 이용:</strong> 공항 입국장 픽업존·아이콘발리 몰 내 <strong>Bank Mandiri · BCA · BNI</strong> 등 국영·대형 은행 ATM만 사용하세요 (길거리 사설 ATM 복제 주의!).</li>
-            <li><strong>인출 시 2가지 원칙:</strong> ① 원화 환산(DCC) 묻는 화면에서 <strong>무조건 현지통화(IDR) 선택</strong> ② 현금보다 <strong>카드 회수 먼저</strong> 확인!</li>
-            <li><strong>비상 현금:</strong> 카드/ATM 장애 대비 <strong>신권 USD $100 지폐 1~2장</strong>을 비상금으로 챙기면 현지 공인 환전소(BMC 등)에서 바로 바꿀 수 있어요.</li>
-          </ul>
-        </div>
-
-        <div class="tip-card">
-          <h4>🎒 우기·아이동반 놓치기 쉬운 꿀템 7가지</h4>
-          <ul>
-            <li><strong>드라이백(방수 크로스백 5~10L):</strong> 스노클링 보트와 우기 스콜에서 스마트폰·지갑·여벌옷 완벽 보호!</li>
-            <li><strong>크록스 / EVA 비치샌들:</strong> 1월 우기엔 운동화가 젖으면 4박 내내 안 마릅니다. 젖어도 바로 마르는 신발 필수!</li>
-            <li><strong>속건 타월 &amp; 빨래집게:</strong> 외부 물놀이용 마이크로화이버 타월 + 습한 발코니에 수영복 말릴 때 쓸 빨래집게 몇 개.</li>
-            <li><strong>마스크 김서림 방지제 &amp; 방수 스트랩:</strong> 스노클링 시야 확보 + 바다 스마트폰 낙하 방지.</li>
-            <li><strong>알로에 수딩젤 · 보냉 텀블러 · 여권 사본(종이 1장):</strong> 강한 적도 자외선 진정 및 비상 대비.</li>
-          </ul>
-        </div>
-
-        <div class="tip-card">
           <h4>🤿 스노클링 장비 — 챙길 것 vs 대여</h4>
           <ul>
             <li><strong>키즈용 마스크는 한국에서 준비 강력 추천!</strong> 현지 투어 장비는 성인 기준이라 7세·12세 아이들 얼굴에 크고 물이 잘 들어옵니다.</li>
-            <li><strong>아쿠아슈즈는 전원 필수:</strong> 사누르 해변과 스노클링 해변 바닥에 산호 조각이 많아 맨발은 다치기 쉽습니다.</li>
-            <li><strong>구명조끼/암튜브:</strong> 보트 투어 시 구명조끼는 대여해 주지만, 리조트 풀·해변용으로 7세 아이들 암튜브·퍼들점퍼를 챙기면 훨씬 안전하고 편해요.</li>
+            <li><strong>아쿠아슈즈는 전원 필수:</strong> 사누르 해변과 스노클링 포인트 바닥에 산호 조각이 많아 맨발은 다치기 쉽습니다.</li>
+            <li><strong>김서림 방지제 &amp; 방수 스트랩:</strong> 마스크 김서림 방지(안티포그)와 바다 스마트폰 낙하 방지 스트랩이 실전에서 매우 유용해요.</li>
             <li><strong>오리발(핀):</strong> 부피와 무게(15kg 제한)가 크므로 현지 스노클링 투어 대여를 추천합니다.</li>
           </ul>
         </div>
 
         <div class="tip-card">
-          <h4>🌧️ 1월 우기 날씨 &amp; 건강 (발리 밸리)</h4>
+          <h4>🌧️ 1월 우기 · 발리 밸리 · 꿀템</h4>
           <ul>
-            <li><strong>날씨:</strong> 26~31℃의 무더운 우기! 하루 1~2회 짧은 스콜이 내릴 수 있어 <strong>초경량 접이식 우산/우비</strong>와 여벌 옷을 넉넉히 챙기세요.</li>
-            <li><strong>발리 밸리 예방:</strong> 양치·얼음·생수 주의! 아이들은 리조트에서도 <strong>생수로 양치</strong>하고, 샤워기 여행용 필터를 챙기면 피부 트러블 예방에 좋습니다.</li>
-            <li><strong>상비약:</strong> 지사제, 유산균, 경구수액(포카리 분말), 어린이 해열제, 보트 멀미약, <strong>모기 기피제(필수)</strong>.</li>
-            <li><strong>전기/콘센트:</strong> 한국과 같은 <strong>220V C/F형</strong>이라 돼지코 불필요! 짧은 멀티탭/멀티포트 충전기만 챙기세요.</li>
+            <li><strong>날씨 &amp; 신발:</strong> 26~31℃의 무더운 우기(짧은 스콜)! 운동화는 젖으면 4박 내내 안 마르므로 <strong>크록스/EVA 비치샌들</strong>과 <strong>드라이백(5~10L)</strong>·경량 우비가 실용적입니다.</li>
+            <li><strong>발리 밸리 예방:</strong> 아이들은 리조트에서도 <strong>생수로 양치</strong>하고, 샤워기 여행용 필터 + 상비약(지사제·유산균·경구수액·해열제·멀미약·<strong>모기기피제</strong>)을 챙기세요.</li>
+            <li><strong>생활 꿀템:</strong> 알로에 수딩젤, 보냉 텀블러, 젖은 수영복 말릴 <strong>빨래집게(4~6개)</strong>, 짧은 멀티탭(발리는 한국과 같은 220V라 돼지코 불필요!).</li>
           </ul>
         </div>
 
@@ -2083,7 +2021,7 @@
           <h4>🏨 하얏트 리젠시 발리 &amp; 제주항공 15kg</h4>
           <ul>
             <li><strong>리조트 활용:</strong> 어린이 풀 포함 <strong>3개 메인 수영장</strong> + 어린이 메뉴 + <strong>커넥팅 룸</strong> 요청 가능! 1/10 메일 시 <strong>체크아웃(12시) 후 수하물 보관 &amp; 야간 비행 전 샤워 시설 이용</strong>도 함께 확인하면 좋아요.</li>
-            <li><strong>도보권 편의:</strong> 리조트 바로 옆 <strong>아이콘 발리(ICON Bali) 몰</strong>과 신두 야시장이 있어 비 오는 날에도 냉방 쾌적하게 식사·마트 쇼핑 가능!</li>
+            <li><strong>도보권 편의:</strong> 리조트 바로 옆 <strong>아이콘 발리(ICON Bali) 몰</strong>(ATM 센터·냉방 식당·마트)과 신두 야시장이 있어 비 오는 날에도 쾌적합니다.</li>
             <li><strong>제주항공 15kg 체크:</strong> 보조배터리는 반드시 기내 반입, 귀국 기념품 무게 대비 휴대용 저울 추천.</li>
           </ul>
         </div>
@@ -2103,7 +2041,7 @@
   <footer>
     <div class="container">
       2027 발리 두 가족 여행 공유 가이드 · 최종 정리 2026.12.27 · 개인 예약번호·결제카드·회원번호 등 민감 정보는 제외하고 구성했습니다.<br />
-      입국 규정 및 비용은 현지 사정과 환율에 따라 일부 변동될 수 있으므로 출발 전 공식 사이트를 최종 확인해 주세요.
+      입국 규정·ATM 수수료·보험료는 현지 사정과 시점에 따라 변동될 수 있으므로 출발 전 공식 사이트 및 ATM 화면을 최종 확인해 주세요.
     </div>
   </footer>
 
@@ -2112,11 +2050,10 @@
   <script>
     // ---------- D-Day Calculation ----------
     function updateDDay() {
-      const target = new Date('2027-01-24T00:00:00+09:00');
       const now = new Date();
-      const todayKst = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const todayLocal = new Date(now.getFullYear(), now.getMonth(), now.getDate());
       const targetDay = new Date(2027, 0, 24);
-      const diff = Math.ceil((targetDay - todayKst) / (1000 * 60 * 60 * 24));
+      const diff = Math.ceil((targetDay - todayLocal) / (1000 * 60 * 60 * 24));
       const badge = document.getElementById('ddayBadge');
       if (diff > 0) badge.textContent = `출발까지 D-${diff}`;
       else if (diff === 0) badge.textContent = '🎉 오늘 발리 출발!';
@@ -2170,142 +2107,19 @@
       });
     });
 
-    // ---------- Section 4 Budget Calculator ----------
-    const FIXED_ME_VISA = 188284; // 12/24 실제 결제 완료 금액
-    const FIXED_JOINT_PICKUP = 55792; // 트립닷컴 11인승 예약 완료 금액
-
-    function fmtKrw(n) {
-      return '₩' + Math.round(n).toLocaleString('ko-KR');
-    }
-
-    function getNum(id) {
-      return Math.max(0, Number(document.getElementById(id).value) || 0);
-    }
-
-    function recalcBudget() {
-      const fx = Math.max(10, Number(document.getElementById('fxRate').value) || 72.42);
-      const quickIdr = Math.max(0, Number(document.getElementById('quickIdr').value) || 0);
-      document.getElementById('quickKrw').textContent = fmtKrw((quickIdr / 1000) * fx);
-
-      const includeFlight = document.getElementById('toggleIncludeFlight').checked;
-      const includeLocal = document.getElementById('toggleIncludeLocal').checked;
-      const splitMode = document.getElementById('splitMode').value;
-
-      const meRatio = splitMode === 'half' ? 0.5 : 4 / 9;
-      const broRatio = splitMode === 'half' ? 0.5 : 5 / 9;
-
-      // Toggle visual rows
-      document.querySelectorAll('.flight-row').forEach(r => r.style.opacity = includeFlight ? '1' : '0.4');
-      document.querySelectorAll('.local-row').forEach(r => r.style.opacity = includeLocal ? '1' : '0.4');
-
-      // Visa + Tax for brother's family (5 people * Rp 650,000 * ~1.03 card fee)
-      const broVisaRaw = 5 * 650 * fx * 1.03;
-      const broVisa = Math.round(broVisaRaw / 100) * 100;
-      document.getElementById('costBroVisaDisp').textContent = fmtKrw(broVisa);
-
-      // Joint transport & tour
-      const jointSend = getNum('costJointSend');
-      const jointTour = getNum('costJointTour');
-
-      const mePickup = FIXED_JOINT_PICKUP * meRatio;
-      const broPickup = FIXED_JOINT_PICKUP * broRatio;
-      const meSend = jointSend * meRatio;
-      const broSend = jointSend * broRatio;
-      const meTour = jointTour * meRatio;
-      const broTour = jointTour * broRatio;
-
-      document.getElementById('costMePickupDisp').textContent = fmtKrw(mePickup);
-      document.getElementById('costBroPickupDisp').textContent = fmtKrw(broPickup);
-      document.getElementById('costMeSendDisp').textContent = fmtKrw(meSend);
-      document.getElementById('costBroSendDisp').textContent = fmtKrw(broSend);
-      document.getElementById('costMeTourDisp').textContent = fmtKrw(meTour);
-      document.getElementById('costBroTourDisp').textContent = fmtKrw(broTour);
-
-      // Individual inputs
-      const meFlight = includeFlight ? getNum('costMeFlight') : 0;
-      const broFlight = includeFlight ? getNum('costBroFlight') : 0;
-      const meIcn = getNum('costMeIcn');
-      const broIcn = getNum('costBroIcn');
-      const meIns = getNum('costMeIns');
-      const broIns = getNum('costBroIns');
-      const meSim = getNum('costMeSim');
-      const broSim = getNum('costBroSim');
-      const meGear = getNum('costMeGear');
-      const broGear = getNum('costBroGear');
-      const meFood = includeLocal ? getNum('costMeFood') : 0;
-      const broFood = includeLocal ? getNum('costBroFood') : 0;
-      const meTourInc = includeLocal ? meTour : 0;
-      const broTourInc = includeLocal ? broTour : 0;
-
-      const mePrepOnly = FIXED_ME_VISA + meIcn + mePickup + meSend + meIns + meSim + meGear;
-      const broPrepOnly = broVisa + broIcn + broPickup + broSend + broIns + broSim + broGear;
-
-      const meTotal = meFlight + mePrepOnly + meFood + meTourInc;
-      const broTotal = broFlight + broPrepOnly + broFood + broTourInc;
-      const grandTotal = meTotal + broTotal;
-
-      // Already paid by 형네 (flight + visa + icn + full pickup)
-      const meAlreadyPaid = (includeFlight ? getNum('costMeFlight') : 0) + FIXED_ME_VISA + meIcn + FIXED_JOINT_PICKUP;
-
-      document.getElementById('sumBroTotal').textContent = fmtKrw(broTotal);
-      document.getElementById('sumBroSub').textContent =
-        `사전필수·이동·장비 ${fmtKrw(broPrepOnly)}` +
-        (includeLocal ? ` + 현지식비·투어 ${fmtKrw(broFood + broTourInc)}` : '');
-
-      document.getElementById('sumMeTotal').textContent = fmtKrw(meTotal);
-      document.getElementById('sumMeSub').textContent =
-        `기확정 약 ${fmtKrw(meAlreadyPaid - broPickup)} · 추가예상 ${fmtKrw(Math.max(0, meTotal - (meAlreadyPaid - broPickup)))}`;
-
-      document.getElementById('sumGrandTotal').textContent = fmtKrw(grandTotal);
-      const jointTotal = FIXED_JOINT_PICKUP + jointSend + (includeLocal ? jointTour : 0);
-      document.getElementById('sumJointNote').textContent =
-        `공동항목 ${fmtKrw(jointTotal)} (${splitMode === 'half' ? '가족 5:5' : '인원 4:5'} 분담 · 1/24 밴 선결제 포함)`;
-
-      // Update Brother's cost breakdown bar
-      const broExclFlight = broPrepOnly + broFood + broTourInc;
-      document.getElementById('broExclFlightHint').textContent =
-        `항공권 제외 준비+현지비 합계: ${fmtKrw(broExclFlight)} (1인 평균 ${fmtKrw(broExclFlight / 5)})`;
-
-      const segments = [
-        { label: '항공권', val: broFlight, color: '#0d6960' },
-        { label: '비자·관광세', val: broVisa, color: '#d96b27' },
-        { label: '공항이동·보험·eSIM·장비', val: broIcn + broPickup + broSend + broIns + broSim + broGear, color: '#1b6ea8' },
-        { label: '현지 식비·투어', val: broFood + broTourInc, color: '#8b5cf6' }
-      ].filter(s => s.val > 0);
-
-      const totalForBar = segments.reduce((a, b) => a + b.val, 0) || 1;
-      document.getElementById('broBarTrack').innerHTML = segments.map(s =>
-        `<div class="bar-seg" style="width:${(s.val / totalForBar * 100).toFixed(1)}%;background:${s.color}" title="${s.label}: ${fmtKrw(s.val)}"></div>`
-      ).join('');
-
-      document.getElementById('broBarLegend').innerHTML = segments.map(s =>
-        `<span><i class="legend-dot" style="background:${s.color}"></i>${s.label} <strong>${fmtKrw(s.val)}</strong> (${Math.round(s.val / totalForBar * 100)}%)</span>`
-      ).join('');
-    }
-
-    ['fxRate', 'quickIdr', 'toggleIncludeFlight', 'toggleIncludeLocal', 'splitMode',
-     'costMeFlight', 'costBroFlight', 'costMeIcn', 'costBroIcn', 'costJointSend',
-     'costMeIns', 'costBroIns', 'costMeSim', 'costBroSim', 'costMeGear', 'costBroGear',
-     'costMeFood', 'costBroFood', 'costJointTour'
-    ].forEach(id => {
-      document.getElementById(id).addEventListener('input', recalcBudget);
-      document.getElementById(id).addEventListener('change', recalcBudget);
-    });
-
-    // ---------- Section 5 Interactive Checklist ----------
-    const STORAGE_KEY = 'bali_family_trip_2027_checklist_v2';
-    const PREV_STORAGE_KEY = 'bali_family_trip_2027_checklist_v1';
+    // ---------- Interactive Checklist ----------
+    const STORAGE_KEY = 'bali_family_trip_2027_checklist_v3';
 
     const CATEGORIES = {
       docs: { title: '입국 서류 · 예약', icon: '🛂' },
-      finance: { title: '보험 · 통신 · 금융 · 필수앱', icon: '🏥' },
+      finance: { title: '카드 · 보험 · eSIM · 택시앱', icon: '💳' },
       swim: { title: '스노클링 · 물놀이 장비', icon: '🤿' },
       health: { title: '1월 우기 · 상비약 · 생활용품', icon: '🌧️' },
-      flight: { title: '공항 이동 · 기내 · 아이용품', icon: '🚗' }
+      flight: { title: '공항 이동 · 기내 · 아이용품', icon: '✈️' }
     };
 
     const OWNER_META = {
-      me: { label: '형네', cls: 'pill-me' },
+      me: { label: '김재호', cls: 'pill-me' },
       bro: { label: '재현이네', cls: 'pill-bro' },
       joint: { label: '공동', cls: 'pill-joint' },
       each: { label: '각 가족', cls: 'pill-each' }
@@ -2313,45 +2127,43 @@
 
     const DEFAULT_ITEMS = [
       // docs
-      { id: 'd1', cat: 'docs', owner: 'me', text: '하얏트 리젠시 발리 4박 3객실 예약 (스위트 1 + 스탠다드 2)', note: '포인트 예약 완료 (1/21까지 무료취소)', checked: true },
-      { id: 'd2', cat: 'docs', owner: 'me', text: '1/24 발리 도착 공항 픽업 11인승 밴 예약 (트립닷컴)', note: '성인6+아동3, ₩55,792 결제 완료', checked: true },
-      { id: 'd3', cat: 'docs', owner: 'me', text: '형네 4인 도착비자(e-VOA) + 발리 관광세 사전 결제', note: '2026.12.24 결제 완료 (₩188,284)', checked: true },
-      { id: 'd4', cat: 'docs', owner: 'each', text: '전원 여권 유효기간 확인 (2027.07.24 이후 만료) 및 전자여권 확인', note: '특히 아이들 5년 여권 만료일 꼭 체크! 여권 사본 종이 1장 + 사진첩 저장', checked: false },
-      { id: 'd5', cat: 'docs', owner: 'bro', text: '재현이네 5인 도착비자(e-VOA) 온라인 사전 신청', note: 'evisa.imigrasi.go.id · 1인 Rp 500,000 (7세·12세 포함 전원)', checked: false },
-      { id: 'd6', cat: 'docs', owner: 'bro', text: '재현이네 5인 발리 관광세(Love Bali) 사전 납부 + QR 저장', note: 'lovebali.baliprov.go.id · 1인 Rp 150,000 (아동 포함)', checked: false },
-      { id: 'd7', cat: 'docs', owner: 'each', text: '디지털 입국카드(All Indonesia) 작성 + QR 캡처 [1/21~1/24]', note: 'allindonesia.imigrasi.go.id · 무료, 도착 72시간 전부터 가능', checked: false },
+      { id: 'd1', cat: 'docs', owner: 'me', text: '하얏트 리젠시 발리 4박 3객실 예약 (스위트 1 + 스탠다드 2)', note: '김재호 포인트 예약 완료 (1/21까지 무료취소)', checked: true },
+      { id: 'd2', cat: 'docs', owner: 'me', text: '1/24 발리 도착 공항 픽업 11인승 밴 예약 (트립닷컴)', note: '성인6+아동3, ₩55,792 김재호 결제 완료', checked: true },
+      { id: 'd3', cat: 'docs', owner: 'each', text: '왕복 항공권 발권 (제주항공 7C5303 / 7C5304)', note: '김재호 가족(4인) · 재현이네(5인) 모두 예약 완료', checked: true },
+      { id: 'd4', cat: 'docs', owner: 'each', text: '전원 여권 유효기간 확인 (2027.07.24 이후 만료) 및 전자여권 확인', note: '특히 아이들 5년 여권 만료일 체크! 여권 사본 종이 1장 + 사진첩 저장', checked: false },
+      { id: 'd5', cat: 'docs', owner: 'each', text: '인도네시아 도착비자(e-VOA) 온라인 사전 신청', note: 'evisa.imigrasi.go.id · 1인 Rp 500,000+수수료 (김재호 4인·재현이네 5인 각 가족 신청)', checked: false },
+      { id: 'd6', cat: 'docs', owner: 'each', text: '발리 관광세(Love Bali) 사전 납부 + QR 바우처 저장', note: 'lovebali.baliprov.go.id · 1인 Rp 150,000 (아동 포함, 두 가족 각자 결제)', checked: false },
+      { id: 'd7', cat: 'docs', owner: 'each', text: '디지털 입국카드(All Indonesia) 작성 + QR 캡처 [1/21~1/24]', note: 'allindonesia.imigrasi.go.id · 무료, 도착 72시간 전부터 가족 단위 일괄 등록', checked: false },
       { id: 'd8', cat: 'docs', owner: 'me', text: '1/10경 하얏트 호텔 요청 메일 발송', note: '엑스트라 베드, 커넥팅/인접 객실, 1/28 레이트 체크아웃 & 체크아웃 후 샤워·짐보관 문의', checked: false },
       { id: 'd9', cat: 'docs', owner: 'joint', text: '1/28 귀국 공항 샌딩 11인승 프라이빗 밴 예약', note: '23:05 비행기 → 19:30~20:00 호텔 출발 권장', checked: false },
       { id: 'd10', cat: 'docs', owner: 'joint', text: '발리 현지 스노클링 투어 / 일일 차량(9~12인승) 일정 협의', note: '아이들 체력 고려해 1~2일 외부 일정 조율', checked: false },
 
-      // finance & apps
-      { id: 'f1', cat: 'finance', owner: 'each', text: '해외 여행자 보험 가입 (2027.01.24 12:00 ~ 01.29 10:00)', note: 'KB손보 필수형(1인 ~₩7~8천·휴대품 100만) vs 카카오페이·캐롯(동반할인) 비교 후 가입', checked: false },
-      { id: 'f2', cat: 'finance', owner: 'each', text: '인도네시아 5일 eSIM 구매 및 출국 전 한국에서 사전 등록', note: 'Telkomsel 망 추천 · 아이폰/갤럭시 eSIM 지원 여부 확인', checked: false },
-      { id: 'f3', cat: 'finance', owner: 'each', text: '트래블월렛 / 트래블로그 충전(DCC 차단 설정) + 비상용 USD $100 지폐', note: '현지 공항 Mandiri/BCA/BNI ATM 출금 + 카드 장애 대비 소액 신권 달러', checked: false },
-      { id: 'f4', cat: 'finance', owner: 'each', text: 'WhatsApp · Grab · Gojek 설치 및 한국에서 문자 인증·카드 등록', note: '기사님 연락(왓츠앱) & 시내 이동·배달(그랩/고젝) 필수! 구글맵 발리 오프라인 지도 저장', checked: false },
+      // finance, esim & taxi apps
+      { id: 'f1', cat: 'finance', owner: 'each', text: '트래블로그 / 트래블월렛 실물카드 발급 (최소 2주 전) & IDR 충전', note: 'IDR 무료환전 0%는 하나 트래블로그 유리 · 원화결제(DCC) 차단 + 비상 USD $100 지폐', checked: false },
+      { id: 'f2', cat: 'finance', owner: 'each', text: '택시앱(Grab · Gojek · MyBluebird) & WhatsApp 설치·인증·카드등록', note: '반드시 한국에서 문자 인증과 트래블카드 결제 등록까지 마치고 출국! 구글맵 오프라인 지도 저장', checked: false },
+      { id: 'f3', cat: 'finance', owner: 'each', text: '인도네시아 5일 eSIM 구매 (Telkomsel 망 추천) 및 출국 전 QR 등록', note: '클룩(가성비)·유심사(24h CS)·도시락·말톡 비교 후 매일 1~2GB 5일권 구매', checked: false },
+      { id: 'f4', cat: 'finance', owner: 'each', text: '해외 여행자 보험 가입 (2027.01.24 12:00 ~ 01.29 10:00)', note: 'KB손보 필수형(1인 ~₩7~8천·휴대품 100만) vs 카카오페이·캐롯(동반할인) 비교 후 가입', checked: false },
       { id: 'f5', cat: 'finance', owner: 'each', text: 'e-VOA · 관광세 QR · 입국카드 QR · e티켓 오프라인 저장', note: '공항 와이파이 불안정 대비 스마트폰 사진첩 즐겨찾기!', checked: false },
 
       // swim
       { id: 's1', cat: 'swim', owner: 'bro', text: '7세 여아 2명 · 12세 남아 1명 키즈용 스노클링 마스크 & 스노클', note: '현지 장비는 아이 얼굴에 커서 물이 들어가므로 사전 준비 강추', checked: false },
       { id: 's2', cat: 'swim', owner: 'each', text: '성인용 스노클링 마스크 / 수경 + 김서림 방지제(안티포그)', note: '도수 수경 필요 시 한국에서 준비', checked: false },
       { id: 's3', cat: 'swim', owner: 'each', text: '가족 전원 아쿠아슈즈 & 크록스/EVA 비치샌들', note: '산호 조각 발 보호(아쿠아슈즈) + 1월 우기 비 맞아도 바로 마르는 샌들 필수!', checked: false },
-      { id: 's4', cat: 'swim', owner: 'bro', text: '7세 아이들 구명조끼 / 암튜브 + 휴대용 미니 펌프', note: '리조트 수영장 및 잔잔한 사누르 비치 물놀이용', checked: false },
-      { id: 's5', cat: 'swim', owner: 'each', text: '래쉬가드 · 수영복 (최소 2벌) · 속건 타월 · 드라이백(5~10L)', note: '보트·우기 스콜 방수용 드라이백 + 젖은 수영복 지퍼백', checked: false },
-      { id: 's6', cat: 'swim', owner: 'each', text: '리프 세이프 선크림 · 알로에 수딩젤 · 선글라스 · 모자 · 방수팩/스트랩', note: '적도 자외선 진정용 수딩젤 + 스마트폰 바다 낙하 방지 스트랩', checked: false },
+      { id: 's4', cat: 'swim', owner: 'each', text: '래쉬가드 · 수영복 (최소 2벌) · 속건 타월 · 드라이백(5~10L)', note: '보트·우기 스콜 방수용 드라이백 + 젖은 수영복 지퍼백', checked: false },
+      { id: 's5', cat: 'swim', owner: 'each', text: '리프 세이프 선크림 · 알로에 수딩젤 · 선글라스 · 모자 · 방수팩/스트랩', note: '적도 자외선 진정용 수딩젤 + 스마트폰 바다 낙하 방지 스트랩', checked: false },
 
       // health
-      { id: 'h1', cat: 'health', owner: 'each', text: '접이식 초경량 우산 / 아이들 경량 우비', note: '1월 발리는 우기(스콜성 소나기 대비)', checked: false },
+      { id: 'h1', cat: 'health', owner: 'each', text: '경량 우비 (스콜성 소나기 대비)', note: '1월 발리 우기 야외 투어 시 간편 착용', checked: false },
       { id: 'h2', cat: 'health', owner: 'each', text: '발리 밸리 대비 상비약 (지사제 · 유산균 · 경구수액 분말)', note: '어린이 해열제, 감기약, 보트 멀미약, 방수밴드, 소독약 포함', checked: false },
       { id: 'h3', cat: 'health', owner: 'each', text: '모기 기피제 & 벌레 물린 데 바르는 약 (버물리 등)', note: '우기 저녁 야외 식사/산책 시 뎅기열 모기 예방 필수', checked: false },
       { id: 'h4', cat: 'health', owner: 'each', text: '여행용 샤워기 필터 + 여분 리필 & 빨래집게(4~6개)', note: '아이 피부 수질 대비 + 습한 발코니에서 수영복 건조 시 빨래집게 꿀템!', checked: false },
       { id: 'h5', cat: 'health', owner: 'each', text: '멀티포트 고속충전기(짧은 멀티탭) & 기내용 보조배터리', note: '발리 220V 한국과 동일(돼지코 불필요), 보조배터리는 반드시 기내 반입!', checked: false },
       { id: 'h6', cat: 'health', owner: 'each', text: '휴대용 수하물 저울 (제주항공 1인 15kg 체크용) & 보냉 텀블러', note: '귀국 기념품 무게 체크 + 외출 시 아이들 시원한 생수 휴대', checked: false },
 
-      // flight
-      { id: 't1', cat: 'flight', owner: 'me', text: '형네 인천공항 왕복 콜밴 예약', note: '1/24 12:00 출발 / 1/29 07:10 귀국 완료', checked: true },
-      { id: 't2', cat: 'flight', owner: 'bro', text: '재현이네 인천공항 왕복 이동편 확정 (주차 / 리무진 / 콜밴)', note: '1/24 낮 12:30~13:00 인천 T1 도착 권장', checked: false },
-      { id: 't3', cat: 'flight', owner: 'each', text: '출발 24시간 전 제주항공 모바일 체크인 & 좌석 확인', note: '1/23(토) 오후 3시 10분 이후 오픈', checked: false },
-      { id: 't4', cat: 'flight', owner: 'each', text: '기내 얇은 긴팔/가디건 · 목베개 · 아이들 태블릿 오프라인 영상/간식', note: '7시간 이상 비행(귀국은 야간 비행) 대비', checked: false }
+      // flight (두 가족 모두 인천공항 이동 준비 완료 반영)
+      { id: 't1', cat: 'flight', owner: 'each', text: '집 ↔ 인천공항 왕복 이동편 준비', note: '김재호 가족(콜밴) · 재현이네 모두 준비 완료! (1/24 낮 12:30~13:00 T1 집결)', checked: true },
+      { id: 't2', cat: 'flight', owner: 'each', text: '출발 24시간 전 제주항공 모바일 체크인 & 좌석 확인', note: '1/23(토) 오후 3시 10분 이후 오픈', checked: false },
+      { id: 't3', cat: 'flight', owner: 'each', text: '기내 얇은 긴팔/가디건 · 목베개 · 아이들 태블릿 오프라인 영상/간식', note: '7시간 이상 비행(귀국은 야간 비행) 대비', checked: false }
     ];
 
     let checklistItems = loadChecklist();
@@ -2364,16 +2176,12 @@
           const parsed = JSON.parse(raw);
           if (Array.isArray(parsed) && parsed.length > 0) return parsed;
         }
-        // Migrate checked states & custom items from v1 if present
-        const prevRaw = localStorage.getItem(PREV_STORAGE_KEY);
+        // Preserve only custom user-added items from older versions if present
+        const prevRaw = localStorage.getItem('bali_family_trip_2027_checklist_v2') || localStorage.getItem('bali_family_trip_2027_checklist_v1');
         if (prevRaw) {
           const prev = JSON.parse(prevRaw);
           if (Array.isArray(prev)) {
             const base = JSON.parse(JSON.stringify(DEFAULT_ITEMS));
-            const prevMap = new Map(prev.map(i => [i.id, i]));
-            base.forEach(item => {
-              if (prevMap.has(item.id)) item.checked = !!prevMap.get(item.id).checked;
-            });
             prev.filter(i => i.custom).forEach(ci => base.push(ci));
             return base;
           }
@@ -2512,27 +2320,27 @@
 
     // ---------- KakaoTalk Share Summary ----------
     function copyShareSummary() {
-      const todoBro = checklistItems.filter(i => !i.checked && i.owner === 'bro');
       const todoJoint = checklistItems.filter(i => !i.checked && i.owner === 'joint');
       const todoEach = checklistItems.filter(i => !i.checked && i.owner === 'each');
+      const todoBro = checklistItems.filter(i => !i.checked && i.owner === 'bro');
+      const todoMe = checklistItems.filter(i => !i.checked && i.owner === 'me');
 
       const lines = [
-        '🌴 [2027 발리 가족여행 준비 요약]',
+        '🌴 [2027 발리 두 가족 여행 준비 요약]',
         '📅 일정: 2027.01.24(일)~01.28(목) · 하얏트 리젠시 발리 (사누르)',
         '✈️ 항공: 제주항공 7C5303(15:10 출발) / 7C5304(23:05 귀국)',
-        '✅ 준비 완료: 숙소 3실(포인트), 1/24 발리 도착 11인승 밴, 형네 항공/비자/관광세/인천콜밴',
+        '✅ 준비 완료: 두 가족 항공·인천공항 이동, 숙소 3실(김재호 포인트), 1/24 발리 도착 11인승 밴',
         '',
-        `👨‍👩‍👧‍👦 재현이네 확인 필요 (${todoBro.length}건):`,
-        ...todoBro.map(i => ` - ${i.text}`),
+        `👨‍👩‍👧‍👦 각 가족별 준비 필요 (${todoEach.length}건):`,
+        ...todoEach.slice(0, 10).map(i => ` - ${i.text}`),
+        todoEach.length > 10 ? `   외 ${todoEach.length - 10}건 (웹 가이드 참고)` : '',
         '',
         `🤝 함께 준비/협의 (${todoJoint.length}건):`,
         ...todoJoint.map(i => ` - ${i.text}`),
+        ...(todoMe.length ? ['', `📌 김재호 진행 (${todoMe.length}건):`, ...todoMe.map(i => ` - ${i.text}`)] : []),
+        ...(todoBro.length ? ['', `📌 재현이네 추가 확인 (${todoBro.length}건):`, ...todoBro.map(i => ` - ${i.text}`)] : []),
         '',
-        `📌 두 가족 각자 준비 (${todoEach.length}건):`,
-        ...todoEach.slice(0, 8).map(i => ` - ${i.text}`),
-        todoEach.length > 8 ? `   외 ${todoEach.length - 8}건 (웹 가이드 참고)` : '',
-        '',
-        '🔗 전체 가이드 & 체크리스트: ' + window.location.href
+        '🔗 전체 가이드 (입국서류·무료ATM·eSIM·보험·체크리스트): ' + window.location.href
       ].filter(Boolean);
 
       copyText(lines.join('\n'), '카카오톡 공유용 요약을 복사했습니다!');
@@ -2553,7 +2361,6 @@
 
     // ---------- Init ----------
     updateDDay();
-    recalcBudget();
     renderChecklist();
   </script>
 </body>
