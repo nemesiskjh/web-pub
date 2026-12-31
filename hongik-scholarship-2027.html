@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>홍익대 건축학과(5년제) 2027-1 장학금 대응 가이드</title>
-  <meta name="description" content="2026-2학기 올 A+(4.5) · 봉사 미충족 · 소득 상위 5% 기준 2027-1학기 소득무관 장학금 핵심 안내" />
+  <title>홍익대 건축학과(5년제) 소득무관·무활동 성적우수 장학금 가이드 (2027-1)</title>
+  <meta name="description" content="홍익대학교 건축학과(5년제) 성적우수 재학생을 위한 2027-1학기 소득무관·연간 의무활동 없는 교외 및 국가우수 장학금 분석·신청 링크 가이드" />
   <meta name="robots" content="noindex, nofollow" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
@@ -45,7 +45,7 @@
     }
 
     .container {
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
       padding: 28px 20px 64px;
     }
@@ -67,7 +67,7 @@
       gap: 8px;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       color: var(--navy);
       background: var(--navy-soft);
       padding: 4px 10px;
@@ -76,10 +76,10 @@
     }
 
     h1 {
-      font-size: clamp(22px, 3.2vw, 30px);
+      font-size: clamp(22px, 3.1vw, 29px);
       font-weight: 800;
       letter-spacing: -0.025em;
-      line-height: 1.25;
+      line-height: 1.26;
       margin-bottom: 10px;
     }
 
@@ -110,7 +110,7 @@
     }
 
     .fact-value {
-      font-size: 14px;
+      font-size: 13.6px;
       font-weight: 700;
       color: var(--ink);
     }
@@ -138,12 +138,13 @@
     }
 
     .section-title {
-      font-size: 19px;
+      font-size: 18.5px;
       font-weight: 800;
       letter-spacing: -0.02em;
       display: flex;
       align-items: center;
       gap: 8px;
+      flex-wrap: wrap;
     }
 
     .section-badge {
@@ -155,6 +156,14 @@
       color: #fff;
     }
 
+    .section-badge.navy {
+      background: var(--navy);
+    }
+
+    .section-badge.green {
+      background: var(--green);
+    }
+
     .section-desc {
       font-size: 13.5px;
       color: var(--ink-secondary);
@@ -164,6 +173,7 @@
     /* Filter Tabs */
     .filter-bar {
       display: inline-flex;
+      flex-wrap: wrap;
       background: var(--surface-muted);
       border: 1px solid var(--border);
       border-radius: 9px;
@@ -190,7 +200,102 @@
       box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
     }
 
-    /* Primary Breakthrough 4 Cards */
+    /* Panels & Tables */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .compare-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      background: var(--bg);
+    }
+
+    .compare-box.good {
+      background: #f7fafc;
+      border-color: #bfd0e6;
+    }
+
+    .compare-box h3 {
+      font-size: 14.5px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .compare-box p {
+      font-size: 13.2px;
+      color: var(--ink-secondary);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.3px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 12.3px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      background: var(--bg);
+      white-space: nowrap;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tag-ok {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .tag-mid {
+      color: var(--amber);
+      font-weight: 700;
+    }
+
+    .tag-no {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .pool-note {
+      margin-top: 12px;
+      padding: 12px 14px;
+      background: var(--navy-soft);
+      border-radius: 9px;
+      font-size: 13px;
+      color: var(--navy);
+    }
+
+    /* Scholarship Cards */
     .cards {
       display: grid;
       grid-template-columns: 1fr;
@@ -208,6 +313,11 @@
     }
 
     .card.featured {
+      border: 1.5px solid var(--navy);
+      background: linear-gradient(180deg, #fafcff 0%, #ffffff 100%);
+    }
+
+    .card.urgent {
       border: 1.5px solid var(--accent);
       background: linear-gradient(180deg, #fffdfa 0%, #ffffff 100%);
     }
@@ -246,14 +356,20 @@
       flex-shrink: 0;
     }
 
-    .card.featured .rank-num {
+    .card.urgent .rank-num {
       background: var(--accent);
     }
 
     .card-title {
-      font-size: 17px;
+      font-size: 16.8px;
       font-weight: 800;
       letter-spacing: -0.015em;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
     }
 
     .pill {
@@ -289,11 +405,11 @@
 
     .meta-table {
       display: grid;
-      grid-template-columns: 92px 1fr;
+      grid-template-columns: 106px 1fr;
       gap: 7px 14px;
-      font-size: 14px;
+      font-size: 13.6px;
       margin-bottom: 14px;
-      padding: 12px 14px;
+      padding: 13px 15px;
       background: var(--bg);
       border-radius: 9px;
       border: 1px solid var(--border);
@@ -302,7 +418,7 @@
     .meta-k {
       font-weight: 700;
       color: var(--ink-muted);
-      font-size: 13px;
+      font-size: 12.6px;
     }
 
     .meta-v {
@@ -313,8 +429,35 @@
       font-weight: 700;
     }
 
+    .sub-list {
+      display: grid;
+      gap: 9px;
+    }
+
+    .sub-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 13.2px;
+    }
+
+    .sub-item-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
     .highlight-money {
       color: var(--accent);
+      font-weight: 800;
+    }
+
+    .highlight-zero {
+      color: var(--green);
       font-weight: 800;
     }
 
@@ -329,9 +472,9 @@
       align-items: center;
       gap: 6px;
       text-decoration: none;
-      font-size: 13.5px;
+      font-size: 13.3px;
       font-weight: 700;
-      padding: 9px 14px;
+      padding: 8px 13px;
       border-radius: 8px;
       transition: transform 0.1s, opacity 0.15s, background 0.15s;
     }
@@ -361,51 +504,60 @@
       background: var(--surface-muted);
     }
 
-    /* Compact Table */
-    .panel {
-      background: var(--surface);
+    /* Portal Links Grid */
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .portal-item {
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px 20px;
-      box-shadow: var(--shadow);
-    }
-
-    .table-wrap {
-      overflow-x: auto;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13.5px;
-    }
-
-    th, td {
-      text-align: left;
-      padding: 10px 12px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    th {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--ink-muted);
+      border-radius: 10px;
+      padding: 13px 15px;
       background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
     }
 
-    tr:last-child td {
-      border-bottom: none;
+    .portal-item h3 {
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 3px;
     }
 
-    .tag-ok {
-      color: var(--green);
-      font-weight: 700;
+    .portal-item p {
+      font-size: 12.8px;
+      color: var(--ink-secondary);
     }
 
-    .tag-no {
-      color: var(--accent);
-      font-weight: 700;
+    /* Excluded Box */
+    .excluded-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .excluded-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 12px 14px;
+    }
+
+    .excluded-box strong {
+      display: block;
+      font-size: 13.3px;
+      margin-bottom: 4px;
+      color: var(--ink);
+    }
+
+    .excluded-box p {
+      color: var(--ink-secondary);
+      font-size: 12.8px;
     }
 
     /* Checklist */
@@ -445,13 +597,13 @@
     }
 
     .check-title {
-      font-size: 14.5px;
+      font-size: 14.3px;
       font-weight: 700;
       margin-bottom: 4px;
     }
 
     .check-desc {
-      font-size: 13.5px;
+      font-size: 13.3px;
       color: var(--ink-secondary);
     }
 
@@ -524,11 +676,14 @@
         padding: 20px 18px;
       }
       .fact-grid,
+      .compare-grid,
+      .portal-grid,
+      .excluded-list,
       .contacts-grid {
         grid-template-columns: 1fr;
       }
       .meta-table {
-        grid-template-columns: 78px 1fr;
+        grid-template-columns: 86px 1fr;
         gap: 6px 10px;
       }
       .card {
@@ -541,154 +696,420 @@
   <main class="container">
     <!-- Top Summary Banner -->
     <header class="hero">
-      <div class="eyebrow">기준일 2026.12.29 · 홍익대학교 건축학과(5년제) 3학년</div>
-      <h1>2027-1학기 소득무관 장학금 핵심 대응표</h1>
+      <div class="eyebrow">2027학년도 1학기 대비 · 홍익대학교 건축학과(5년제) 장학 가이드</div>
+      <h1>소득무관 · 무활동(수여식만 참석) 성적우수 장학금 전략</h1>
       <p class="hero-sub">
-        2026년 2학기 올 A+(4.5) · 사회봉사 미충족 · 가구 소득 상위 5% 조건에 맞춰
-        <strong>소득 제한이 있는 국가장학금(Ⅰ·Ⅱ유형) 및 가계지원 장학금은 모두 제외</strong>했습니다.
+        교내 사회봉사 시간(10시간) 미충족 및 학자금 지원구간 초과(2027 개편 <strong>'마' 구간</strong> · 구 10구간 등)로 소득연계형 장학금에서 제외되는
+        건축학과 성적우수 재학생을 위해, <strong>1년 장기 활동 의무가 없고 실제 지원 가능한 국가·교외 장학금과 소득 반영도</strong>를 사실 기반으로 정리했습니다.
       </p>
 
       <div class="fact-grid">
         <div class="fact-box">
-          <div class="fact-label">적용 학기 확인</div>
-          <div class="fact-value confirm">맞습니다 · 2026-2 성적 → 2027-1 장학금</div>
+          <div class="fact-label">성적·봉사 적용 학기</div>
+          <div class="fact-value confirm">2026-2학기 실적 → 2027-1학기 장학 선발</div>
         </div>
         <div class="fact-box">
-          <div class="fact-label">교내 성적장학 제한</div>
-          <div class="fact-value warn">봉사 10시간 필수 (정진 90만 원만 무관)</div>
+          <div class="fact-label">선별 기준 (활동 필터)</div>
+          <div class="fact-value warn">1년 봉사·멘토링 의무 전형 전면 제외 (수여식만 허용)</div>
         </div>
         <div class="fact-box">
-          <div class="fact-label">최우선 돌파구</div>
-          <div class="fact-value confirm">에몬스(1/8 마감) + 이공계 국가우수(4~5월)</div>
+          <div class="fact-label">상위 소득 구간 핵심 전략</div>
+          <div class="fact-value confirm">소득서류 미제출형 · 과기부 국가우수 · 성적 전용 풀</div>
         </div>
       </div>
     </header>
 
-    <!-- Main Section: Breakthrough 4 -->
-    <section class="section" aria-labelledby="b4-title">
+    <!-- Section 1: National Scholarship Clarification & Income Reflection Matrix -->
+    <section class="section" aria-labelledby="matrix-title">
       <div class="section-head">
         <div>
-          <h2 class="section-title" id="b4-title">
-            <span class="section-badge">최우선 돌파구</span>
-            소득 무관 교외·국가 성적우수 장학금
+          <h2 class="section-title" id="matrix-title">
+            <span class="section-badge navy">핵심 구분</span>
+            국가장학금 소득 기준 오해 바로잡기 &amp; 실제 소득 반영도
           </h2>
-          <p class="section-desc">봉사시간 요건과 무관하고, 소득 상위 5%도 지원 가능한 장학금만 정리했습니다.</p>
+          <p class="section-desc">한국장학재단 사업이라도 '교육부 소득연계형'과 '과기정통부 성적·역량형'은 소득 기준이 완전히 다릅니다.</p>
         </div>
-        <div class="filter-bar" role="tablist" aria-label="접수 상태 필터">
-          <button class="filter-btn active" data-filter="all" type="button">전체 (4)</button>
-          <button class="filter-btn" data-filter="now" type="button">지금 접수 중 (2)</button>
-          <button class="filter-btn" data-filter="soon" type="button">예정·수시 (2)</button>
+      </div>
+
+      <div class="panel">
+        <div class="compare-grid">
+          <div class="compare-box">
+            <h3><span class="tag-no">✕ 수혜 불가</span> 일반 국가장학금 (Ⅰ·Ⅱ유형 · 다자녀)</h3>
+            <p>
+              <strong>교육부 소득연계형 장학금.</strong> 2027-1학기부터 기존 10구간이 5구간(가~마)으로 개편되며, '라' 구간(구 9구간)까지만 지원됩니다.
+              <strong>최상위 '마' 구간(구 10구간)은 지급액 0원</strong>입니다. (단, 교내 정진장학금 90만 원 연동용 신청은 유효)
+            </p>
+          </div>
+          <div class="compare-box good">
+            <h3><span class="tag-ok">○ 지원 가능</span> 국가우수(이공계) &amp; 대통령과학장학금</h3>
+            <p>
+              <strong>과학기술정보통신부 성적·역량형 장학금.</strong> 한국장학재단 지원 자격에 <strong>소득·재산 제한이 전혀 없어 '마' 구간(구 10구간)도 전액 수혜 적격</strong>입니다.
+              연간 봉사·멘토링 활동 의무가 없으며 졸업 후 의무종사도 폐지되었습니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>장학금 / 공모명</th>
+                <th>접수 기한</th>
+                <th>의무 사항</th>
+                <th>실제 심사 시 소득 반영 방식</th>
+                <th>상위 구간('마'/10구간) 적합도</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>인슐레이션코리아 드림재단</strong><br />제14회 장학생 (120만 원)</td>
+                <td><strong>~2027. 1. 4.(월)</strong><br />15:00</td>
+                <td>2/17 수여식 1회<br />(연간 활동 없음)</td>
+                <td><strong>성적우수 지원자는 소득서류 미제출.</strong> 필수 서류 8종에 구간통지서가 없으며 성적·자소서·추천서 서류심사만 진행.</td>
+                <td><span class="tag-ok">높음 (즉시 지원 권장)</span></td>
+              </tr>
+              <tr>
+                <td><strong>정림학생건축상 2027</strong><br />건축설계 공모 (대상 300만 원)</td>
+                <td><strong>~2027. 1. 4.(월)</strong><br />(제출 ~1. 11.)</td>
+                <td>3/6 공개심사 발표<br />(연간 활동 없음)</td>
+                <td><strong>소득 반영 0% (인적사항 비노출 블라인드 심사).</strong> 수상 시 상금 및 교내 봉사시간 대체·국가우수 실적 활용 가능.</td>
+                <td><span class="tag-ok">매우 높음 (전공 특화)</span></td>
+              </tr>
+              <tr>
+                <td><strong>에몬스 장학회 19기</strong><br />생활비성 (500만 원)</td>
+                <td><strong>~2027. 1. 8.(금)</strong><br />17:00</td>
+                <td>2/24 수여식 1회<br />(연간 활동 없음)</td>
+                <td>자격 컷은 없으나 <strong>구간통지서 필수 + 4대 평가항목에 '소득수준·생활여건' 포함.</strong> 단일 풀이라 중·저소득+고학점 다수 합격.</td>
+                <td><span class="tag-no">낮음 (수상스펙 압도 시 도전)</span></td>
+              </tr>
+              <tr>
+                <td><strong>대통령과학장학금</strong><br />국내 3학년 (전액+학기 250만)</td>
+                <td><strong>2027년 4월 초~하순</strong><br />(개인 직접 신청)</td>
+                <td>수여식 참석<br />(연간 활동 없음)</td>
+                <td><strong>가구 소득·재산 반영 0%.</strong> 대학 추천 없이 재단에 직접 신청하며 학업·연구·전공역량 및 심층면접으로만 선발.</td>
+                <td><span class="tag-ok">매우 높음 (순수 역량형)</span></td>
+              </tr>
+              <tr>
+                <td><strong>국가우수장학금(이공계)</strong><br />재학중우수자 2년 전액 · 일시지원</td>
+                <td><strong>2027년 4~5월경</strong><br />(대학 1차 추천)</td>
+                <td>연간 활동 없음<br />(의무종사 폐지)</td>
+                <td><strong>재단 소득 기준 0%.</strong> 대학 1차 추천 시 성적(50% 이상 필수)이 절대적이나, 대학 자체 배점표의 소득 배점(0~7점 내외) 유무 확인 필요.</td>
+                <td><span class="tag-ok">매우 높음 (최상위 학점 유리)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pool-note">
+          <strong>선발 구조 핵심 요약:</strong> 단일 풀에서 성적과 소득구간을 합산하는 민간 재단은 중·저소득 구간이 유리합니다.
+          상위 소득 구간 성적우수자는 <strong>① 소득 서류를 아예 받지 않는 장학금(인슐레이션코리아 성적지원·대통령과학·설계공모)</strong>,
+          <strong>② 성적 비중이 절대적인 국가우수장학금(이공계)</strong>, <strong>③ 저소득 풀과 성적우수 풀이 별도 인원으로 분리된 트랙 분리형 장학금</strong>에 집중해야 합니다.
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Concrete Open & Upcoming Scholarships -->
+    <section class="section" aria-labelledby="cards-title">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="cards-title">
+            <span class="section-badge">공식 일정 및 신청 링크</span>
+            실제 지원 가능 장학금 상세 (1년 활동 의무 없음)
+          </h2>
+          <p class="section-desc">2026년 12월 31일 기준 실제 접수 중인 공고(1~4번)와 4월 대형 전액 장학금(5~6번)입니다.</p>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="장학금 시기별 필터">
+          <button class="filter-btn active" data-filter="all" type="button">전체 (6)</button>
+          <button class="filter-btn" data-filter="now" type="button">지금 접수 중 · 1월 마감 (4)</button>
+          <button class="filter-btn" data-filter="april" type="button">4월 대형 전액 장학 (2)</button>
         </div>
       </div>
 
       <div class="cards" id="scholarship-cards">
-        <!-- 1. Emons -->
-        <article class="card featured" data-status="now">
+        <!-- Card 1: Insulation Korea Dream Foundation (OPEN NOW) -->
+        <article class="card urgent" data-tags="now">
           <div class="card-top">
             <div class="card-title-group">
               <span class="rank-num">1</span>
-              <h3 class="card-title">2027 에몬스 장학회 제19기 장학생</h3>
+              <h3 class="card-title">2027 제14회 인슐레이션코리아 드림재단 장학생</h3>
             </div>
-            <span class="pill pill-urgent" data-deadline="2027-01-08">접수 중 · ~2027.1.8(금) 17:00</span>
+            <div class="pill-group">
+              <span class="pill pill-open">성적우수 지원 시 소득서류 미제출 · 면접 없음</span>
+              <span class="pill pill-urgent" data-deadline="2027-01-04">접수 중 · ~2027.1.4(월) 15:00</span>
+            </div>
           </div>
           <div class="meta-table">
             <div class="meta-k">신청 기간</div>
-            <div class="meta-v"><strong>2026. 12. 14.(월) 00:00 ~ 2027. 1. 8.(금) 17:00</strong> (발표 2/10, 수여식 2/24 인천 본사 필수 참석)</div>
+            <div class="meta-v"><strong>2026. 12. 28.(월) ~ 2027. 1. 4.(월) 15:00 마감</strong> (서류심사만으로 선발 · 발표 2/1)</div>
             <div class="meta-k">지원 금액</div>
-            <div class="meta-v"><span class="highlight-money">500만 원</span> (생활비성 · 타 장학금 중복 수혜 가능)</div>
-            <div class="meta-k">핵심 자격</div>
-            <div class="meta-v">국내 대학 1학기 이상 수료 및 2027-1 재학 예정(졸업예정자 제외, 학년 무관) · 직전학기 3.5/4.5 이상 · <strong>학과장/지도교수 온라인 추천서 필수</strong></div>
-            <div class="meta-k">소득 기준</div>
-            <div class="meta-v"><strong>소득분위 제한 없음.</strong> 단, 4개 평가 항목 중 하나로 한국장학재단 학자금 지원구간 통지서 제출 필수.</div>
+            <div class="meta-v"><span class="highlight-money">120만 원</span> (학자금·생활비 용도 · <strong>타 장학금 중복 수혜 가능</strong> · 전국 60명 선발, 최초 1회)</div>
+            <div class="meta-k">활동 / 행사</div>
+            <div class="meta-v"><strong>연간 활동 의무 없음.</strong> 단, <strong>2027. 2. 17.(수) 11:30~14:00 장학금 수여식</strong>(JW 메리어트 호텔 서울 3층) 1회 필수 참석.</div>
+            <div class="meta-k">자격 및 서류</div>
+            <div class="meta-v">국내 대학 재학생(학년·전공 무관, 현재 휴학·복학예정 제외) 중 <strong>'학업 성적이 우수한 자'</strong> 또는 '저소득층 자녀'. 필수 서류 8종(신청서, 자소서 A4 2쪽, 재학증명서, 2026-2 포함 성적증명서[미확정 시 우선 제출 후 발표 전 보완], 교수 추천서 A4 1쪽, 통장·신분증 사본, 동의서)을 단일 PDF로 이메일(<code>dream@insulationkorea.co.kr</code>) 제출. <span class="highlight-zero">성적우수 지원자는 소득구간 통지서를 제출하지 않음.</span></div>
           </div>
           <div class="card-actions">
-            <a class="btn btn-primary" href="https://www.emons.co.kr/introduce/introduce07.php" target="_blank" rel="noopener noreferrer">공지 확인 및 온라인 신청 ↗</a>
+            <a class="btn btn-primary" href="https://www.ikdream.kr/post/2027%EB%85%84-%EC%A0%9C14%ED%9A%8C-%EC%9D%B8%EC%8A%90%EB%A0%88%EC%9D%B4%EC%85%98%EC%BD%94%EB%A6%AC%EC%95%84-%EB%93%9C%EB%A6%BC%EC%9E%AC%EB%8B%A8-%EC%9E%A5%ED%95%99%EC%83%9D-%EC%84%A0%EB%B0%9C" target="_blank" rel="noopener noreferrer">공식 모집공고 보기 ↗</a>
+            <a class="btn btn-outline" href="https://www.ikdream.kr/" target="_blank" rel="noopener noreferrer">신청 양식 다운로드(재단 홈) ↗</a>
           </div>
         </article>
 
-        <!-- 2. KOSAF STEM -->
-        <article class="card featured" data-status="soon">
+        <!-- Card 2: Junglim Student Architecture Award 2027 (OPEN NOW) -->
+        <article class="card urgent" data-tags="now">
           <div class="card-top">
             <div class="card-title-group">
               <span class="rank-num">2</span>
-              <h3 class="card-title">2027 국가우수장학금(이공계) — 재학중우수자(2년 지원)</h3>
+              <h3 class="card-title">정림학생건축상 2027 (정림건축문화재단 설계 공모)</h3>
             </div>
-            <span class="pill pill-upcoming">2027년 4~5월경 접수 (가장 큰 혜택)</span>
+            <div class="pill-group">
+              <span class="pill pill-open">소득 반영 0% (블라인드 심사) · 건축 전공 특화</span>
+              <span class="pill pill-urgent" data-deadline="2027-01-04">참가신청 ~2027.1.4(월) · 제출 ~1.11</span>
+            </div>
           </div>
           <div class="meta-table">
             <div class="meta-k">신청 기간</div>
-            <div class="meta-v"><strong>매년 4~5월경</strong> (1단계: 홍익대 공지·학과 추천 → 2단계: 한국장학재단 온라인 신청 · 6월 확정 시 2027-1 등록금 사후 전액 환급)</div>
-            <div class="meta-k">지원 금액</div>
-            <div class="meta-v"><span class="highlight-money">등록금 전액 100% × 최대 4학기(2년)</span> (2025년부터 졸업 후 의무종사 폐지)</div>
-            <div class="meta-k">핵심 자격</div>
-            <div class="meta-v">이공계 3학년 기준. <strong>5년제 건축학과는 5~6학기 이수자 대상</strong>(3학년 수료 후 4학년 진입 시점이 정확히 해당) · 성적 3.5(백분위 87점) 이상. <em>미선발 시 하반기(10~11월) '일시지원유형(1학기 전액)' 재도전 가능.</em></div>
-            <div class="meta-k">소득·봉사</div>
-            <div class="meta-v"><strong>소득 완전 무관 · 사회봉사 완전 무관.</strong> 순수 성적 및 대학 추천 기준.</div>
+            <div class="meta-v"><strong>참가 신청: ~2027. 1. 4.(월) 23:59</strong> · 과제(A3 가로 PDF 20장 이내) 이메일 제출: <strong>2027. 1. 7.(목) ~ 1. 11.(월) 23:59</strong></div>
+            <div class="meta-k">시상 / 혜택</div>
+            <div class="meta-v"><span class="highlight-money">대상 5팀 각 300만 원</span> (+ 정림건축 입사 지원 시 가산점) · 입선 다수 각 30만 원</div>
+            <div class="meta-k">활동 / 행사</div>
+            <div class="meta-v"><strong>연간 활동 의무 없음.</strong> 1차 합격 팀(2/15 발표)에 한해 2027. 3. 6.(토) 최종 공개 심사(15분 발표·질의응답) 참석.</div>
+            <div class="meta-k">실질 활용 가치</div>
+            <div class="meta-v">국내외 대학 재·휴학생 개인 또는 최대 3인 팀(참가비 팀당 6만 원). <span class="highlight-zero">인적사항 노출이 금지된 100% 실력 블라인드 평가</span>이며, 수상 시 상금 수혜와 동시에 <strong>교내 사회봉사 시간 대체 인정(공모전 수상) 및 4월 국가우수·대통령과학장학금 핵심 전공실적</strong>으로 직결됨.</div>
           </div>
           <div class="card-actions">
-            <a class="btn btn-navy" href="https://www.kosaf.go.kr" target="_blank" rel="noopener noreferrer">한국장학재단 공식 사이트 ↗</a>
-            <a class="btn btn-outline" href="https://www.hongik.ac.kr" target="_blank" rel="noopener noreferrer">홍익대 공식 공지 확인 ↗</a>
+            <a class="btn btn-primary" href="https://www.junglimaward.com/" target="_blank" rel="noopener noreferrer">정림학생건축상 공식 사이트 &amp; 신청 ↗</a>
+          </div>
+        </article>
+
+        <!-- Card 3: Emons Scholarship 19th (OPEN NOW) -->
+        <article class="card urgent" data-tags="now">
+          <div class="card-top">
+            <div class="card-title-group">
+              <span class="rank-num">3</span>
+              <h3 class="card-title">2027 에몬스 장학회 제19기 장학생</h3>
+            </div>
+            <div class="pill-group">
+              <span class="pill pill-cond">단일 풀 소득 평가 포함 (도전형)</span>
+              <span class="pill pill-urgent" data-deadline="2027-01-08">접수 중 · ~2027.1.8(금) 17:00</span>
+            </div>
+          </div>
+          <div class="meta-table">
+            <div class="meta-k">신청 기간</div>
+            <div class="meta-v"><strong>2026. 12. 14.(월) ~ 2027. 1. 8.(금) 17:00</strong> (발표 2/10)</div>
+            <div class="meta-k">지원 금액</div>
+            <div class="meta-v"><span class="highlight-money">500만 원</span> (생활비성 · 타 장학금 중복 수혜 가능 · 전국 20명 선발)</div>
+            <div class="meta-k">활동 / 행사</div>
+            <div class="meta-v"><strong>연간 활동 의무 없음.</strong> 2027. 2. 24.(수) 인천 본사 장학금 수여식 1회 필수 참석.</div>
+            <div class="meta-k">소득 반영 현실</div>
+            <div class="meta-v">직전학기 평점 3.5/4.5 이상 재학생이면 소득 컷 없이 지원 가능하나, <strong>학자금 지원구간 통지서 필수 제출 및 4대 평가항목에 '소득수준 및 생활여건'이 포함</strong>됨. 실제 합격자는 중·저소득+고학점 비중이 높으므로, 상위 소득 구간은 교외 건축 공모전 수상 실적과 성장계획서(A4 10매 이내)가 탁월할 때 도전형으로 지원 권장.</div>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://www.emons.co.kr/introduce/introduce07.php" target="_blank" rel="noopener noreferrer">모집 공고 및 온라인 지원 ↗</a>
+          </div>
+        </article>
+
+        <!-- Card 4: Conditional / Specialized Currently-Open Jan 2027 Scholarships -->
+        <article class="card" data-tags="now">
+          <div class="card-top">
+            <div class="card-title-group">
+              <span class="rank-num">4</span>
+              <h3 class="card-title">2027년 1월 현재 접수 중인 조건부(전공·자격) 소득무관 장학금 3선</h3>
+            </div>
+            <div class="pill-group">
+              <span class="pill pill-open">소득 제한 없음 · 연간 활동 없음</span>
+              <span class="pill pill-urgent" data-deadline="2027-01-22">1월 중 마감 (해당자 확인)</span>
+            </div>
+          </div>
+          <div class="meta-table">
+            <div class="meta-k">적용 대상</div>
+            <div class="meta-v">아래 세부 조건(복수전공·보호자 자격·활동 이력) 중 <strong>해당 사항이 있는 경우 즉시 지원 가능한 현재 오픈 공고</strong>입니다.</div>
+            <div class="meta-k">공고 목록</div>
+            <div class="meta-v">
+              <div class="sub-list">
+                <div class="sub-item">
+                  <div class="sub-item-head">
+                    <span>① 대한국토·도시계획학회 2027 장학금 (학회장학금 300만 원 / 노융희장학금 100만 원)</span>
+                    <span class="tag-no">~2027. 1. 22.(금) 17:00</span>
+                  </div>
+                  <div>3~4학년 평점 B 이상 · 소득 제한 없음 · 활동 의무 없음. <strong>도시·지역계획 관련 전공(홍익대 건축도시대학 내 도시공학 복수전공 등) 이수자</strong> 학과장 추천 접수.</div>
+                </div>
+                <div class="sub-item">
+                  <div class="sub-item-head">
+                    <span>② 대한건축사협회 2027년도 장학생</span>
+                    <span class="tag-mid">2026. 12. 23. 공고 (1월 접수)</span>
+                  </div>
+                  <div>소득 제한 없음 · 활동 의무 없음. <strong>대한건축사협회 정회원(건축사) 자녀</strong> 대상 시·도건축사회 추천 선발.</div>
+                </div>
+                <div class="sub-item">
+                  <div class="sub-item-head">
+                    <span>③ (사)이한열기념사업회 2027 이한열장학생 (생활비성 150만 원 · 중복 가능)</span>
+                    <span class="tag-no">~2027. 1. 10.(일) 24:00</span>
+                  </div>
+                  <div>전국 대학 재학생 6명 · 소득서류 미제출 · 2/16 OT 및 수여식 1회 필참(연간 활동 없음). <strong>사회·민주화 관련 공헌 활동 이력자 또는 기여자 가족 등</strong> 선정기준 부합 시 지원.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-outline" href="https://www.kpa1959.or.kr/" target="_blank" rel="noopener noreferrer">대한국토·도시계획학회 ↗</a>
+            <a class="btn btn-outline" href="https://www.kira.or.kr/jsp/main/01/01.jsp?mode=read&ba_id=265959" target="_blank" rel="noopener noreferrer">대한건축사협회 장학공고 ↗</a>
+            <a class="btn btn-outline" href="http://www.leememorial.or.kr/?tpf=board/list&board_code=17" target="_blank" rel="noopener noreferrer">이한열장학생 신청게시판 ↗</a>
+          </div>
+        </article>
+
+        <!-- Card 5: KOSAF National Excellence Scholarship (STEM) -->
+        <article class="card featured" data-tags="april">
+          <div class="card-top">
+            <div class="card-title-group">
+              <span class="rank-num">5</span>
+              <h3 class="card-title">2027 국가우수장학금(이공계) — 재학중우수자(2년 지원) · 일시지원</h3>
+            </div>
+            <div class="pill-group">
+              <span class="pill pill-open">재단 소득제한 없음 · 연간 활동 없음</span>
+              <span class="pill pill-upcoming">2027년 4~5월경 접수 (최우선 목표)</span>
+            </div>
+          </div>
+          <div class="meta-table">
+            <div class="meta-k">신청 기간</div>
+            <div class="meta-v"><strong>2027년 4월 말 ~ 5월 중순경</strong> (1단계: 홍익대 장학공지 신청 및 대학 추천 → 2단계: 한국장학재단 포털 신청 · 6월 확정 시 2027-1학기 등록금 전액 소급 지원)</div>
+            <div class="meta-k">지원 금액</div>
+            <div class="meta-v"><span class="highlight-money">등록금 전액 100% × 잔여 정규학기(2년간)</span> (계속지원 성적 충족 시 · 2025년 선발자부터 졸업 후 의무종사 전면 폐지)</div>
+            <div class="meta-k">5년제 건축 자격</div>
+            <div class="meta-v">한국장학재단 업무처리기준상 <strong>5년제 건축학전공은 '5~6학기를 이수한 재학생'이 재학중우수자(2년 지원) 선발 대상</strong>에 해당(직전까지 총 평균 백분위 87점/평점 3.5 이상, 교내 봉사시간 요건 없음). <em>미선발 시 같은 해 10~11월 '일시지원유형(1학기 등록금 전액)' 추가 지원 가능.</em></div>
+            <div class="meta-k">소득 반영 현실</div>
+            <div class="meta-v"><span class="highlight-zero">한국장학재단 자격에 소득구간 제한이 전혀 없어 '마' 구간(구 10구간)도 수혜 가능.</span> 대학 1차 추천 시 성적(50% 이상 필수)이 절대적 비중을 차지하여 최상위 평점(4.3~4.5) 보유자는 상위 소득 구간에서도 실제 다수 선발됨(단, 4~5월 홍익대 공고의 대학 자체 배점표 확인 필수).</div>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-navy" href="https://www.kosaf.go.kr/ko/scholar.do?pg=scholarship05_06_01" target="_blank" rel="noopener noreferrer">한국장학재단(국가우수 이공계) ↗</a>
+            <a class="btn btn-outline" href="https://www.hongik.ac.kr/kr/life/notice-janghak.do" target="_blank" rel="noopener noreferrer">홍익대 장학공지 게시판 ↗</a>
             <a class="btn btn-outline" href="https://arch.hongik.ac.kr/kor/news/notice.php" target="_blank" rel="noopener noreferrer">건축도시대학(서울) 공지 ↗</a>
           </div>
         </article>
 
-        <!-- 3. DB Dream Leader -->
-        <article class="card" data-status="now">
+        <!-- Card 6: Presidential Science Scholarship (3rd year) -->
+        <article class="card featured" data-tags="april">
           <div class="card-top">
             <div class="card-title-group">
-              <span class="rank-num">3</span>
-              <h3 class="card-title">2027 DB김준기문화재단 드림리더 장학생 4기</h3>
+              <span class="rank-num">6</span>
+              <h3 class="card-title">2027 대통령과학장학금 — 국내대학 3학년 일반유형</h3>
             </div>
-            <span class="pill pill-cond" data-deadline="2027-01-07">조건부 · ~2027.1.7(목) 17:00</span>
+            <div class="pill-group">
+              <span class="pill pill-open">소득 반영 0% · 개인 직접 신청 · 무활동</span>
+              <span class="pill pill-upcoming">2027년 4월 초~하순 접수</span>
+            </div>
           </div>
           <div class="meta-table">
             <div class="meta-k">신청 기간</div>
-            <div class="meta-v"><strong>2026. 12. 14.(월) ~ 2027. 1. 7.(목) 17:00</strong></div>
+            <div class="meta-v"><strong>2027년 4월 초 ~ 4월 하순</strong> (2026년 기준 4.8~4.22 · 대학 추천 절차 없이 한국장학재단 온라인 개별 신청)</div>
             <div class="meta-k">지원 금액</div>
-            <div class="meta-v"><span class="highlight-money">학기당 400만 원</span> (생활비성 · 최대 4학기, 총 1,600만 원)</div>
-            <div class="meta-k">핵심 자격</div>
-            <div class="meta-v"><strong>주의: 2027-1 기준 5학기 또는 6학기 재학생만 지원 가능</strong>(5년제 건축학과도 동일 기준). 2026-2에 5학기(3-1)를 마치고 6학기 진입이면 가능, 6학기(3-2)를 마치고 7학기 진입이면 대상 외. 누적 평점 B0 이상.</div>
-            <div class="meta-k">소득 기준</div>
-            <div class="meta-v">소득 제한 규정 없음 (단, 학자금 지원구간 8구간 이하 우대).</div>
+            <div class="meta-v"><span class="highlight-money">등록금 전액 + 학기당 학업장려비 250만 원</span> (정규학기 졸업 시까지 · 전국 3학년 60명 내외 선발)</div>
+            <div class="meta-k">자격 및 활동</div>
+            <div class="meta-v">국내 자연과학·공학계열 3학년 재학생(5년제 학과 이수학기 인정 기준은 2027년 3~4월 선발공고문 확인) · 서류(학업성적·과학기술/공학 활동내역·성장계획서) → 인·적성검사 → 심층면접. <strong>수여식 외 연간 의무활동 없음.</strong></div>
+            <div class="meta-k">소득 반영 현실</div>
+            <div class="meta-v"><span class="highlight-zero">가구 소득·재산 서류를 일절 제출받지 않는 100% 역량 평가 전형.</span> 국가우수장학금(이공계)과 중복 수혜는 불가하나 4월에 양쪽 모두 지원한 뒤 합격 시 선택 가능.</div>
           </div>
           <div class="card-actions">
-            <a class="btn btn-outline" href="https://www.dbfoundation.or.kr/news/notice/noticeDetail?id=AN2026121413450001&page=1" target="_blank" rel="noopener noreferrer">모집 공지 보기 ↗</a>
-            <a class="btn btn-navy" href="https://www.dbfoundation.or.kr/scholarship/waypoint" target="_blank" rel="noopener noreferrer">온라인 신청 사이트 ↗</a>
-          </div>
-        </article>
-
-        <!-- 4. Local Gov & External -->
-        <article class="card" data-status="soon">
-          <div class="card-top">
-            <div class="card-title-group">
-              <span class="rank-num">4</span>
-              <h3 class="card-title">거주지 지자체 성적우수 장학재단 &amp; 홍익대 교외·동문장학금</h3>
-            </div>
-            <span class="pill pill-open">2027년 1~3월 수시 공고</span>
-          </div>
-          <div class="meta-table">
-            <div class="meta-k">신청 기간</div>
-            <div class="meta-v"><strong>2027년 1월 ~ 3월 수시</strong> (거주지 시·군·구청 장학재단 및 학교 추천 교외장학 공고)</div>
-            <div class="meta-k">지원 금액</div>
-            <div class="meta-v">재단별 상이 (보통 학기당 100~300만 원 · '성적우수' 전형은 소득 제한 없는 경우 다수)</div>
-            <div class="meta-k">핵심 전략</div>
-            <div class="meta-v">주민등록상 거주지 시·군·구청 장학재단(성적우수 전형)과 홍익대 건축학부·학교 공지(동문·기업장학)를 1~3월 주 1회 점검.</div>
-          </div>
-          <div class="card-actions">
-            <a class="btn btn-navy" href="https://www.dreamspon.com" target="_blank" rel="noopener noreferrer">드림스푼(전국 장학 통합검색) ↗</a>
-            <a class="btn btn-outline" href="https://arch.hongik.ac.kr/kor/news/notice.php" target="_blank" rel="noopener noreferrer">홍익대 건축(서울) 공지 ↗</a>
-            <a class="btn btn-outline" href="https://hiarc.hongik.ac.kr/bbs/board.php?bo_table=notice" target="_blank" rel="noopener noreferrer">홍익대 건축(세종) 공지 ↗</a>
+            <a class="btn btn-navy" href="https://www.kosaf.go.kr/ko/scholar.do?pg=scholarship05_05_01" target="_blank" rel="noopener noreferrer">한국장학재단(대통령과학장학금) ↗</a>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Action Checklist -->
+    <!-- Section 3: Jan-Mar Sequential Dual-Pool Portals & Wellbeing/Welcome Check -->
+    <section class="section" aria-labelledby="portal-title">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="portal-title">
+            <span class="section-badge green">1~3월 순차 공고</span>
+            '트랙 분리형(성적우수 전용 풀)' 실시간 조회처 바로가기
+          </h2>
+          <p class="section-desc">저소득 풀과 성적우수 풀이 별도 정원으로 분리되고 연간 활동 의무가 없는 1~3월 신규 공고 확인처입니다.</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="portal-grid">
+          <div class="portal-item">
+            <div>
+              <h3>한국장학재단 · 학자금 지원 통합검색</h3>
+              <p>정부·지자체·민간 장학재단의 현재 접수 중인 교외장학금을 학년·성적·소득무관 조건으로 실시간 필터링할 수 있는 공식 포털입니다.</p>
+            </div>
+            <div>
+              <a class="btn btn-navy" href="https://www.kosaf.go.kr/ko/scholar.do?pg=scholarship05_12_01_01" target="_blank" rel="noopener noreferrer">통합검색 바로가기 ↗</a>
+            </div>
+          </div>
+
+          <div class="portal-item">
+            <div>
+              <h3>홍익대학교 교외·기탁·동문 장학공지</h3>
+              <p>1~3월 중 대학 및 건축도시대학으로 배정되는 동문회·건축설계사무소·산학 기탁 장학금(봉사시간 무관·단발 수여)이 수시 게시됩니다.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-outline" href="https://www.hongik.ac.kr/kr/life/notice-janghak.do" target="_blank" rel="noopener noreferrer">학교 장학공지 ↗</a>
+              <a class="btn btn-outline" href="https://arch.hongik.ac.kr/kor/news/notice.php" target="_blank" rel="noopener noreferrer">건축도시대학 공지 ↗</a>
+            </div>
+          </div>
+
+          <div class="portal-item">
+            <div>
+              <h3>기업·금융권 이원화 풀 (웰컴 방정환 장학금 등)</h3>
+              <p>복지형(가형)과 성적형(나형·B+ 이상, 활동 의무 없음)을 분리 선발하는 웰컴금융그룹 방정환 장학금(제33기)은 2026-12-31 현재 미공고 상태로 매년 1월 초 게시됩니다(단, 계열사 고객·자녀 요건 및 가계여건 참고 기준 확인 필요).</p>
+            </div>
+            <div>
+              <a class="btn btn-outline" href="https://www.welcomefg.co.kr/" target="_blank" rel="noopener noreferrer">웰컴금융그룹 공지 확인 ↗</a>
+            </div>
+          </div>
+
+          <div class="portal-item">
+            <div>
+              <h3>거주지 지자체 인재육성재단 &amp; 드림스푼</h3>
+              <p>시·도 및 시·군·구 장학재단은 매년 2~4월에 '복지장학'과 별도로 '성적우수 장학(소득 미반영·무활동)'을 공고합니다.</p>
+            </div>
+            <div>
+              <a class="btn btn-outline" href="https://www.dreamspon.com/scholarship/list.html" target="_blank" rel="noopener noreferrer">드림스푼 진행중 공고 ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Explicitly Excluded Scholarships Reference -->
+    <section class="section" aria-labelledby="excluded-title">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="excluded-title">참고 · 본 가이드에서 제외한 주요 장학금 및 사유</h2>
+          <p class="section-desc">2027학년도 1학기 모집 공고 중 연간 활동 의무·소득구간 제한·학년 제한으로 부적합 판정된 사업입니다.</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="excluded-list">
+          <div class="excluded-box">
+            <strong>연간 활동·멘토링 의무로 제외</strong>
+            <p>
+              • <strong>DB김준기문화재단 드림리더 4기 (~1/7):</strong> 1년간 팀 봉사 기획·실행 및 월별 활동 필수<br />
+              • <strong>혜안재단 제2기 미래장학생 (~1/20):</strong> 재단 멘토링·봉사활동 참여 의무 명시 및 가계곤란 우대<br />
+              • <strong>한수원 아인슈타인·인천공항 가치점프:</strong> 장기 교육봉사·멘토링 전형
+            </p>
+          </div>
+          <div class="excluded-box">
+            <strong>소득구간·학년·마감 요건으로 제외</strong>
+            <p>
+              • <strong>우양재단 / 종근당고촌 / 조준:</strong> 기초·차상위~'가'구간(구 3~5분위) 이하 제한<br />
+              • <strong>성련(~6분위·건축제외) / KC미래(~9분위·반도체한정) / 남정(가계곤란):</strong> 소득·전공 제한<br />
+              • <strong>MBK 20기(신입생) / 용운 40기(공모 2학년 한정) / 관정·운해 14기(12월 마감):</strong> 대상·기한 외
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Essential Administrative Checklist -->
     <section class="section" aria-labelledby="check-title">
       <div class="section-head">
         <div>
-          <h2 class="section-title" id="check-title">함께 처리할 3가지 필수 일정</h2>
-          <p class="section-desc">체크 상태는 이 브라우저에 자동 저장됩니다.</p>
+          <h2 class="section-title" id="check-title">필수 학사·행정 일정 체크리스트</h2>
+          <p class="section-desc">체크 상태는 현재 브라우저에만 로컬 저장됩니다.</p>
         </div>
       </div>
 
@@ -696,10 +1117,11 @@
         <label class="check-item" data-check-id="kosaf-apply">
           <input type="checkbox" />
           <div class="check-body">
-            <div class="check-title">1. ~2027. 1. 7.(목) 18:00 · 한국장학재단 1차 신청 완료</div>
+            <div class="check-title">1. ~2027. 1. 7.(목) 18:00 · 한국장학재단 국가장학금 1차 신청 (정진장학 연동용)</div>
             <div class="check-desc">
-              소득 상위 5%라 국가장학금 수혜는 없지만, <strong>홍익대 정진장학금(90만 원·봉사 무관) 전산 연동</strong>과
-              <strong>에몬스 등 외부장학금용 '학자금 지원구간 통지서' 발급</strong>을 위해 신청이 필요합니다.
+              '마' 구간(구 10구간)이라 국가장학금 지급액이 0원이더라도,
+              <strong>홍익대 교내 정진장학금(90만 원 · 사회봉사 요건 없음 · 소득 무관) 전산 수혜 요건 충족</strong> 및
+              외부 재단 제출용 학자금 지원구간 통지서 발급을 위해 1차 신청을 완료해 두는 것이 유리합니다.
             </div>
             <div class="inline-links">
               <a class="mini-link" href="https://www.kosaf.go.kr" target="_blank" rel="noopener noreferrer">한국장학재단 신청 ↗</a>
@@ -710,14 +1132,14 @@
         <label class="check-item" data-check-id="volunteer-check">
           <input type="checkbox" />
           <div class="check-body">
-            <div class="check-title">2. 2027. 1. 4.(월) ~ 1. 8.(금) · 2026-2 봉사 실적 누락 최종 확인</div>
+            <div class="check-title">2. 2027. 1. 4.(월) ~ 1. 8.(금) · 2026-2학기 교내 봉사 대체인정 실적 누락 확인</div>
             <div class="check-desc">
-              인정기간(<strong>2026. 6. 1. ~ 11. 30.</strong>) 중 헌혈, 공모전 수상, 온라인 교육 2종(장애인식개선 3h + 스마트폰과의존 2h = 5h) 등
-              미반영 실적이 있는지 클래스넷과 장학팀에서 최종 확인합니다. (세종캠 학과 서류는 12/31 15:00 마감)
+              인정기간(<strong>2026. 6. 1. ~ 11. 30.</strong>) 내 헌혈, 건축 공모전 수상, 온라인 교육 2종(장애인식개선 3시간 + 스마트폰과의존 2시간 = 5시간) 등
+              미반영 실적이 있는지 클래스넷 및 장학팀 일괄등록 수정 기간에 최종 점검합니다.
             </div>
             <div class="inline-links">
               <a class="mini-link" href="https://cn.hongik.ac.kr" target="_blank" rel="noopener noreferrer">홍익대 클래스넷 ↗</a>
-              <a class="mini-link" href="https://hiarc.hongik.ac.kr/bbs/board.php?bo_table=notice&wr_id=778" target="_blank" rel="noopener noreferrer">2027-1 장학 공지(세종) ↗</a>
+              <a class="mini-link" href="https://hiarc.hongik.ac.kr/bbs/board.php?bo_table=notice&wr_id=778" target="_blank" rel="noopener noreferrer">2027-1 교내장학 공지 ↗</a>
             </div>
           </div>
         </label>
@@ -725,77 +1147,34 @@
         <label class="check-item" data-check-id="next-semester">
           <input type="checkbox" />
           <div class="check-body">
-            <div class="check-title">3. 이번 겨울방학 중 · 2027-2 장학금용 봉사 10시간 선이수</div>
+            <div class="check-title">3. 동계방학 중 · 다음 학기(2027-2 교내 성적장학) 대비 봉사 10시간 선이수</div>
             <div class="check-desc">
-              2027년 1학기 봉사 인정기간(<strong>2026. 12. 1. ~ 2027. 5. 31.</strong>)은 이미 시작되었습니다.
-              방학 중 10시간을 먼저 채워두면 다음 학기 홍익인간(전액) 등 교내 성적장학금을 확보할 수 있습니다.
-              (참고: 휴학·복학 시 교내 성적장학금 제외)
+              2027-1학기 봉사 인정기간(<strong>2026. 12. 1. ~ 2027. 5. 31.</strong>)이 진행 중입니다.
+              홍익대 교내 성적우수장학금(홍익인간 전액·자주 80%·창조 60%·협동 40%, 5년제 건축은 5학년만 봉사 면제)은 <strong>가구 소득을 전혀 보지 않으므로</strong>, 방학 중 10시간(온라인 교육 5시간 + 헌혈 1회 또는 봉사 5시간)을 미리 채워 두는 것이 가장 확실합니다.
             </div>
           </div>
         </label>
       </div>
-    </section>
 
-    <!-- Hongik Rules Table -->
-    <section class="section" aria-labelledby="hongik-title">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title" id="hongik-title">참고 · 홍익대 2027-1 교내 성적장학금 기준 요약</h2>
-          <p class="section-desc">2026-2학기부터 봉사 기준 15시간 → 10시간 완화, 폭력예방 6시간 폐지. 5년제 건축학과는 5학년만 봉사 면제.</p>
+      <div class="contacts-grid">
+        <div class="contact-card">
+          <strong>홍익대 장학팀 (봉사·교외장학 문의)</strong>
+          <a href="tel:02-320-1046">02-320-1046</a> · 1/4~1/8 수정기간
         </div>
-      </div>
-
-      <div class="panel">
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>장학금명</th>
-                <th>지급액</th>
-                <th>최소 평점</th>
-                <th>사회봉사 10시간</th>
-                <th>현재 적용 여부</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>홍익인간 / 자주 / 창조 / 협동</strong></td>
-                <td>수업료 전액 / 80% / 60% / 40%</td>
-                <td>4.0 / 3.5 / 3.5 / 3.3 이상</td>
-                <td><span class="tag-no">필수 (5학년만 면제)</span></td>
-                <td>실적 누락 확인 외 불가</td>
-              </tr>
-              <tr>
-                <td><strong>정진장학금</strong></td>
-                <td>90만 원 (정액)</td>
-                <td>3.0 이상</td>
-                <td><span class="tag-ok">요건 없음</span></td>
-                <td><span class="tag-ok">1/7까지 재단 1차 신청 시 연동 가능</span></td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="contact-card">
+          <strong>서울캠퍼스 건축학부 행정실</strong>
+          <a href="tel:02-320-2073">02-320-2073</a>
         </div>
-
-        <div class="contacts-grid">
-          <div class="contact-card">
-            <strong>홍익대 장학팀 (봉사 일괄등록·수정)</strong>
-            <a href="tel:02-320-1046">02-320-1046</a> · 1/4~1/8 문의
-          </div>
-          <div class="contact-card">
-            <strong>서울캠퍼스 건축학부 장학 담당</strong>
-            <a href="tel:02-320-2073">02-320-2073</a>
-          </div>
-          <div class="contact-card">
-            <strong>세종캠퍼스 건축디자인전공</strong>
-            <a href="tel:044-860-2534">044-860-2534</a>
-          </div>
+        <div class="contact-card">
+          <strong>세종캠퍼스 건축디자인전공</strong>
+          <a href="tel:044-860-2534">044-860-2534</a>
         </div>
       </div>
     </section>
 
     <footer>
-      <span>최종 확인일: 2026-12-29 · 모든 일정과 자격은 신청 전 해당 기관 공식 공고를 최종 확인하세요.</span>
-      <span>마감된 공고(예: 한수원 아인슈타인클래스 12/21 마감, 관정재단 11월 마감)는 제외되었습니다.</span>
+      <span>기준일: 2026-12-31 · 세부 지원 자격 및 대학 추천 배점은 당해 연도 각 기관 공식 모집요강을 반드시 최종 확인하시기 바랍니다.</span>
+      <span>1년 장기 활동 의무 전형 및 저소득 전용 전형 제외 완료</span>
     </footer>
   </main>
 
@@ -827,14 +1206,14 @@
           btn.classList.add('active');
           const mode = btn.getAttribute('data-filter');
           cards.forEach((card) => {
-            const status = card.getAttribute('data-status');
-            card.classList.toggle('hidden', mode !== 'all' && status !== mode);
+            const tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+            card.classList.toggle('hidden', mode !== 'all' && !tags.includes(mode));
           });
         });
       });
 
       // 3. Persistent checklist
-      const STORAGE_KEY = 'hongik_scholarship_2027_checks_v1';
+      const STORAGE_KEY = 'hongik_scholarship_2027_checks_v3';
       let saved = {};
       try {
         saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
